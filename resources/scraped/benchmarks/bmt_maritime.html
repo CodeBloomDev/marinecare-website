@@ -1,0 +1,2404 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Application insights -->
+    <!--<script type="text/javascript">
+        !function (T, l, y) { var S = T.location, u = "script", k = "instrumentationKey", D = "ingestionendpoint", C = "disableExceptionTracking", E = "ai.device.", I = "toLowerCase", b = "crossOrigin", w = "POST", e = "appInsightsSDK", t = y.name || "appInsights"; (y.name || T[e]) && (T[e] = t); var n = T[t] || function (d) { var g = !1, f = !1, m = { initialize: !0, queue: [], sv: "4", version: 2, config: d }; function v(e, t) { var n = {}, a = "Browser"; return n[E + "id"] = a[I](), n[E + "type"] = a, n["ai.operation.name"] = S && S.pathname || "_unknown_", n["ai.internal.sdkVersion"] = "javascript:snippet_" + (m.sv || m.version), { time: function () { var e = new Date; function t(e) { var t = "" + e; return 1 === t.length && (t = "0" + t), t } return e.getUTCFullYear() + "-" + t(1 + e.getUTCMonth()) + "-" + t(e.getUTCDate()) + "T" + t(e.getUTCHours()) + ":" + t(e.getUTCMinutes()) + ":" + t(e.getUTCSeconds()) + "." + ((e.getUTCMilliseconds() / 1e3).toFixed(3) + "").slice(2, 5) + "Z" }(), iKey: e, name: "Microsoft.ApplicationInsights." + e.replace(/-/g, "") + "." + t, sampleRate: 100, tags: n, data: { baseData: { ver: 2 } } } } var h = d.url || y.src; if (h) { function a(e) { var t, n, a, i, r, o, s, c, p, l, u; g = !0, m.queue = [], f || (f = !0, t = h, s = function () { var e = {}, t = d.connectionString; if (t) for (var n = t.split(";"), a = 0; a < n.length; a++) { var i = n[a].split("="); 2 === i.length && (e[i[0][I]()] = i[1]) } if (!e[D]) { var r = e.endpointsuffix, o = r ? e.location : null; e[D] = "https://" + (o ? o + "." : "") + "dc." + (r || "services.visualstudio.com") } return e }(), c = s[k] || d[k] || "", p = s[D], l = p ? p + "/v2/track" : config.endpointUrl, (u = []).push((n = "SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details)", a = t, i = l, (o = (r = v(c, "Exception")).data).baseType = "ExceptionData", o.baseData.exceptions = [{ typeName: "SDKLoadFailed", message: n.replace(/\./g, "-"), hasFullStack: !1, stack: n + "\nSnippet failed to load [" + a + "] -- Telemetry is disabled\nHelp Link: https://go.microsoft.com/fwlink/?linkid=2128109\nHost: " + (S && S.pathname || "_unknown_") + "\nEndpoint: " + i, parsedStack: [] }], r)), u.push(function (e, t, n, a) { var i = v(c, "Message"), r = i.data; r.baseType = "MessageData"; var o = r.baseData; return o.message = 'AI (Internal): 99 message:"' + ("SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details) (" + n + ")").replace(/\"/g, "") + '"', o.properties = { endpoint: a }, i }(0, 0, t, l)), function (e, t) { if (JSON) { var n = T.fetch; if (n && !y.useXhr) n(t, { method: w, body: JSON.stringify(e), mode: "cors" }); else if (XMLHttpRequest) { var a = new XMLHttpRequest; a.open(w, t), a.setRequestHeader("Content-type", "application/json"), a.send(JSON.stringify(e)) } } }(u, l)) } function i(e, t) { f || setTimeout(function () { !t && m.core || a() }, 500) } var e = function () { var n = l.createElement(u); n.src = h; var e = y[b]; return !e && "" !== e || "undefined" == n[b] || (n[b] = e), n.onload = i, n.onerror = a, n.onreadystatechange = function (e, t) { "loaded" !== n.readyState && "complete" !== n.readyState || i(0, t) }, n }(); y.ld < 0 ? l.getElementsByTagName("head")[0].appendChild(e) : setTimeout(function () { l.getElementsByTagName(u)[0].parentNode.appendChild(e) }, y.ld || 0) } try { m.cookie = l.cookie } catch (p) { } function t(e) { for (; e.length;)!function (t) { m[t] = function () { var e = arguments; g || m.queue.push(function () { m[t].apply(m, e) }) } }(e.pop()) } var n = "track", r = "TrackPage", o = "TrackEvent"; t([n + "Event", n + "PageView", n + "Exception", n + "Trace", n + "DependencyData", n + "Metric", n + "PageViewPerformance", "start" + r, "stop" + r, "start" + o, "stop" + o, "addTelemetryInitializer", "setAuthenticatedUserContext", "clearAuthenticatedUserContext", "flush"]), m.SeverityLevel = { Verbose: 0, Information: 1, Warning: 2, Error: 3, Critical: 4 }; var s = (d.extensionConfig || {}).ApplicationInsightsAnalytics || {}; if (!0 !== d[C] && !0 !== s[C]) { method = "onerror", t(["_" + method]); var c = T[method]; T[method] = function (e, t, n, a, i) { var r = c && c(e, t, n, a, i); return !0 !== r && m["_" + method]({ message: e, url: t, lineNumber: n, columnNumber: a, error: i }), r }, d.autoExceptionInstrumented = !0 } return m }(y.cfg); (T[t] = n).queue && 0 === n.queue.length && n.trackPageView({}) }(window, document, {
+            src: "https://az416426.vo.msecnd.net/scripts/b/ai.2.min.js", // The SDK URL Source
+            //name: "appInsights", // Global SDK Instance name defaults to "appInsights" when not supplied
+            //ld: 0, // Defines the load delay (in ms) before attempting to load the sdk. -1 = block page load and add to head. (default) = 0ms load after timeout,
+            //useXhr: 1, // Use XHR instead of fetch to report failures (if available),
+            //crossOrigin: "anonymous", // When supplied this will add the provided value as the cross origin attribute on the script tag
+            cfg: { // Application Insights Configuration
+                instrumentationKey: "dd61d018-b0b2-4b90-a95d-79a4df29e944"
+                /* ...Other Configuration Options... */
+            }
+        });
+    </script>-->
+    <!-- Google Tag Manager -->
+    
+
+
+<script>
+
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-MB7KZH');
+</script>
+
+
+
+    <!-- End Google Tag Manager -->
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="msvalidate.01" content="3157DE642B68F8C3F8A4BFA083751D28" />
+
+    <!--FAVICON ITEMS-->
+    <!--GENERATE THIS OUT FROM - https://realfavicongenerator.net/ -->
+
+        <link rel="apple-touch-icon" sizes="144x144" href="/images/ficons/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/images/ficons/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/images/ficons/favicon-16x16.png">
+        <link rel="manifest" href="/images/ficons/site.webmanifest">
+        <link rel="mask-icon" href="/images/ficons/safari-pinned-tab.svg" color="#00537f">
+
+
+
+    <!--[if lt IE 10]>
+
+        <script src="/scripts/legacy/matchMedia.js"></script>
+        <script src="/scripts/legacy/matchMedia.addListener.js"></script>
+        <script src="/scripts/legacy/ie9.js"></script>
+
+    <![endif]-->
+
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="theme-color" content="#ffffff">
+    
+
+    
+    <!--SOCIAL MEDIA-->
+    <!-- SEO Information (with default) -->
+
+    
+
+        <link rel="canonical" href="https://www.bmt.org/services/maritime-design-consultancy/" />
+        <title>Our maritime design and consultancy offering</title>
+        <meta name="description" content="From innovative vessel designs and expert surveys to high-value marine engineering and technological innovations." />
+        <meta name="keywords" content="ship design, maritime consulting, maritime engineering">
+
+
+    
+
+
+
+    
+
+            <meta property="og:title" content="Maritime design and consultancy" />
+            <meta property="og:description" content="From innovative vessel designs and expert surveys to high-value marine engineering and technological innovations." />
+            <meta property="og:image" content="https://www.bmt.org/media/3966/screenshot.jpg?center=0.55026455026455023,0.69345238095238093&amp;mode=crop&amp;width=1200&amp;height=630&amp;rnd=134088154590000000" />
+
+
+    
+
+        <meta name="twitter:card" content="summary_large_image" />
+            <meta name="twitter:image" content="https://www.bmt.org/media/3966/screenshot.jpg?center=0.55026455026455023,0.69345238095238093&amp;mode=crop&amp;width=1200&amp;height=630&amp;rnd=134088154590000000" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link href="/css/head.css?v=1" type="text/css" rel="stylesheet" />
+</head>
+<body>
+
+
+    
+
+<header class="twenty-eighteen ">
+    <div class="container">
+        <a href="/" class="h-logo transparent" tabindex="0">
+                    <svg class="icon white">
+                        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg?ver=1#icon-Logo-negative-2022"></use>
+                    </svg>
+                    <svg class="icon colour">
+                        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg?ver=1#icon-Logo-positive-2022"></use>
+                    </svg>
+
+        </a>
+        <div class="e-mobnavtrigger">
+            <div class="inner">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="n-navigation">
+            <nav class='mainnav'>
+                <ul>
+
+        <li class="has-nav">
+
+                <a href="/services/">
+                    Services
+                    <svg class="icon icon-menu_arrow_down">
+                        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-menu_arrow_down"></use>
+                    </svg>
+                </a>
+
+
+            <div class="megamenu map-fullwidth">
+                <div class="e-mega-item">
+                    <div class="e-inner">
+                        <div class="e-text">
+                            <h2>Services</h2>
+                            <p>We can support you at every stage of the project lifecycle with a wide range of high-quality products and services, all backed by our expertise across sectors, geographies and capabilities.</p>
+                        </div>
+                            <div class="e-links column two-column">
+                                <ul>
+                                        <li>
+                                            <a href="/services/maritime-design-consultancy/">
+                                                Maritime Design &amp; Consultancy
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/services/asset-monitoring-sustainment/">
+                                                Asset Monitoring &amp; Sustainment
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/services/environment-solutions/">
+                                                Environmental &amp; Climate Solutions
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/services/defence-and-security-advice-and-services/">
+                                                Defence &amp; Security Advice and Services
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                </ul>
+                            </div>
+
+                    </div>
+                </div>
+            </div>
+        </li>
+
+
+        <li class="has-nav">
+
+                <a href="/innovations/">
+                    Innovations
+                    <svg class="icon icon-menu_arrow_down">
+                        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-menu_arrow_down"></use>
+                    </svg>
+                </a>
+
+
+            <div class="megamenu map-fullwidth">
+                <div class="e-mega-item">
+                    <div class="e-inner">
+                        <div class="e-text">
+                            <h2>Innovations</h2>
+                            <p>The solutions we develop in-house draw on our extensive experience in the field and support you to deliver better, safer, faster and more efficient outcomes.</p>
+                        </div>
+                            <div class="e-links column">
+                                <ul>
+                                        <li>
+                                            <a href="/innovations/bmt-adapt/">
+                                                BMT ADAPT
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-deep/">
+                                                BMT DEEP
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-disc/">
+                                                BMT DISC
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-flawcheck/">
+                                                BMT Flawcheck
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-irms/">
+                                                BMT IRMS
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-mate/">
+                                                BMT Mate
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-ramtrack/">
+                                                BMT RAMtr@ck
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-rembrandt/">
+                                                BMT REMBRANDT
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-seas/">
+                                                BMT SEAS
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-sparo/">
+                                                BMT SPARO
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/redirects-general/cargohandbook/">
+                                                CargoHandbook
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/digital-twins/">
+                                                Digital Twins
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/dymitri/">
+                                                DYMITRI
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/ipmsrl/">
+                                                IPMSRL
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/microgrid-interface-unit/">
+                                                Microgrid Interface Unit
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/roc-sim/">
+                                                ROC-Sim
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="https://www.tuflow.com/">
+                                                TUFLOW
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                </ul>
+                            </div>
+
+                    </div>
+                </div>
+            </div>
+        </li>
+
+
+
+    <li class="has-nav">
+
+        <a href="/industries/">
+            Industries
+                <svg class="icon icon-menu_arrow_down">
+                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-menu_arrow_down"></use>
+                </svg>
+        </a>
+        <div class="megamenu hover-variation">
+            <div class="e-mega-item">
+                <div class="e-inner">
+                    <div class="e-text">
+                            <h2>Industries</h2>
+                                                    <p>We deliver engineering and scientific services and solutions to industry, commerce, policy makers, regulators and public sector operators.</p>
+                        <a href="/industries/" class='btn btn-lightblue'>
+                            Find out more
+                            <svg class="icon icon-buttonarrow">
+                                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-buttonarrow"></use>
+                            </svg>
+                        </a>
+                    </div>
+                        <div class="e-links column">
+                            <ul>
+
+                                
+                                    <li>
+                                        <a href="/industries/commercial-maritime/">
+                                            Commercial maritime
+                                            <svg class="icon icon-icon-right_arrow">
+                                                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                            </svg>
+                                        </a>
+                                        <div class="e-sub">
+                                            <div class="top">
+                                                <div class="e-image">
+                                                    <picture>
+                                                        <!--[if IE 9]><video style="display: none;"><![endif]-->
+                                                        <source srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" aria-hidden="true" media="(max-width: 1229px)" alt="solid colour pixel used to set background colour">
+                                                        <!--[if IE 9]></video><![endif]-->
+                                                        <img src="/media/7087/shipping-image.png?anchor=center&mode=crop&width=350&height=160&rnd=133282995730000000" alt="An image of a shipping container at sea">
+                                                    </picture>
+                                                </div>
+                                                <div class="e-text">
+                                                        <h3>Commercial maritime</h3>
+                                                </div>
+                                            </div>
+                                            <div class="e-sublinks column">
+                                                    <p>We partner with the global maritime community - from vessel owners and operators to shipyards and port authorities - to deliver safe, efficient, and sustainable solutions across every aspect of operations.</p>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="/industries/defence/">
+                                            Defence
+                                            <svg class="icon icon-icon-right_arrow">
+                                                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                            </svg>
+                                        </a>
+                                        <div class="e-sub">
+                                            <div class="top">
+                                                <div class="e-image">
+                                                    <picture>
+                                                        <!--[if IE 9]><video style="display: none;"><![endif]-->
+                                                        <source srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" aria-hidden="true" media="(max-width: 1229px)" alt="solid colour pixel used to set background colour">
+                                                        <!--[if IE 9]></video><![endif]-->
+                                                        <img src="/media/10561/adobestock_263462341.jpg?anchor=center&mode=crop&width=350&height=160&rnd=134039590880000000" alt="adobestock_263462341">
+                                                    </picture>
+                                                </div>
+                                                <div class="e-text">
+                                                        <h3>Defence</h3>
+                                                </div>
+                                            </div>
+                                            <div class="e-sublinks column">
+                                                    <p>Trusted and independent engineering and management consultancy services across the lifecycle - from concept through to disposal.</p>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="/industries/energy-and-resources/">
+                                            Energy and resources
+                                            <svg class="icon icon-icon-right_arrow">
+                                                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                            </svg>
+                                        </a>
+                                        <div class="e-sub">
+                                            <div class="top">
+                                                <div class="e-image">
+                                                    <picture>
+                                                        <!--[if IE 9]><video style="display: none;"><![endif]-->
+                                                        <source srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" aria-hidden="true" media="(max-width: 1229px)" alt="solid colour pixel used to set background colour">
+                                                        <!--[if IE 9]></video><![endif]-->
+                                                        <img src="/media/10356/adobestock_1577519001-resized.jpg?anchor=center&mode=crop&width=350&height=160&rnd=134032017590000000" alt="adobestock_1577519001-resized">
+                                                    </picture>
+                                                </div>
+                                                <div class="e-text">
+                                                        <h3>Energy and resources</h3>
+                                                </div>
+                                            </div>
+                                            <div class="e-sublinks column">
+                                                    <p>Delivering sustainable, expert-led solutions that enable a secure &amp; resilient energy future by optimising asset performance and reducing risk.</p>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="/industries/security-policing-and-justice/">
+                                            Security, policing and justice
+                                            <svg class="icon icon-icon-right_arrow">
+                                                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                            </svg>
+                                        </a>
+                                        <div class="e-sub">
+                                            <div class="top">
+                                                <div class="e-image">
+                                                    <picture>
+                                                        <!--[if IE 9]><video style="display: none;"><![endif]-->
+                                                        <source srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" aria-hidden="true" media="(max-width: 1229px)" alt="solid colour pixel used to set background colour">
+                                                        <!--[if IE 9]></video><![endif]-->
+                                                        <img src="/media/10254/adobestock_204520902.jpeg?anchor=center&mode=crop&width=350&height=160&rnd=134030237840000000" alt="adobestock_1101613741_preview">
+                                                    </picture>
+                                                </div>
+                                                <div class="e-text">
+                                                        <h3>Security and policing</h3>
+                                                </div>
+                                            </div>
+                                            <div class="e-sublinks column">
+                                                    <p>Partnering with national agencies, police forces and justice departments to strengthen security, modernise operations and protect society.</p>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="/industries/government/">
+                                            Government
+                                            <svg class="icon icon-icon-right_arrow">
+                                                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                            </svg>
+                                        </a>
+                                        <div class="e-sub">
+                                            <div class="top">
+                                                <div class="e-image">
+                                                    <picture>
+                                                        <!--[if IE 9]><video style="display: none;"><![endif]-->
+                                                        <source srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" aria-hidden="true" media="(max-width: 1229px)" alt="solid colour pixel used to set background colour">
+                                                        <!--[if IE 9]></video><![endif]-->
+                                                        <img src="/media/10644/adobestock_712820488.jpeg?center=0.36708860759493672,0.47752808988764045&mode=crop&width=350&height=160&rnd=134050783670000000" alt="adobestock_712820488">
+                                                    </picture>
+                                                </div>
+                                                <div class="e-text">
+                                                        <h3>Government</h3>
+                                                </div>
+                                            </div>
+                                            <div class="e-sublinks column">
+                                                    <p>Benefit from expert consultancy and technical advice across the full programme lifecycle - from local transformation to national strategy.</p>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="/industries/infrastructure/">
+                                            Infrastructure
+                                            <svg class="icon icon-icon-right_arrow">
+                                                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                            </svg>
+                                        </a>
+                                        <div class="e-sub">
+                                            <div class="top">
+                                                <div class="e-image">
+                                                    <picture>
+                                                        <!--[if IE 9]><video style="display: none;"><![endif]-->
+                                                        <source srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" aria-hidden="true" media="(max-width: 1229px)" alt="solid colour pixel used to set background colour">
+                                                        <!--[if IE 9]></video><![endif]-->
+                                                        <img src="/media/2526/_dsc4982.jpg?center=0.51677852348993292,0.38490566037735852&mode=crop&width=350&height=160&rnd=132820606030000000" alt="Coastal infrastructure">
+                                                    </picture>
+                                                </div>
+                                                <div class="e-text">
+                                                        <h3>Infrastructure</h3>
+                                                </div>
+                                            </div>
+                                            <div class="e-sublinks column">
+                                                    <p>We combine coastal engineering expertise, environmental insight and economic planning to deliver sustainable, resilient infrastructure for communities, ports and governments.</p>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="/industries/marine-claims-and-accident-investigation/">
+                                            Marine claims and accident investigation
+                                            <svg class="icon icon-icon-right_arrow">
+                                                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                            </svg>
+                                        </a>
+                                        <div class="e-sub">
+                                            <div class="top">
+                                                <div class="e-image">
+                                                    <picture>
+                                                        <!--[if IE 9]><video style="display: none;"><![endif]-->
+                                                        <source srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" aria-hidden="true" media="(max-width: 1229px)" alt="solid colour pixel used to set background colour">
+                                                        <!--[if IE 9]></video><![endif]-->
+                                                        <img src="/media/6645/marine-insurance.jpg?crop=0,0.26571428571428568,0,0.048571428571428613&cropmode=percentage&width=350&height=160&rnd=133130852980000000" alt="Marine Insurance">
+                                                    </picture>
+                                                </div>
+                                                <div class="e-text">
+                                                        <h3>Marine claims and accident investigation</h3>
+                                                </div>
+                                            </div>
+                                            <div class="e-sublinks column">
+                                                    <p>Trusted surveying, inspection and forensic investigation services supporting global shipping, insurance and ports with independent evidence, fast response and technical authority.</p>
+                                            </div>
+                                        </div>
+                                    </li>
+                            </ul>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </li>
+
+        <li class="has-nav">
+
+                <a href="/careers/">
+                    Careers
+                    <svg class="icon icon-menu_arrow_down">
+                        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-menu_arrow_down"></use>
+                    </svg>
+                </a>
+
+
+            <div class="megamenu map-fullwidth">
+                <div class="e-mega-item">
+                    <div class="e-inner">
+                        <div class="e-text">
+                            <h2>Careers</h2>
+                            <p></p>
+                        </div>
+                            <div class="e-links column">
+                                <ul>
+                                        <li>
+                                            <a href="/careers/">
+                                                Careers home
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/about-us/">
+                                                About us
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/careers/vacancies/">
+                                                Vacancies
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/careers/diversity-equity-and-inclusion/">
+                                                Diversity Equity and Inclusion
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/about-us/our-employee-priorities/">
+                                                Our employee priorities
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/careers/graduate-programme/">
+                                                Graduate programme
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                </ul>
+                            </div>
+
+                    </div>
+                </div>
+            </div>
+        </li>
+
+
+        <li>
+
+                <a href="/information-hub/">
+                    Information Hub
+                </a>
+
+
+        </li>
+
+
+        <li class="has-nav">
+
+                <span>
+                    More
+                    <svg class="icon icon-menu_arrow_down">
+                        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-menu_arrow_down"></use>
+                    </svg>
+                </span>
+
+
+            <div class="megamenu map-fullwidth">
+                <div class="e-mega-item">
+                    <div class="e-inner">
+                        <div class="e-text">
+                            <h2>More</h2>
+                            <p>Find out more about us, how to join us and how we support the people around us.</p>
+                        </div>
+                            <div class="e-links column two-column">
+                                <ul>
+                                        <li>
+                                            <a href="/about-us/">
+                                                About us
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/insights/">
+                                                Insights
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/about-us/sustainability/">
+                                                Sustainability
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/training/">
+                                                Training
+                                                <svg class="icon icon-icon-right_arrow">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                </ul>
+                            </div>
+
+                    </div>
+                </div>
+            </div>
+        </li>
+
+                </ul>
+                
+
+<div class="utility-navigation-2025">
+    <ul>
+
+            <li>
+                <a href="/contact-us/">Contact Us</a>
+            </li>
+
+            <li class="e-search">
+                <svg class="icon icon-icon_search">
+                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-icon_search"></use>
+                </svg>
+            </li>
+
+    </ul>
+</div>
+
+
+
+<!--<div class="topnav">
+    <ul>
+        <div class="e-links">
+
+                <li> 
+                    <a href="/contact-us/">Contact Us</a>
+                </li>
+        </div>
+
+        <div class='searchlang'>
+
+                <li class='e-search'>
+                    <svg class="icon icon-icon_search">
+                        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-icon_search"></use>
+                    </svg>
+                </li>
+-->
+
+<!--</div>
+    </ul>
+</div>-->
+
+            </nav>
+        </div>
+
+    </div>
+</header>
+<div class="m-searchbox">
+    <div class="container">
+        <input type="text" placeholder="Search" id="search-Banner">
+        <div class="e-close">
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</div>
+<nav class="n-mobilenav">
+    <div class="inner">
+        
+        <ul>
+                <li>
+                    <a href="/services/" class="dropdown">Services</a>
+                        <nav class="e-subnav">
+                            <a href="/services/" class="e-back">Services</a>
+                            <div class="e-level3nav">
+                                <a href="/services/" class="active">Services</a>
+                                <ul style="display: block;">
+                                        <li>
+                                            <a href="/services/maritime-design-consultancy/">Maritime Design & Consultancy</a>
+                                        </li>
+                                        <li>
+                                            <a href="/services/asset-monitoring-sustainment/">Asset Monitoring & Sustainment</a>
+                                        </li>
+                                        <li>
+                                            <a href="/services/environment-solutions/">Environmental & Climate Solutions</a>
+                                        </li>
+                                        <li>
+                                            <a href="/services/defence-and-security-advice-and-services/">Defence & Security Advice and Services</a>
+                                        </li>
+                                </ul>
+                            </div>
+                        </nav>
+                </li>
+                <li>
+                    <a href="/innovations/" class="dropdown">Innovations</a>
+                        <nav class="e-subnav">
+                            <a href="/innovations/" class="e-back">Innovations</a>
+                            <div class="e-level3nav">
+                                <a href="/innovations/" class="active">Innovations</a>
+                                <ul style="display: block;">
+                                        <li>
+                                            <a href="/innovations/bmt-adapt/">BMT ADAPT</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-deep/">BMT DEEP</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-disc/">BMT DISC</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-flawcheck/">BMT Flawcheck</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-irms/">BMT IRMS</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-mate/">BMT Mate</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-ramtrack/">BMT RAMtr@ck</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-rembrandt/">BMT REMBRANDT</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-seas/">BMT SEAS</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/bmt-sparo/">BMT SPARO</a>
+                                        </li>
+                                        <li>
+                                            <a href="/redirects-general/cargohandbook/">CargoHandbook</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/digital-twins/">Digital Twins</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/dymitri/">DYMITRI</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/ipmsrl/">IPMSRL</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/microgrid-interface-unit/">Microgrid Interface Unit</a>
+                                        </li>
+                                        <li>
+                                            <a href="/innovations/roc-sim/">ROC-Sim</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://www.tuflow.com/">TUFLOW</a>
+                                        </li>
+                                </ul>
+                            </div>
+                        </nav>
+                </li>
+                <li>
+                    <a href="/industries/" class="dropdown">Industries</a>
+                        <nav class="e-subnav">
+                            <a href="/industries/" class="e-back">Industries</a>
+                            <div class="e-level3nav">
+                                <a href="/industries/" class="active">Industries</a>
+                                <ul style="display: block;">
+                                        <li>
+                                            <a href="/industries/commercial-maritime/">Commercial maritime</a>
+                                        </li>
+                                        <li>
+                                            <a href="/industries/defence/">Defence</a>
+                                        </li>
+                                        <li>
+                                            <a href="/industries/energy-and-resources/">Energy and resources</a>
+                                        </li>
+                                        <li>
+                                            <a href="/industries/security-policing-and-justice/">Security, policing and justice</a>
+                                        </li>
+                                        <li>
+                                            <a href="/industries/government/">Government</a>
+                                        </li>
+                                        <li>
+                                            <a href="/industries/infrastructure/">Infrastructure</a>
+                                        </li>
+                                        <li>
+                                            <a href="/industries/marine-claims-and-accident-investigation/">Marine claims and accident investigation</a>
+                                        </li>
+                                </ul>
+                            </div>
+                        </nav>
+                </li>
+                <li>
+                    <a href="/careers/" class="dropdown">Careers</a>
+                        <nav class="e-subnav">
+                            <a href="/careers/" class="e-back">Careers</a>
+                            <div class="e-level3nav">
+                                <a href="/careers/" class="active">Careers</a>
+                                <ul style="display: block;">
+                                        <li>
+                                            <a href="/careers/">Careers home</a>
+                                        </li>
+                                        <li>
+                                            <a href="/about-us/">About us</a>
+                                        </li>
+                                        <li>
+                                            <a href="/careers/vacancies/">Vacancies</a>
+                                        </li>
+                                        <li>
+                                            <a href="/careers/diversity-equity-and-inclusion/">Diversity Equity and Inclusion</a>
+                                        </li>
+                                        <li>
+                                            <a href="/about-us/our-employee-priorities/">Our employee priorities</a>
+                                        </li>
+                                        <li>
+                                            <a href="/careers/graduate-programme/">Graduate programme</a>
+                                        </li>
+                                </ul>
+                            </div>
+                        </nav>
+                </li>
+                <li>
+                    <a href="/information-hub/" class="">Information Hub</a>
+                </li>
+                <li>
+                    <a class="dropdown">More</a>
+                        <nav class="e-subnav">
+                            <a class="e-back">More</a>
+                            <div class="e-level3nav">
+                                <a class="active">More</a>
+                                <ul style="display: block;">
+                                        <li>
+                                            <a href="/about-us/">About us</a>
+                                        </li>
+                                        <li>
+                                            <a href="/insights/">Insights</a>
+                                        </li>
+                                        <li>
+                                            <a href="/about-us/sustainability/">Sustainability</a>
+                                        </li>
+                                        <li>
+                                            <a href="/training/">Training</a>
+                                        </li>
+                                </ul>
+                            </div>
+                        </nav>
+                </li>
+        </ul>
+
+        
+
+
+<ul class="secondary-links">
+
+        <li>
+            <a href="/contact-us/">Contact Us</a>
+        </li>
+
+</ul>
+
+
+
+
+
+
+
+    </div>
+
+        <div class="search">
+            <form id="search-form-mobile">
+                <input type="text" name="" id="siteSearchMobile" placeholder="Search...">
+                <button>
+                    <svg class="icon icon-icon_search">
+                        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-icon_search"></use>
+                    </svg>
+                </button>
+            </form>
+        </div>
+</nav>
+    
+
+
+
+
+
+
+    <section class="m-pagebanner dark-overlay">
+        
+        <div class="e-image has-video">
+            <picture>
+                <!--[if IE 9]><video style="display: none;"><![endif]-->
+                <source srcset="/media/3966/screenshot.jpg?center=0.55026455026455023,0.69345238095238093&mode=crop&width=1920&height=650&rnd=134088154590000000" media="(min-width: 1630px)">
+                <source srcset="/media/3966/screenshot.jpg?center=0.55026455026455023,0.69345238095238093&mode=crop&width=1630&height=650&rnd=134088154590000000" media="(min-width: 1430px)">
+                <source srcset="/media/3966/screenshot.jpg?center=0.55026455026455023,0.69345238095238093&mode=crop&width=1430&height=650&rnd=134088154590000000" media="(min-width: 1200px)">
+                <source srcset="/media/3966/screenshot.jpg?center=0.55026455026455023,0.69345238095238093&mode=crop&width=1200&height=600&rnd=134088154590000000" media="(min-width: 991px)">
+                <source srcset="/media/3966/screenshot.jpg?center=0.55026455026455023,0.69345238095238093&mode=crop&width=991&height=600&rnd=134088154590000000" media="(min-width: 767px)">
+                <source srcset="/media/3966/screenshot.jpg?center=0.55026455026455023,0.69345238095238093&mode=crop&width=767&height=650&rnd=134088154590000000" media="(min-width: 500px)">
+                <source srcset="/media/3966/screenshot.jpg?center=0.55026455026455023,0.69345238095238093&mode=crop&width=500&height=600&rnd=134088154590000000" media="(min-width: 0px)">
+                <!--[if IE 9]></video><![endif]-->
+                <img src="/media/3966/screenshot.jpg?center=0.55026455026455023,0.69345238095238093&mode=crop&width=1920&height=800&rnd=134088154590000000" alt="Aerial image of a fire vessel in operation">
+            </picture>
+                <video loop autoplay muted preload="auto" class="vid">
+                    <source src="/media/3965/ssdbanner-flipped.mp4" type="video/mp4">
+                </video>
+        </div>
+        <div class="container">
+            <div class="e-text ">
+
+                        <h1>Maritime design and consultancy</h1>
+
+                <p class='preamble '>From innovative vessel designs and expert surveys to high-value marine engineering and technological innovations.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class='m-breadcrumb'>
+        <div class="container">
+            <ul itemscope itemtype="http://schema.org/BreadcrumbList">
+                    <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+
+                            <a itemprop="item" href="/">
+
+                                    <span itemprop="name" content="Home">
+                                        <svg class="icon icon-icon_home">
+                                            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-icon_home"></use>
+                                        </svg>
+                                    </span>
+
+                            </a>
+
+                        <meta itemprop="position" content="1" />
+
+                            <svg class="icon icon-right_arrow">
+                                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                            </svg>
+                    </li>
+                    <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+
+                            <a itemprop="item" href="/services/">
+
+                                    <span itemprop="name">
+                                        <text>Services</text>
+                                    </span>
+
+                            </a>
+
+                        <meta itemprop="position" content="2" />
+
+                            <svg class="icon icon-right_arrow">
+                                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-right_arrow"></use>
+                            </svg>
+                    </li>
+                    <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+
+                                <span itemprop="name">
+                                    <text>Maritime design &amp; consultancy</text>
+                                </span>
+
+                        <meta itemprop="position" content="3" />
+
+                    </li>
+            </ul>
+        </div>
+    </div>
+
+
+
+    <section class="secondary-nav secondary-nav--with-contact">
+        <div class="wrapper">
+            <div class="container">
+
+                <!-- Mobile button -->
+
+                <div class="secondary-nav__button--mobile-menu-button">
+                    <span>Maritime design &amp; consultancy</span>
+                    <i class="fas fa-bars"></i>
+                </div>
+
+                <!-- Main navigation items -->
+
+                <ul class="secondary-nav__main">
+                        <li class="hidden"><a href="#services">Services</a></li>
+                        <li class="hidden"><a href="#projects">Projects</a></li>
+                        <li class="hidden"><a href="#related-content">Related content</a></li>
+                    <li class="more hidden">
+                        <a>More...</a>
+                        <div class="secondary-nav__overflow-container">
+                            <ul class="secondary-nav__overflow">
+                                    <li><a href="#services">Services</a></li>
+                                    <li><a href="#projects">Projects</a></li>
+                                    <li><a href="#related-content">Related content</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+
+                    <!-- Contact button -->
+    <a href="#" class='contact-button'  id="contact-button">
+        <i class="fas fa-phone icon icon-icon_connect mobile-icon"></i>
+        <svg class="icon icon-icon_connect desktop-icon">
+            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-icon_connect"></use>
+        </svg>
+        <span class="e-connect__text">
+            Contact Us
+        </span>
+    </a>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <div class="m-connect-panel">
+        <div class="close">
+            <span></span>
+            <span></span>
+        </div>
+        <h3>Contact Us</h3>
+                <p class='smalltext'>Key contact</p>
+                <div class="e-expert init">
+                        <div class="e-closed">
+                                <img src="/media/1834/trevor-dove.jpg?center=0.43243243243243246,0.539568345323741&mode=crop&width=320&height=320&rnd=133844547770000000" alt="">
+                            <div class="e-text">
+                                <h4>Trevor Dove</h4>
+                                <p>Business Development Manager</p>
+                            </div>
+                        </div>
+                    <div class='e-open'>
+
+                            <img src="/media/1834/trevor-dove.jpg?center=0.43243243243243246,0.539568345323741&mode=crop&width=320&height=320&rnd=133844547770000000" alt="">
+                        <h4 class='e-name'>Trevor Dove</h4>
+                        <p>Business Development Manager</p>
+                        <p class='e-location'>Canberra, Australia</p>
+
+                            <a href="/contact-form/?f=630a9cc0-a22c-4fd1-bb45-c6d16c6f2780" target="_blank" class="btn btn-lightblue hubspot-contact">
+                                Contact
+                                <svg class="icon icon-buttonarrow">
+                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-buttonarrow"></use>
+                                </svg>
+                            </a>
+
+                    </div>
+                </div>
+                <div class="e-moreexperts">
+
+                        <p class='smalltext'>Europe / UK</p>
+                        <div class="e-expert">
+                            <div class="e-closed">
+                                    <img src="/media/3752/noel-tomlimson.jpg?center=0.48823529411764705,0.44313725490196076&mode=crop&width=320&height=320&rnd=133844547780000000" alt="">
+                                <div class="e-text">
+                                    <h4>Noel Tomlinson</h4>
+                                    <p>Head of Business Development</p>
+                                </div>
+                            </div>
+                            <div class='e-open'>
+                                    <img src="/media/3752/noel-tomlimson.jpg?center=0.48823529411764705,0.44313725490196076&mode=crop&width=320&height=320&rnd=133844547780000000" alt="">
+                                <h4 class='e-name'>Noel Tomlinson</h4>
+                                <p>Head of Business Development</p>
+                                <p class='e-location'>Southampton, UK</p>
+
+
+                                    <a href="/contact-form/?f=630a9cc0-a22c-4fd1-bb45-c6d16c6f2780" target="_blank" class="btn btn-lightblue hubspot-contact">
+                                        Contact
+                                        <svg class="icon icon-buttonarrow">
+                                            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-buttonarrow"></use>
+                                        </svg>
+                                    </a>
+
+                            </div>
+                        </div>
+
+                </div>
+
+
+    </div>
+
+
+
+
+
+<section class="generic grid-editor  m-aqua " id="overview">
+    <div class="container">
+
+        <div class="bmt-grid m-aqua">
+            <div class="container-fluid">
+                
+
+
+    <div class="umb-grid">
+                <div class="grid-section">
+    <div >
+        <div class="row clearfix">
+            <div class="col-md-6 column">
+                <div >
+                            
+    
+<p>We are <strong>trusted partners</strong>, supporting vessel owners, port operators, shipbuilders, and suppliers with world-renowned design and engineering capabilities.</p>
+<p>Our <strong>brilliant people</strong> allow us to offer a diverse range of complementary, internationally available services, from award-winning ship design to over 50 years of design experience and operational consultancy advice in coastal infrastructure projects, including ship simulation, training, surveys, audits, and technical inspections.</p>
+
+
+                </div>
+            </div>            <div class="col-md-6 column">
+                <div >
+                            
+    
+<p>We are passionate about <strong>high performance</strong>. Our global network is underpinned by in-country knowledge and sovereign capability to retain control over the skills, technology, intellectual property, financial resources, and infrastructure that underpin those capabilities within each region.</p>
+<p>We <strong>deliver</strong> tailored and efficient services such as environmental modelling to support dredging operations and <strong>enable</strong> investment support for new coastal infrastructure.</p>
+<p>Our vision is for <strong>better futures</strong> through collaboration and innovation.</p>
+
+
+                </div>
+            </div>        </div>
+    </div>
+                </div>
+    </div>
+
+
+
+            </div>
+        </div>
+    </div>
+</section>
+
+ 
+
+
+
+    <section class='generic m-applicationsgrid-compact-2 m-supergraphic m-vary-link-position m-navy m-applicationsgrid-compact--inset m-3-col' id="services">
+        <div class="container">
+            <div class="generic-heading">
+
+                    <div class="generic-heading__heading">
+                        <h2 class="title-underline">Solutions</h2>
+                    </div>
+
+                <div class='generic-heading__preamble'>
+
+
+
+                </div>
+            </div>
+            <div class="narrow">
+                <div class="ag-grid-container">
+                    <div class="ag-grid">
+    <a href="/services/maritime-design-consultancy/concept-design-to-bespoke-solution/" class="ag-grid__item">
+        <div class="ag-grid__item-content">
+            <div class="image">
+                <img src="/media/6118/maritime-design.jpg?mode=min&amp;width=320&amp;height=320&amp;rnd=132966827010000000" alt="Design Banner">
+            </div>
+            <div class="title-and-description-container">
+                <div class="title-and-description-blend"></div>
+                <div class="title-and-description">
+                    <div class="height-constraint">
+                        <div class="title">
+                            <span>
+                                Concept design to bespoke solution
+                            </span>
+                        </div>
+                        <div class="description">
+                            <p>We can deliver ‘out of the box’ highly manoeuvrable mature designs that can be adapted for your specific needs.</p>
+                        </div>
+                    </div>
+                    <svg class="icon icon-buttonarrow">
+                        <use xmlns:xlink="https://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-buttonarrow"></use>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </a>
+    <a href="/services/maritime-design-consultancy/excellence-in-design-naval-architecture/" class="ag-grid__item">
+        <div class="ag-grid__item-content">
+            <div class="image">
+                <img src="/media/3901/specialised-ship-design.jpg?mode=min&amp;width=320&amp;height=320&amp;rnd=132788953700000000" alt="Specialist Ships - BMT Ferry Design">
+            </div>
+            <div class="title-and-description-container">
+                <div class="title-and-description-blend"></div>
+                <div class="title-and-description">
+                    <div class="height-constraint">
+                        <div class="title">
+                            <span>
+                                Excellence in design and naval architecture
+                            </span>
+                        </div>
+                        <div class="description">
+                            <p>We are a global ship design business with over 300 vessels in service across the world.</p>
+                        </div>
+                    </div>
+                    <svg class="icon icon-buttonarrow">
+                        <use xmlns:xlink="https://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-buttonarrow"></use>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </a>
+    <a href="/services/defence-and-security-advice-and-services/advanced-marine-naval-engineering/" class="ag-grid__item">
+        <div class="ag-grid__item-content">
+            <div class="image">
+                <img src="/media/6416/scillonian-iv.jpg?mode=min&amp;width=320&amp;height=320&amp;rnd=132788953690000000" alt="BMT Design - new Isles of Scilly ferry">
+            </div>
+            <div class="title-and-description-container">
+                <div class="title-and-description-blend"></div>
+                <div class="title-and-description">
+                    <div class="height-constraint">
+                        <div class="title">
+                            <span>
+                                Advanced marine and naval engineering
+                            </span>
+                        </div>
+                        <div class="description">
+                            <p>We have extensive experience in the design of steel, aluminium and advanced composite vessels and a proven design pedigree for structures that are lightweight, robust, easy to construct and maintain, and fatigue-resistant, thanks to our close attention to detail.</p>
+                        </div>
+                    </div>
+                    <svg class="icon icon-buttonarrow">
+                        <use xmlns:xlink="https://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-buttonarrow"></use>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </a>
+    <a href="/services/maritime-design-consultancy/marine-surveys-investigation-and-consultancy/" class="ag-grid__item">
+        <div class="ag-grid__item-content">
+            <div class="image">
+                <img src="/media/1093/home-page.jpg?mode=min&amp;width=320&amp;height=320&amp;rnd=133282977310000000" alt="A tug boat alongside a larger vessel in a harbour">
+            </div>
+            <div class="title-and-description-container">
+                <div class="title-and-description-blend"></div>
+                <div class="title-and-description">
+                    <div class="height-constraint">
+                        <div class="title">
+                            <span>
+                                Marine investigation, surveys and consultancy
+                            </span>
+                        </div>
+                        <div class="description">
+                            <p>We consult on global regulation, shared attitudes and ideas for maritime operations, including how we respond to incidents, vessel surveying, and cargo handling.</p>
+                        </div>
+                    </div>
+                    <svg class="icon icon-buttonarrow">
+                        <use xmlns:xlink="https://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-buttonarrow"></use>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </a>
+    <a href="/services/maritime-design-consultancy/marine-surveyors/" class="ag-grid__item">
+        <div class="ag-grid__item-content">
+            <div class="image">
+                <img src="/media/7360/bmt-surveyors.png?mode=min&amp;width=320&amp;height=320&amp;rnd=133075685830000000" alt="bmt surveyors">
+            </div>
+            <div class="title-and-description-container">
+                <div class="title-and-description-blend"></div>
+                <div class="title-and-description">
+                    <div class="height-constraint">
+                        <div class="title">
+                            <span>
+                                Marine surveyors
+                            </span>
+                        </div>
+                        <div class="description">
+                            <p>Our maritime experts and marine surveyors are internationally certified by leading industry organisations like the Nautical Institute, the International Marine Contractors Association, or the 360 Quality Association.</p>
+                        </div>
+                    </div>
+                    <svg class="icon icon-buttonarrow">
+                        <use xmlns:xlink="https://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-buttonarrow"></use>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </a>
+    <a href="/services/maritime-design-consultancy/sustainable-coastal-infrastructure/integrated-coastal-planning-advisory/" class="ag-grid__item">
+        <div class="ag-grid__item-content">
+            <div class="image">
+                <img src="/media/1149/generic_coastal-infrastructure.jpg?mode=min&amp;width=320&amp;height=320&amp;rnd=132913037550000000" alt="Coastal and port planning">
+            </div>
+            <div class="title-and-description-container">
+                <div class="title-and-description-blend"></div>
+                <div class="title-and-description">
+                    <div class="height-constraint">
+                        <div class="title">
+                            <span>
+                                Integrated coastal planning advisory
+                            </span>
+                        </div>
+                        <div class="description">
+                            <p>By providing investment and planning support throughout the initial stages of infrastructure development, we help you build future growth on solid foundations.</p>
+                        </div>
+                    </div>
+                    <svg class="icon icon-buttonarrow">
+                        <use xmlns:xlink="https://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-buttonarrow"></use>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </a>
+    <a href="/services/maritime-design-consultancy/sustainable-coastal-infrastructure/" class="ag-grid__item">
+        <div class="ag-grid__item-content">
+            <div class="image">
+                <img src="/media/2526/_dsc4982.jpg?mode=min&amp;width=320&amp;height=320&amp;rnd=132820606030000000" alt="Coastal infrastructure">
+            </div>
+            <div class="title-and-description-container">
+                <div class="title-and-description-blend"></div>
+                <div class="title-and-description">
+                    <div class="height-constraint">
+                        <div class="title">
+                            <span>
+                                Sustainable coastal infrastructure
+                            </span>
+                        </div>
+                        <div class="description">
+                            <p>We provide vital consultant engineering services, including complete project management from conception to completion for marine, port, and coastal projects.</p>
+                        </div>
+                    </div>
+                    <svg class="icon icon-buttonarrow">
+                        <use xmlns:xlink="https://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-buttonarrow"></use>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </a>
+    <a href="/services/maritime-design-consultancy/analytical-assessment-of-risk/" class="ag-grid__item">
+        <div class="ag-grid__item-content">
+            <div class="image">
+                <img src="/media/1551/risk-assessment.jpg?mode=min&amp;width=320&amp;height=320&amp;rnd=132913034090000000" alt="Oil container terminal">
+            </div>
+            <div class="title-and-description-container">
+                <div class="title-and-description-blend"></div>
+                <div class="title-and-description">
+                    <div class="height-constraint">
+                        <div class="title">
+                            <span>
+                                Analytical assessment of risk
+                            </span>
+                        </div>
+                        <div class="description">
+                            <p>Our experience in using practical tools and methodologies to manage risk helps you verify and optimise design early on when costs are still manageable.</p>
+                        </div>
+                    </div>
+                    <svg class="icon icon-buttonarrow">
+                        <use xmlns:xlink="https://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-buttonarrow"></use>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </a>
+    <a href="/services/maritime-autonomous-systems/" class="ag-grid__item">
+        <div class="ag-grid__item-content">
+            <div class="image">
+                <img src="/media/4097/bmt01_e3000-pentamaran.jpg?mode=min&amp;width=320&amp;height=320&amp;rnd=132813908100000000" alt="Pentamaran - banner ">
+            </div>
+            <div class="title-and-description-container">
+                <div class="title-and-description-blend"></div>
+                <div class="title-and-description">
+                    <div class="height-constraint">
+                        <div class="title">
+                            <span>
+                                Maritime Autonomous Systems
+                            </span>
+                        </div>
+                        <div class="description">
+                            <p>We help you shape the conditions and complete successful transitions to the adoption of MAS – from concept and design through to assurance.</p>
+                        </div>
+                    </div>
+                    <svg class="icon icon-buttonarrow">
+                        <use xmlns:xlink="https://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-buttonarrow"></use>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class='generic image-grid-section m-light-grey ' id="projects">
+    
+    <div class="container">
+        <div class="generic-heading m-narrow">
+
+                <h2 class="generic-heading__heading title-underline">Projects</h2>
+            <div class='generic-heading__preamble'>
+
+
+            </div>
+        </div>
+        <div class="image-grid-v2-container">
+            <div class="image-grid-v2">
+
+                    <a href="/vessel-design-portfolio/vessel/2281/26m-Windfarm-Support-Vessel" class="image-grid-v2__item">
+                        <div class="fill-and-shadow"></div>
+                        <picture>
+                            <img src="https://projects.bmtcontent.com/projects/data/2281/web/410x360.jpg" data-image="https://projects.bmtcontent.com/projects/data/2281/web/410x360.jpg" data-alt-image="https://projects.bmtcontent.com/projects/data/2281/web/815x360.jpg" alt="preview image for the project: 26m Windfarm Support Vessel" />
+                        </picture>
+                        <div class="text-container">
+                            <div>26m Windfarm Support Vessel</div>
+                        </div>
+                        <svg class="icon icon-buttonarrow" viewBox="0 0 40 32">
+                            <title>buttonarrow</title>
+                            <path d="M0 13.979h37.389l3.032 3.032-3.032 1.011h-37.389v-4.042z"></path>
+                            <path d="M24.926 0l13.305 13.305 2.189 2.695-4.211 1.011-16.505-17.011h5.221z"></path>
+                            <path d="M24.926 32l13.305-13.305 2.189-2.695-4.211-1.011-16.505 17.011h5.221z"></path>
+                        </svg>
+                    </a>
+                    <a href="/vessel-design-portfolio/vessel/2646/85m-Passenger-Ferry" class="image-grid-v2__item">
+                        <div class="fill-and-shadow"></div>
+                        <picture>
+                            <img src="https://projects.bmtcontent.com/projects/data/2646/web/410x360.jpg" data-image="https://projects.bmtcontent.com/projects/data/2646/web/410x360.jpg" data-alt-image="https://projects.bmtcontent.com/projects/data/2646/web/815x360.jpg" alt="preview image for the project: 85m Passenger Ferry" />
+                        </picture>
+                        <div class="text-container">
+                            <div>85m Passenger Ferry</div>
+                        </div>
+                        <svg class="icon icon-buttonarrow" viewBox="0 0 40 32">
+                            <title>buttonarrow</title>
+                            <path d="M0 13.979h37.389l3.032 3.032-3.032 1.011h-37.389v-4.042z"></path>
+                            <path d="M24.926 0l13.305 13.305 2.189 2.695-4.211 1.011-16.505-17.011h5.221z"></path>
+                            <path d="M24.926 32l13.305-13.305 2.189-2.695-4.211-1.011-16.505 17.011h5.221z"></path>
+                        </svg>
+                    </a>
+                    <a href="/vessel-design-portfolio/vessel/2302/48m-Patrol-Boat" class="image-grid-v2__item">
+                        <div class="fill-and-shadow"></div>
+                        <picture>
+                            <img src="https://projects.bmtcontent.com/projects/data/2302/web/410x360.jpg" data-image="https://projects.bmtcontent.com/projects/data/2302/web/410x360.jpg" data-alt-image="https://projects.bmtcontent.com/projects/data/2302/web/815x360.jpg" alt="preview image for the project: 48m Patrol Boat" />
+                        </picture>
+                        <div class="text-container">
+                            <div>48m Patrol Boat</div>
+                        </div>
+                        <svg class="icon icon-buttonarrow" viewBox="0 0 40 32">
+                            <title>buttonarrow</title>
+                            <path d="M0 13.979h37.389l3.032 3.032-3.032 1.011h-37.389v-4.042z"></path>
+                            <path d="M24.926 0l13.305 13.305 2.189 2.695-4.211 1.011-16.505-17.011h5.221z"></path>
+                            <path d="M24.926 32l13.305-13.305 2.189-2.695-4.211-1.011-16.505 17.011h5.221z"></path>
+                        </svg>
+                    </a>
+                    <a href="/vessel-design-portfolio/vessel/2298/26m-Crew-Boat" class="image-grid-v2__item">
+                        <div class="fill-and-shadow"></div>
+                        <picture>
+                            <img src="https://projects.bmtcontent.com/projects/data/2298/web/410x360.jpg" data-image="https://projects.bmtcontent.com/projects/data/2298/web/410x360.jpg" data-alt-image="https://projects.bmtcontent.com/projects/data/2298/web/815x360.jpg" alt="preview image for the project: 26m Crew Boat" />
+                        </picture>
+                        <div class="text-container">
+                            <div>26m Crew Boat</div>
+                        </div>
+                        <svg class="icon icon-buttonarrow" viewBox="0 0 40 32">
+                            <title>buttonarrow</title>
+                            <path d="M0 13.979h37.389l3.032 3.032-3.032 1.011h-37.389v-4.042z"></path>
+                            <path d="M24.926 0l13.305 13.305 2.189 2.695-4.211 1.011-16.505-17.011h5.221z"></path>
+                            <path d="M24.926 32l13.305-13.305 2.189-2.695-4.211-1.011-16.505 17.011h5.221z"></path>
+                        </svg>
+                    </a>
+                    <a href="/vessel-design-portfolio/vessel/2216/38m-High-Speed-Pax-Ferry" class="image-grid-v2__item">
+                        <div class="fill-and-shadow"></div>
+                        <picture>
+                            <img src="https://projects.bmtcontent.com/projects/data/2216/web/410x360.jpg" data-image="https://projects.bmtcontent.com/projects/data/2216/web/410x360.jpg" data-alt-image="https://projects.bmtcontent.com/projects/data/2216/web/815x360.jpg" alt="preview image for the project: 38m High Speed Pax Ferry" />
+                        </picture>
+                        <div class="text-container">
+                            <div>38m High Speed Pax Ferry</div>
+                        </div>
+                        <svg class="icon icon-buttonarrow" viewBox="0 0 40 32">
+                            <title>buttonarrow</title>
+                            <path d="M0 13.979h37.389l3.032 3.032-3.032 1.011h-37.389v-4.042z"></path>
+                            <path d="M24.926 0l13.305 13.305 2.189 2.695-4.211 1.011-16.505-17.011h5.221z"></path>
+                            <path d="M24.926 32l13.305-13.305 2.189-2.695-4.211-1.011-16.505 17.011h5.221z"></path>
+                        </svg>
+                    </a>
+
+            </div>
+        </div>
+        <div class="e-carousel-controls">
+            <div class="e-counter">
+                <span class='current'>01 </span>
+                <span class='total'>/ 05</span>
+            </div>
+            <div class="e-progressbar">
+                <span></span>
+            </div>
+            <div class="e-arrows">
+                <div class="e-left">
+                    <svg class="icon icon-buttonarrow" viewBox="0 0 24 19">
+                        <g>
+                            <path class="st0" d="M24,10.7H1.8L0,8.9l1.8-0.6H24V10.7z" />
+                            <path class="st0" d="M9.2,19l-7.9-7.9L0,9.5l2.5-0.6L12.3,19H9.2z" />
+                            <path class="st0" d="M9.2,0L1.3,7.9L0,9.5l2.5,0.6L12.3,0L9.2,0z" />
+                        </g>
+                    </svg>
+                </div>
+                <div class="e-right">
+                    <svg class="icon icon-buttonarrow" viewBox="0 0 40 32">
+                        <title>buttonarrow</title>
+                        <path d="M0 13.979h37.389l3.032 3.032-3.032 1.011h-37.389v-4.042z"></path>
+                        <path d="M24.926 0l13.305 13.305 2.189 2.695-4.211 1.011-16.505-17.011h5.221z"></path>
+                        <path d="M24.926 32l13.305-13.305 2.189-2.695-4.211-1.011-16.505 17.011h5.221z"></path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+    <section class='generic related-content m-dark-navy m-inset m-supergraphic' id="related-content">
+        <div class="container">
+
+                <div class="generic-heading m-narrow">
+                    <h2 class="generic-heading__heading title-underline ">Related content</h2>
+                    
+                </div>
+
+        </div>
+        <div class="related-content__content">
+            <div>
+                        <div class="related-content__nav">
+            <div>
+
+                    <div class="nav-item m-active">Insights</div>
+                    <div class="nav-item ">News</div>
+
+            </div>
+        </div>
+
+                <div class="mobile-container">
+                    <div class="related-content__slide-container">
+                        <div class="related-content__slider-fade m-active">
+                            <div class="next">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                    <path d="M0 0h24v24H0V0z" fill="none" />
+                                    <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6-6-6z" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="related-content__slider">
+                                                
+                            <a href="/insights/ferry-design-back-to-fundamentals/" class="related-content__item m-insight group-1">
+        <div class="image-container">
+
+                <picture>
+                    <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/6033/3-ferry.jpg?center=0.53125,0.40972222222222221&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132814423040000000">
+                    <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/6033/3-ferry.jpg?center=0.53125,0.40972222222222221&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=132814423040000000">
+                    <source media="(min-width: 992px)" srcset="/media/6033/3-ferry.jpg?center=0.53125,0.40972222222222221&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=132814423040000000">
+                    <img src="/media/6033/3-ferry.jpg?center=0.53125,0.40972222222222221&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132814423040000000" alt="Ferry Doeksen in sea trials" />
+                </picture>
+
+        </div>
+        <div class="text-container">
+            <h3>Ferry design :  Back to fundamentals</h3>
+            <p>When progress in technologies provides only a marginal gain in reducing operating costs and environmental footprint, should the traditional ferry paradigm be challenged once more?</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/insights/general-arrangement-optimisation-an-innovative-approach-to-ship-design/" class="related-content__item m-insight group-1">
+        <div class="image-container">
+
+                <picture>
+                    <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/6035/5-ship.jpg?center=0.24806201550387597,0.47161572052401746&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132788955550000000">
+                    <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/6035/5-ship.jpg?center=0.24806201550387597,0.47161572052401746&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=132788955550000000">
+                    <source media="(min-width: 992px)" srcset="/media/6035/5-ship.jpg?center=0.24806201550387597,0.47161572052401746&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=132788955550000000">
+                    <img src="/media/6035/5-ship.jpg?center=0.24806201550387597,0.47161572052401746&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132788955550000000" alt="BMT ship design graphic" />
+                </picture>
+
+        </div>
+        <div class="text-container">
+            <h3>General arrangement optimisation:  an innovative approach to ship design</h3>
+            <p>Artificial intelligence has revolutionised ship design and changed how we work forever. However, apart from improving computer-aided design (CAD) tools, the creation of ship arrangements is relatively the same as in the 1980s.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/insights/naval-acquisition-trends-and-their-impact-on-innovation/" class="related-content__item m-insight group-1">
+        <div class="image-container">
+
+                <picture>
+                    <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/6040/7-lsvplussub_v1-3_comp_high.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132825259050000000">
+                    <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/6040/7-lsvplussub_v1-3_comp_high.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=132825259050000000">
+                    <source media="(min-width: 992px)" srcset="/media/6040/7-lsvplussub_v1-3_comp_high.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=132825259050000000">
+                    <img src="/media/6040/7-lsvplussub_v1-3_comp_high.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132825259050000000" alt="LSV Ship and submarine in coastal scene" />
+                </picture>
+
+        </div>
+        <div class="text-container">
+            <h3>Naval acquisition trends and their impact on innovation</h3>
+            <p>One of the most significant challenges of warship procurement is keeping pace with technological developments and changing strategic contexts.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/insights/unlocking-the-potential-of-sustainable-submarine-design/" class="related-content__item m-insight group-1">
+        <div class="image-container">
+
+                <picture>
+                    <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/6094/wyvern_cutaway_mast_down_underwater.png?center=0.52884615384615385,0.57723577235772361&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132788955550000000">
+                    <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/6094/wyvern_cutaway_mast_down_underwater.png?center=0.52884615384615385,0.57723577235772361&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=132788955550000000">
+                    <source media="(min-width: 992px)" srcset="/media/6094/wyvern_cutaway_mast_down_underwater.png?center=0.52884615384615385,0.57723577235772361&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=132788955550000000">
+                    <img src="/media/6094/wyvern_cutaway_mast_down_underwater.png?center=0.52884615384615385,0.57723577235772361&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132788955550000000" alt="Submarine Cutaway" />
+                </picture>
+
+        </div>
+        <div class="text-container">
+            <h3>Unlocking the potential of sustainable submarine design</h3>
+            <p>Submarines are designed for a service life of more than 25 years. Therefore, they need to be prepared to meet the needs of tomorrow&#39;s and today&#39;s needs, which means a flexible operational capability and increased importance on areas such as sustainability and climate resilience in design.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/insights/australia-sovereign-capability-by-design/" class="related-content__item m-insight group-1">
+        <div class="image-container">
+
+                <picture>
+                    <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/6258/fc360-2007-03-12-aegir-transition-v08-rgb-credit-defenceimagingcom-1.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132788955550000000">
+                    <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/6258/fc360-2007-03-12-aegir-transition-v08-rgb-credit-defenceimagingcom-1.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=132788955550000000">
+                    <source media="(min-width: 992px)" srcset="/media/6258/fc360-2007-03-12-aegir-transition-v08-rgb-credit-defenceimagingcom-1.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=132788955550000000">
+                    <img src="/media/6258/fc360-2007-03-12-aegir-transition-v08-rgb-credit-defenceimagingcom-1.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132788955550000000" alt="BMT Aegir Transition FC360 Ship" />
+                </picture>
+
+        </div>
+        <div class="text-container">
+            <h3>Australia : sovereign capability by design</h3>
+            <p>Independent design capability is at the heart of Australia’s sovereign defence industrial base. This locally based industry enables the Australian Defence Force to defend Australia and its national interests and advance Australia’s security and prosperity.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/insights/beyond-the-hype-ai-ship-design/" class="related-content__item m-insight group-1">
+        <div class="image-container">
+
+                <picture>
+                    <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/11362/beyond-the-hype-where-ai-will-change-ship-design-preview.png?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134334330860000000">
+                    <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/11362/beyond-the-hype-where-ai-will-change-ship-design-preview.png?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134334330860000000">
+                    <source media="(min-width: 992px)" srcset="/media/11362/beyond-the-hype-where-ai-will-change-ship-design-preview.png?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134334330860000000">
+                    <img src="/media/11362/beyond-the-hype-where-ai-will-change-ship-design-preview.png?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134334330860000000" alt="beyond-the-hype-where-ai-will-change-ship-design-preview" />
+                </picture>
+
+        </div>
+        <div class="text-container">
+            <h3>Beyond the Hype: Where AI Will Actually Change Ship Design</h3>
+            <p>Discover how AI can help shipowners, operators and engineering teams navigate decarbonisation, regulatory complexity and operational challenges through improved decision-making and knowledge management.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/insights/designing-for-a-post-quantum-future-what-port-operators-need-to-consider-now/" class="related-content__item m-insight group-1">
+        <div class="image-container">
+
+                <picture>
+                    <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/11304/quantum.jpeg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134299847040000000">
+                    <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/11304/quantum.jpeg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134299847040000000">
+                    <source media="(min-width: 992px)" srcset="/media/11304/quantum.jpeg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134299847040000000">
+                    <img src="/media/11304/quantum.jpeg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134299847040000000" alt="quantum" />
+                </picture>
+
+        </div>
+        <div class="text-container">
+            <h3>Designing for a post-quantum future: what port operators need to consider now</h3>
+            <p>What if your biggest cyber risk isn’t the next breach, but sensitive data being captured today and exploited years from now?</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/the-bmt-global-blog/extending-the-life-and-capability-of-new-zealands-anzac-frigates/" class="related-content__item m-insight group-1">
+        <div class="image-container">
+
+                <picture>
+                    <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/11118/bmt-rnzn-frigate-system-upgrade-fsu.jpeg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134259727840000000">
+                    <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/11118/bmt-rnzn-frigate-system-upgrade-fsu.jpeg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134259727840000000">
+                    <source media="(min-width: 992px)" srcset="/media/11118/bmt-rnzn-frigate-system-upgrade-fsu.jpeg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134259727840000000">
+                    <img src="/media/11118/bmt-rnzn-frigate-system-upgrade-fsu.jpeg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134259727840000000" alt="bmt-rnzn-frigate-system-upgrade-fsu" />
+                </picture>
+
+        </div>
+        <div class="text-container">
+            <h3>Extending the life and capability of New Zealand&#39;s ANZAC frigates</h3>
+            <p>How whole-of-ship integration helped extend the life and capability of two Royal New Zealand Navy frigates.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/the-bmt-global-blog/creating-the-next-wave-of-ocean-stewards/" class="related-content__item m-insight group-1">
+        <div class="image-container">
+
+                <picture>
+                    <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/11095/adobestock_1545228925-resized.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134232232670000000">
+                    <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/11095/adobestock_1545228925-resized.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134232232670000000">
+                    <source media="(min-width: 992px)" srcset="/media/11095/adobestock_1545228925-resized.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134232232670000000">
+                    <img src="/media/11095/adobestock_1545228925-resized.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134232232670000000" alt="adobestock_1545228925" />
+                </picture>
+
+        </div>
+        <div class="text-container">
+            <h3>Creating the next wave of ocean stewards</h3>
+            <p>Access to the coast can be transformative, it builds environmental awareness, supports wellbeing, and fosters a sense of responsibility for the natural world.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/insights/safety-first-for-new-fuels/" class="related-content__item m-insight group-1">
+        <div class="image-container">
+
+                <picture>
+                    <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/11084/safety-first-for-new-fuels_namagazine.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134227272410000000">
+                    <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/11084/safety-first-for-new-fuels_namagazine.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134227272410000000">
+                    <source media="(min-width: 992px)" srcset="/media/11084/safety-first-for-new-fuels_namagazine.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134227272410000000">
+                    <img src="/media/11084/safety-first-for-new-fuels_namagazine.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134227272410000000" alt="safety-first-for-new-fuels_namagazine" />
+                </picture>
+
+        </div>
+        <div class="text-container">
+            <h3>Safety First for New Fuels</h3>
+            <p>As shipping transitions to low‑carbon fuels, safety has become the defining challenge. This interview by RINA&#39;s The Naval Architect, explores how alternative fuels such as methanol, ammonia, hydrogen and LNG introduce new risks, and how smart vessel design, layered protection and crew competence are essential to delivering decarbonisation without compromising safety.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/the-bmt-global-blog/managing-high-risk-biomass-cargo/" class="related-content__item m-insight group-1">
+        <div class="image-container">
+
+                <picture>
+                    <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/10993/wood-pellet-cargo.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134190945230000000">
+                    <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/10993/wood-pellet-cargo.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134190945230000000">
+                    <source media="(min-width: 992px)" srcset="/media/10993/wood-pellet-cargo.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134190945230000000">
+                    <img src="/media/10993/wood-pellet-cargo.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134190945230000000" alt="wood-pellet-cargo" />
+                </picture>
+
+        </div>
+        <div class="text-container">
+            <h3>Managing high risk biomass cargo</h3>
+            <p>A real‑world case exploring the hidden combustion risks of biomass cargo. Thomas Hendrikx explains how structured planning enables safe, controlled discharge of self‑heating wood pellets.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/insights/proactive-remediation-cargo-operations/" class="related-content__item m-insight group-1">
+        <div class="image-container">
+
+                <picture>
+                    <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/6665/cargo-grounding-in-narrow-channel.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132917587250000000">
+                    <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/6665/cargo-grounding-in-narrow-channel.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=132917587250000000">
+                    <source media="(min-width: 992px)" srcset="/media/6665/cargo-grounding-in-narrow-channel.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=132917587250000000">
+                    <img src="/media/6665/cargo-grounding-in-narrow-channel.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132917587250000000" alt="Cargo Grounding In Narrow Channel" />
+                </picture>
+
+        </div>
+        <div class="text-container">
+            <h3>How proactive remediation protects time, money and reputation</h3>
+            <p>When cargo operations go wrong, the true challenge often lies beyond the technical cause. In this thought leadership piece, Thomas Hendrikx explores how proactive remediation, from rapid fact‑finding to stabilising operations and aligning multiple stakeholders, protects time, money and reputation. He explains why the real value isn’t just solving the visible problem, but preventing the next one.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/insights/australias-ports-at-a-crossroads/" class="related-content__item m-insight group-1">
+        <div class="image-container">
+
+                <picture>
+                    <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/10881/02637_ports_strategy_article_thumbnail-366x264px_v1.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134153381090000000">
+                    <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/10881/02637_ports_strategy_article_thumbnail-366x264px_v1.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134153381090000000">
+                    <source media="(min-width: 992px)" srcset="/media/10881/02637_ports_strategy_article_thumbnail-366x264px_v1.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134153381090000000">
+                    <img src="/media/10881/02637_ports_strategy_article_thumbnail-366x264px_v1.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134153381090000000" alt="02637_ports_strategy_article_thumbnail-366x264px_v1" />
+                </picture>
+
+        </div>
+        <div class="text-container">
+            <h3>Australia&#39;s ports at a crossroads</h3>
+            <p>Rising trade, climate, nature and new fuel issues as well as new defence imperatives are reshaping Australia’s ports. Why integrated strategy and digital innovation will define the next era - if the sector moves fast enough.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2021/bmt-s-latest-passenger-catamaran-ferry-is-delivered-to-kitsap-transit/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/5458/dji_0020.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=133015085990000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/5458/dji_0020.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=133015085990000000">
+                <source media="(min-width: 992px)" srcset="/media/5458/dji_0020.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=133015085990000000">
+                <img src="/media/5458/dji_0020.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=133015085990000000" alt="" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>BMT’s latest passenger catamaran ferry is delivered to Kitsap Transit </h3>
+            <p>BMT’s latest passenger ferry, designed for Kitsap Transit in the United States, has successfully completed sea trials and is ready to start operation in the next few weeks. The ENETAI out-performed design requirements during vessel trials, delivering to Kitsap Transit; a lighter, faster, and smoother riding vessel.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2021/interview-sylvain-julien-discusses-the-trends-driving-ferry-designs/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/5457/dji_0045.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=133015085910000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/5457/dji_0045.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=133015085910000000">
+                <source media="(min-width: 992px)" srcset="/media/5457/dji_0045.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=133015085910000000">
+                <img src="/media/5457/dji_0045.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=133015085910000000" alt="" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>Sylvain Julien discusses the digitalisation, decarbonisation and autonomous trends driving ferry design</h3>
+            <p>Industry insights about ferry designs at the forefront of innovation: TV interview with Sylvain Julien, Director of Naval Architecture , BMT and Greg Trauthwein of Maritime Reporter TV</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2021/bmt-japan-s-wind-farm-first/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/5655/bmt_ssd_27m-wfsv.png?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=133195553350000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/5655/bmt_ssd_27m-wfsv.png?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=133195553350000000">
+                <source media="(min-width: 992px)" srcset="/media/5655/bmt_ssd_27m-wfsv.png?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=133195553350000000">
+                <img src="/media/5655/bmt_ssd_27m-wfsv.png?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=133195553350000000" alt="" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>Wind Energy Expo Conference Japan | BMT: Japan’s Wind Farm First</h3>
+            <p>Designing a vessel for a pioneering offshore wind project in Japan requires BMT to work to new rules</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2021/bmt-to-conduct-industry-studies-for-navy-t-arc-x-cable-ship-program/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/5656/usns-zeus-on-sea-trials.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132800114670000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/5656/usns-zeus-on-sea-trials.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=132800114670000000">
+                <source media="(min-width: 992px)" srcset="/media/5656/usns-zeus-on-sea-trials.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=132800114670000000">
+                <img src="/media/5656/usns-zeus-on-sea-trials.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132800114670000000" alt="BMT designed USNS ZEUS on sea trials" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>BMT to conduct industry studies for Navy T-ARC(X) cable ship program</h3>
+            <p>The contract consists of capability and cost trade studies in critical areas, investigation of options to maximize affordability and producibility, and development of a concept design.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2021/bmt-marine-survey-and-consulting-services-poised-for-further-growth/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/5750/generic-mooring-3.png?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132825223390000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/5750/generic-mooring-3.png?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=132825223390000000">
+                <source media="(min-width: 992px)" srcset="/media/5750/generic-mooring-3.png?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=132825223390000000">
+                <img src="/media/5750/generic-mooring-3.png?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132825223390000000" alt="Ships mooring" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>BMT marine survey and consulting services poised for further growth </h3>
+            <p>Our marine surveyors and consultants have cemented a global standing as one of the world&#39;s top ‘maritime tech’ consultancies.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2021/first-look-at-the-bmt-designs-for-steamship-company-s-new-passenger-and-cargo-vessels/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/5934/issg.png?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132800157170000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/5934/issg.png?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=132800157170000000">
+                <source media="(min-width: 992px)" srcset="/media/5934/issg.png?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=132800157170000000">
+                <img src="/media/5934/issg.png?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132800157170000000" alt="Steamship company new BMT ferry" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>First look at the BMT designs for Steamship Company’s new passenger and cargo vessels</h3>
+            <p>State-of-the-art designs for the Isles of Scilly Steamship Company’s new passenger and cargo vessels designed by BMT are revealed for the first time.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2021/bmt-rembrandt-in-the-clouds/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/5976/marine-navigation-desktop-software.png?center=0.379746835443038,0.39094650205761317&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132788954020000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/5976/marine-navigation-desktop-software.png?center=0.379746835443038,0.39094650205761317&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=132788954020000000">
+                <source media="(min-width: 992px)" srcset="/media/5976/marine-navigation-desktop-software.png?center=0.379746835443038,0.39094650205761317&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=132788954020000000">
+                <img src="/media/5976/marine-navigation-desktop-software.png?center=0.379746835443038,0.39094650205761317&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132788954020000000" alt="marine navigation simulator desktop software" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>BMT REMBRANDT in the clouds</h3>
+            <p>In cutting-edge trials BMT conducts its first-ever remote, simulator-based ship navigation training programme – the latest REMBRANDT digital configuration is a full mission DNV approved ship simulator solution that’s targeted at multiple training stakeholders, including those onboard and ashore, and benefits from de-risked and highly immersive learning environments.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2021/bmt-secures-multi-vessel-design-order-for-uk-ministry-of-defence-police/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/5986/15m_mod_police_boat_bmt.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=133195553370000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/5986/15m_mod_police_boat_bmt.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=133195553370000000">
+                <source media="(min-width: 992px)" srcset="/media/5986/15m_mod_police_boat_bmt.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=133195553370000000">
+                <img src="/media/5986/15m_mod_police_boat_bmt.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=133195553370000000" alt="BMT 15M MOD Police Boat" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>BMT secures multi-vessel design order for UK Ministry of Defence Police</h3>
+            <p>This latest contract for a key government customer further builds on BMT’s existing partnership with MST.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2021/bmt-rembrandt-simulators-awarded-contract-in-indonesia/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/6125/dsc00704-resized.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132917398390000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/6125/dsc00704-resized.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=132917398390000000">
+                <source media="(min-width: 992px)" srcset="/media/6125/dsc00704-resized.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=132917398390000000">
+                <img src="/media/6125/dsc00704-resized.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=132917398390000000" alt="BMT REMBRANDT" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>Success in Indonesia market from delivering multiple BMT REMBRANDT&#174; simulators leads to first contract award for Sabah</h3>
+            <p>BMT will deliver its first REMBRANDT&#174; DNV Class A, B and C Full Mission Bridge Simulator at a Maritime Academy in Sabah, following a successful roll out of the technology to numerous academies across the Indonesian market.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2026/first-caimen-japan-high-speed-landing-craft-launched-marking-a-major-milestone-for-bmt-and-jmu-partnership/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/11383/image-2.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134344509490000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/11383/image-2.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134344509490000000">
+                <source media="(min-width: 992px)" srcset="/media/11383/image-2.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134344509490000000">
+                <img src="/media/11383/image-2.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134344509490000000" alt="The first CAIMEN&#174; Japan high-speed landing craft enters the water in Yokohama, Japan. " />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>First CAIMEN&#174; Japan high-speed landing craft launched, marking a major milestone for BMT and JMU partnership</h3>
+            <p>The first of the Japan Self-Defense Force’s next-generation High Speed Landing Craft — christened Akane (あか ね) — moves the CAIMEN&#174; family from proven international design into sovereign Japanese capability.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2026/bmt-launches-maritime-autonomous-systems-e-learning-course-as-the-autonomy-skills-gap-widens/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/11182/sosa_image1-copy-1.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134272251660000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/11182/sosa_image1-copy-1.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134272251660000000">
+                <source media="(min-width: 992px)" srcset="/media/11182/sosa_image1-copy-1.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134272251660000000">
+                <img src="/media/11182/sosa_image1-copy-1.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134272251660000000" alt="sosa_image1-copy-1" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>BMT launches Maritime Autonomous Systems e-learning course as the autonomy skills gap widens</h3>
+            <p>BMT has launched a new introductory e-learning course designed to help professionals close that gap - building the knowledge and confidence to engage effectively with autonomy technologies.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2026/bmt-welcomes-tim-glenister-to-support-growth-across-ports-and-resources-in-asia-pacific/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/11308/tim-glenister.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134302292440000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/11308/tim-glenister.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134302292440000000">
+                <source media="(min-width: 992px)" srcset="/media/11308/tim-glenister.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134302292440000000">
+                <img src="/media/11308/tim-glenister.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134302292440000000" alt="tim-glenister" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>BMT welcomes Tim Glenister to support growth across ports and resources in Asia Pacific</h3>
+            <p>BMT has appointed Tim Glenister as business development manager, ports and resources – APAC, bringing extensive marine operations and port maintenance experience to support customers across the region.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2026/bmt-joins-seabed-2030-to-strengthen-digital-ocean-mapping-in-asia-pacific-and-beyond/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/11296/bmt-seabed-2030-partnership-to-map-the-oceans-floor.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134299004650000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/11296/bmt-seabed-2030-partnership-to-map-the-oceans-floor.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134299004650000000">
+                <source media="(min-width: 992px)" srcset="/media/11296/bmt-seabed-2030-partnership-to-map-the-oceans-floor.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134299004650000000">
+                <img src="/media/11296/bmt-seabed-2030-partnership-to-map-the-oceans-floor.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134299004650000000" alt="bmt-seabed-2030-partnership-to-map-the-oceans-floor" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>BMT joins Seabed 2030 to strengthen digital ocean mapping in Asia Pacific and beyond</h3>
+            <p>BMT joins Seabed 2030, bringing advanced autonomous maritime data collection and digital decision-support capabilities to accelerate understanding of the seabed.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2026/roc-sim-seawork-innovation-award/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/10942/02858-roc-sim-website-banner_1920x650px_1.jpg?center=0.3375,0.60759493670886078&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134284083640000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/10942/02858-roc-sim-website-banner_1920x650px_1.jpg?center=0.3375,0.60759493670886078&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134284083640000000">
+                <source media="(min-width: 992px)" srcset="/media/10942/02858-roc-sim-website-banner_1920x650px_1.jpg?center=0.3375,0.60759493670886078&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134284083640000000">
+                <img src="/media/10942/02858-roc-sim-website-banner_1920x650px_1.jpg?center=0.3375,0.60759493670886078&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134284083640000000" alt="02858-roc-sim-website-banner_1920x650px_1" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3> ROC-Sim recognised for innovation in maritime autonomy</h3>
+            <p>BMT&#39;s ROC‑Sim has been recognised with the Seawork 2026 Innovation Award in the Autonomous &amp; Remote Operations category. Discover how the platform is helping industry train, test and assure autonomous maritime operations before deployment at sea.</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2026/model26-launches-to-reshape-australian-defence-delivery/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/11197/australia-outback-aerial_small.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134275335540000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/11197/australia-outback-aerial_small.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134275335540000000">
+                <source media="(min-width: 992px)" srcset="/media/11197/australia-outback-aerial_small.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134275335540000000">
+                <img src="/media/11197/australia-outback-aerial_small.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134275335540000000" alt="australia-outback-aerial_small" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>Model26 launches to reshape Australian Defence delivery</h3>
+            <p>BMT announced as founding organisation</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2026/bmt-and-austal-sign-strategic-agreement-to-strengthen-ship-design-and-engineering-capacity/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/11101/2026-05-26-austral-and-bmt-signing-at-iods.jpeg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134244094050000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/11101/2026-05-26-austral-and-bmt-signing-at-iods.jpeg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134244094050000000">
+                <source media="(min-width: 992px)" srcset="/media/11101/2026-05-26-austral-and-bmt-signing-at-iods.jpeg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134244094050000000">
+                <img src="/media/11101/2026-05-26-austral-and-bmt-signing-at-iods.jpeg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134244094050000000" alt="2026-05-26-austral-and-bmt-signing-at-iods" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>BMT and Austal sign strategic agreement to strengthen ship design and engineering capacity </h3>
+            <p>Strategic framework enables scalable engineering support and creates a new platform for collaboration on commercial ship projects</p>
+        </div>
+    </a>
+
+                    
+                    
+                            <a href="/news/2026/daniel-chin-joins-bmt-in-singapore-to-support-maritime-decarbonisation-and-operational-resilience-across-asia/" class="related-content__item m-insight group-2">
+        <div class="image-container">
+            <picture>
+                <source media="(min-width: 0px) and (max-width: 649px)" srcset="/media/11087/daniel-chin-bmt-singapore.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134229601190000000">
+                <source media="(min-width: 650px) and (max-width: 991px)" srcset="/media/11087/daniel-chin-bmt-singapore.jpg?anchor=center&amp;mode=crop&amp;width=767&amp;height=600&amp;rnd=134229601190000000">
+                <source media="(min-width: 992px)" srcset="/media/11087/daniel-chin-bmt-singapore.jpg?anchor=center&amp;mode=crop&amp;width=320&amp;height=200&amp;rnd=134229601190000000">
+                <img src="/media/11087/daniel-chin-bmt-singapore.jpg?anchor=center&amp;mode=crop&amp;width=650&amp;height=425&amp;rnd=134229601190000000" alt="daniel-chin-bmt-singapore" />
+            </picture>
+        </div>
+        <div class="text-container">
+            <h3>Daniel Chin joins BMT in Singapore to support maritime decarbonisation and operational resilience across Asia</h3>
+            <p>Daniel Chin joins BMT as Team Leader Singapore, bringing more than 15 years of maritime and operational experience to support customers across ports, shipping and marine infrastructure in Asia.</p>
+        </div>
+    </a>
+
+                    
+
+                        </div>
+                    </div>
+                    <div class="e-carousel-controls">
+                        <div class="e-counter">
+                            <span class='current'></span>
+                            <span class='total'></span>
+                        </div>
+                        <div class="e-progressbar">
+                            <span></span>
+                        </div>
+                        <div class="e-arrows">
+                            <div class="e-left">
+                                <svg class="icon icon-buttonarrow" viewBox="0 0 24 19">
+                                    <g>
+                                        <path class="st0" d="M24,10.7H1.8L0,8.9l1.8-0.6H24V10.7z" />
+                                        <path class="st0" d="M9.2,19l-7.9-7.9L0,9.5l2.5-0.6L12.3,19H9.2z" />
+                                        <path class="st0" d="M9.2,0L1.3,7.9L0,9.5l2.5,0.6L12.3,0L9.2,0z" />
+                                    </g>
+                                </svg>
+                            </div>
+                            <div class="e-right">
+                                <svg class="icon icon-buttonarrow" viewBox="0 0 40 32">
+                                    <title>buttonarrow</title>
+                                    <path d="M0 13.979h37.389l3.032 3.032-3.032 1.011h-37.389v-4.042z"></path>
+                                    <path d="M24.926 0l13.305 13.305 2.189 2.695-4.211 1.011-16.505-17.011h5.221z"></path>
+                                    <path d="M24.926 32l13.305-13.305 2.189-2.695-4.211-1.011-16.505 17.011h5.221z"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="/DependencyHandler.axd?s=L2Fzc2V0cy9qcXVlcnktMy4yLjEuanM7L2Fzc2V0cy9zY3JvbGxtYWdpYy9zY3JvbGxtYWdpYy9taW5pZmllZC9TY3JvbGxNYWdpYy5taW4uanM7L2Fzc2V0cy9jc3MtZWxlbWVudC1xdWVyaWVzLTEuMi4xL3NyYy9SZXNpemVTZW5zb3IuanM7&amp;t=Javascript&amp;cdv=849718963" type="text/javascript"></script><script src="/scripts/shared/SecondaryNavigation.js?v1.0.1" type="text/javascript"></script><script src="/DependencyHandler.axd?s=L2Fzc2V0cy9lbnF1aXJlLmpzOy9hc3NldHMvbWFnbmlmaWMtcG9wdXAvanF1ZXJ5Lm1hZ25pZmljLXBvcHVwLmpzOy9hc3NldHMvanF1ZXJ5LWFjY2Vzc2libGVNZWdhTWVudS5qczsvYXNzZXRzL3N2ZzRldmVyeWJvZHkubWluLmpzOy9hc3NldHMvc2xpY2svc2xpY2suanM7&amp;t=Javascript&amp;cdv=849718963" type="text/javascript"></script><script src="/scripts/contentblocks/homepagebanner.js?v0.1" type="text/javascript"></script><script src="/scripts/contentblocks/slideshowbanner.js?v0.1" type="text/javascript"></script><script src="/DependencyHandler.axd?s=L3NjcmlwdHMvY29udGVudGJsb2Nrcy81MDUwY2Fyb3VzZWwuanM7L3NjcmlwdHMvY29udGVudGJsb2Nrcy9uZXdzYW5kZXZlbnRzLmpzOy9zY3JpcHRzL3NoYXJlZC9jb250YWN0cGFuZWwuanM7L3NjcmlwdHMvYWxsLmpzOy9zY3JpcHRzL2ZlYXR1cmVzL2Nvb2tpZS1jb25zZW50L21haW4uanM7L3NjcmlwdHMvZmVhdHVyZXMvY29va2llLWNvbnNlbnQvaW5pdC5qczs&amp;t=Javascript&amp;cdv=849718963" type="text/javascript"></script><script src="/scripts/navigation/language.js?v0.2" type="text/javascript"></script><script src="/scripts/search/searchLink.js?v0.3" type="text/javascript"></script><script src="/DependencyHandler.axd?s=L3NjcmlwdHMvZmVhdHVyZXMvU2Nyb2xsVG9Ub3AvU2Nyb2xsVG9Ub3AuanM7L3NjcmlwdHMvc2hhcmVkL3N0aWNreWNvbm5lY3QuanM7L3NjcmlwdHMvcGFnZXMvc3RpY2tOYXZpZ2F0aW9uLmpzOy9zY3JpcHRzL2NvbnRlbnRibG9ja3MvaW1hZ2VncmlkdjIuanM7L3NjcmlwdHMvY29udGVudGJsb2Nrcy9yZWxhdGVkQ29udGVudC5qczs&amp;t=Javascript&amp;cdv=849718963" type="text/javascript"></script>
+    
+
+
+
+<footer>
+    <div class="container">
+        <div class="e-footer-links">
+            <svg class="icon icon-logo">
+                
+                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-Logo-negative-2022"></use>
+            </svg>
+
+                        <div class="e-block  ">
+                                <h4>Quick Links</h4>
+                            <ul>
+                                        <li><a href="/contact-us/">Contact Us</a></li>
+                                        <li><a href="/">Home</a></li>
+                                        <li><a href="/about-us/">About Us</a></li>
+                                        <li><a href="/about-us/compliance/">Compliance</a></li>
+                                        <li><a href="/events/">Events</a></li>
+                                        <li><a href="/about-us/our-corporate-governance/">Governance</a></li>
+                                        <li><a href="/about-us/compliance/website-legal-disclaimers/">Legal Disclaimer</a></li>
+                                        <li><a href="/contact-us/">Locations</a></li>
+                                        <li><a href="/about-us/compliance/privacy-policy/">Privacy Policy</a></li>
+                                        <li><a href="/projects/">Projects</a></li>
+                                        <li><a href="/industries/">Where we work</a></li>
+                                        <li><a href="#cookie-preferences">Cookie preferences</a></li>
+                                        <li><a href="/about-us/our-employee-priorities/modern-slavery-act-transparency-statement/" target="_blank">Modern Slavery Statement</a></li>
+                            </ul>
+                        </div>
+                        <div class="e-block   hidden-mobile social-links">
+                                <h4>Follow Us</h4>
+                            <ul>
+                                        <li>
+                                            <a href="/linkedin/">
+                                                <svg class="icon linkedin">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-linkedin"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/facebook/">
+                                                <svg class="icon facebook">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-facebook"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/youtube/">
+                                                <svg class="icon youtube">
+                                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg#icon-youtube"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                            </ul>
+                        </div>
+
+        </div>
+
+        <div class="e-footer-details">
+            <a href="https://www.bmt.org">
+                <svg class="icon icon-logo">
+                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg?ver=1#icon-Logo-negative-2022"></use>
+                    
+                </svg>
+            </a>
+
+            
+            <ul>
+
+                        <li>Tel: +44 (0)20 8943 5544</li>
+                            <li>
+                                <br />
+                                <span style="text-decoration:underline;">24/7 Maritime surveying support</span>
+                                <br />
+                                <div>
+                                    Tel: +31 (0) 10 479 0311
+                                </div>
+                                
+                                <br />
+                                <br />
+                            </li>
+
+            </ul>
+        </div>
+
+
+            <div class="e-mobile-social">
+                <ul>
+                        <li>
+                            <a href="/linkedin/">
+                                <svg class="icon linkedin">
+                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg?ver=1#icon-linkedin"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/facebook/">
+                                <svg class="icon facebook">
+                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg?ver=1#icon-facebook"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/youtube/">
+                                <svg class="icon youtube">
+                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/images/icons.svg?ver=1#icon-youtube"></use>
+                                </svg>
+                            </a>
+                        </li>
+                </ul>
+            </div>
+    </div>
+</footer>
+
+    <!-- Covid-19 response banner -->
+
+    <div id="covid-19-response-banner"></div>
+
+    <noscript id="deferred-styles">
+        <link href="/css/core.css?v0.41" type="text/css" rel="stylesheet"/><link href="/css/styles.css?v0.47" type="text/css" rel="stylesheet"/><link href="https://fonts.googleapis.com/icon?family=Material+Icons" type="text/css" rel="stylesheet"/><link href="/css/views/partials/contactPanel.css?v0.1" type="text/css" rel="stylesheet"/><link href="/DependencyHandler.axd?s=L2Fzc2V0cy9ibXQtbmFtZXNwZWNlZC1ib290c3RyYXAtdi0zLTQtMS1ncmlkL2Nzcy9ib290c3RyYXAubWluLmNzczsvYXNzZXRzL3NsaWNrL3NsaWNrLm1pbi5jc3M7&amp;t=Css&amp;cdv=849718963" type="text/css" rel="stylesheet"/>
+    </noscript>
+    
+    <script>
+        document.documentElement.className = "js";
+        var loadDeferredStyles = function () {
+            var addStylesNode = document.getElementById("deferred-styles");
+            var replacement = document.createElement("div");
+            replacement.innerHTML = addStylesNode.textContent;
+            document.body.appendChild(replacement);
+            addStylesNode.parentElement.removeChild(addStylesNode);
+        };
+        var raf = requestAnimationFrame ||
+            mozRequestAnimationFrame ||
+            webkitRequestAnimationFrame ||
+            msRequestAnimationFrame;
+
+        if (raf) raf(function () { window.setTimeout(loadDeferredStyles, 0); });
+        else window.addEventListener('load', loadDeferredStyles);
+    </script>
+    <script defer src="https://use.fontawesome.com/releases/v5.5.0/js/all.js" integrity="sha384-GqVMZRt5Gn7tB9D9q7ONtcp4gtHIUEW/yG7h98J7IpE3kpi+srfFyyB/04OV6pG0" crossorigin="anonymous"></script>
+
+    <!-- Socxo conversion script -->
+    
+
+</body>
+
+<!-- Google Tag Manager (noscript) -->
+
+
+
+
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MB7KZH" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+
+
+
+
+<!-- End Google Tag Manager (noscript) -->
+
+</html>
+
+

@@ -1,0 +1,154 @@
+{
+  "company": {
+    "name": "MARINECARE Consultants Bangladesh Ltd.",
+    "short_name": "MarineCare",
+    "tagline": "Independent Marine Surveying, Inspection, Audit and Consultancy Services",
+    "established_year": 2012,
+    "headquarters": "Chittagong (Chattogram), Bangladesh",
+    "address": "Faruk Chamber (7th floor), 1403 Sk. Mujib Road, Chittagong 4100, Bangladesh",
+    "telephones": [
+      "+880 31 716992",
+      "+880 31 717984"
+    ],
+    "fax": "+880 31 717985",
+    "email": "mail@marinecare-bd.com",
+    "website": "www.marinecare-bd.com",
+    "availability": "24 hours / 365 days rapid response"
+  },
+  "key_personnel": [
+    {
+      "name": "Capt. Zillur R. Bhuiyan",
+      "role": "Managing Director & Principal Consultant",
+      "credentials": "Master Mariner (UK), DipMS (IIMS, UK), Certified Marine Surveyor (NAMS, USA), ISM & ISPS Lead Auditor, Liberia Flag State Inspector",
+      "experience": "Command experience (3 years ocean-going); marine survey & consultancy since 1989; 7+ years Dubai, 2 years Singapore, 8+ years Bangladesh. Specializes in P&I/H&M casualty investigation, JH 2006/010, collision damage, cargo loss control.",
+      "contact": "+880 1922 666111, +880 1718 113111"
+    },
+    {
+      "name": "Capt. M.A. Fasihur Rahman",
+      "role": "Director & Principal Surveyor",
+      "credentials": "Master Mariner, DipMS with Merit (IIMS, UK), Certified Marine Surveyor (Dept of Shipping, Bangladesh)",
+      "experience": "4 years command experience ocean-going vessels; survey & consultancy since 2006. Specializes in incident investigation, warranty surveys, collision damage, pre-demolition, on/off-hire.",
+      "contact": "+880 1714 136110"
+    },
+    {
+      "name": "Engr. Mohammad Elias",
+      "role": "Principal Engineer Surveyor",
+      "credentials": "Certified Marine Surveyor, Ex-Chief Engineer",
+      "experience": "8 years Chief Engineer on ocean-going vessels, 5 years running marine engineering workshop in Bangladesh; survey & consultancy since 2009. Specializes in machinery breakdown, engine overhaul audits, technical diagnostics.",
+      "contact": "+880 1730 047440"
+    }
+  ],
+  "services": [
+    {
+      "id": "casualty-investigation",
+      "category": "Casualty Investigation",
+      "subservices": [
+        "Collision and contact damage matters (speed, angle of blow, hull damage & repair cost assessment)",
+        "Groundings (damage & repair cost assessment)",
+        "Pollution incident investigation, control measures, clean-up & authority liaison",
+        "Damage to fixed and floating objects (pre-existing damage, contributory negligence, consequential loss)",
+        "Machinery breakdown investigation & root-cause analysis"
+      ]
+    },
+    {
+      "id": "risk-assessment",
+      "category": "Risk Assessment (H&M, P&I & Transport Liability)",
+      "subservices": [
+        "Loss Prevention & Risk Assessment for P&I Clubs and H&M Underwriters",
+        "Joint Hull Committee JH 2006/010 A, B & C Surveys",
+        "Pre-Entry & Condition Surveys",
+        "Pre-Purchase Vessel Inspections",
+        "Marine Warranty Surveys"
+      ]
+    },
+    {
+      "id": "cargo-damage-loss-control",
+      "category": "Cargo Damage Surveys & Loss Control",
+      "subservices": [
+        "Dry bulk, bagged, liquid and containerized cargo damage investigation",
+        "Draft, ullage, and tally surveys for loss control",
+        "Mitigation of cargo loss and salvage coordination"
+      ]
+    },
+    {
+      "id": "marine-operations",
+      "category": "Marine Operations Matters",
+      "subservices": [
+        "On / Off Hire Condition Surveys",
+        "Bunker Surveys & Sampling (quantity and quality)",
+        "Cargo Outturn Surveys",
+        "Hatch/Hold Surveys for Shippers & Charterers",
+        "Pre-loading, stowage & discharge supervision including heavy lift operations",
+        "Towage & lashing approvals",
+        "Pre-demolition surveys (Chattogram ship-breaking yards)"
+      ]
+    },
+    {
+      "id": "flag-state-inspection",
+      "category": "Flag State Inspection",
+      "subservices": [
+        "Liberia Flag State (LISCR) - ISM & ISPS Lead Auditor and Safety Inspection"
+      ]
+    },
+    {
+      "id": "maritime-registrar",
+      "category": "Maritime Registrar",
+      "subservices": [
+        "St. Kitts & Nevis International Ship Registry Authorized Representative"
+      ]
+    },
+    {
+      "id": "classification-surveyor",
+      "category": "Classification Society Surveyor",
+      "subservices": [
+        "International Register of Shipping (IRS, Florida, USA) Surveyor"
+      ]
+    },
+    {
+      "id": "isps-consultancy",
+      "category": "ISPS & Port Facility Security",
+      "subservices": [
+        "Recognized Security Organization (RSO) approved by Department of Shipping Bangladesh",
+        "ISPS Consultant to Chittagong Port Authority (CPA) and Mongla Port Authority (MPA)",
+        "Security audits and plans for private port terminals and Inland Container Depots (ICDs)"
+      ]
+    }
+  ],
+  "specialized_equipment": [
+    "Cygnus Instruments Hatchsure Ultrasonic Leak Detector (weather tightness of hatch covers)",
+    "Precision hydrometers for draft surveys & liquid cargo density measurement",
+    "Calibrated digital and analogue thermometers for temperature-sensitive cargo & bunkering",
+    "Portable certified weighing scales",
+    "Digital imaging, video, and audio inspection documentation tools"
+  ],
+  "notable_clientele": {
+    "p_and_i_clubs": [
+      "British Marine Luxembourg SA",
+      "West of England Insurance Services (Luxembourg) S.A.",
+      "North of England P&I Association Limited",
+      "Navigators P&I",
+      "RaetsMarine Insurance B.V.",
+      "South of England Management AG"
+    ],
+    "h_and_m_underwriters": [
+      "Lloyds Syndicates (Hardys, Kiln Beazley, Catlin, RSA)",
+      "Braemar Falconer",
+      "First Capital",
+      "W.K. Webster & Co Ltd."
+    ],
+    "shipping_lines_and_charterers": [
+      "Oldendorff Carriers GmbH & Co. KG",
+      "Norvic Shipping North America Inc.",
+      "Sea Consortium Pte Ltd., Singapore",
+      "Martrade Shipping + Transport GmbH",
+      "T-BULK S.r.l., Italy",
+      "Universal Navigation Pte Ltd., Singapore"
+    ],
+    "energy_and_authorities": [
+      "Chittagong Port Authority (CPA)",
+      "Mongla Port Authority (MPA)",
+      "Cairn Energy Companies in Bangladesh",
+      "NEPC Consortium Power Ltd., Dhaka"
+    ]
+  }
+}
