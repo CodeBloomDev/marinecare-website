@@ -14,7 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "MarineCare | Marine Services & Solutions",
-  description: "Professional marine care, vessel maintenance, and maritime solutions.",
+  description:
+    "Professional marine care, vessel maintenance, and maritime solutions.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

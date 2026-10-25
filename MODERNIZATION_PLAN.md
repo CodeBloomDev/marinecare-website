@@ -10,13 +10,13 @@ The current legacy site (`marinecare-bd.com`) runs on an outdated Drupal archite
 
 ## 2. Competitive & Reference Benchmarking Synthesis
 
-| Reference Platform | Notable Strengths & Patterns | Translation to Modern MarineCare |
-| :--- | :--- | :--- |
-| **Columbia Group** (`columbiagroup.org`) | Executive maritime gravitas, dark navy tones, bold human-centric taglines, strong ESG/leadership focus. | Hero tone: *"Trusted Maritime Intelligence Across the Bay of Bengal & Global Waters."* Sophisticated dark corporate theme with crisp contrast. |
-| **BMT Maritime** (`bmt.org`) | Comprehensive service taxonomy, structured capability matrices, evidence-based technical authority. | 8 clear service pillars with structured sub-items, investigation procedures, and survey scopes. |
-| **DP Marine Bangladesh** (`dpmarine.org`) | Authority via accreditation (IIMS, AVI, IMCA, ISO standards), highlighted surveyor credentials. | Prominent surveyor qualification badges (Master Mariner UK, NAMS-CMS USA, IIMS, LISCR, IRS). |
-| **Swift Logistics** (`swift-bd.com`) | Clear Bangladesh shipping & port focus (Chattogram, Mongla, Payra, ICDs), direct 24/7 dispatch CTAs. | Dedicated 24/7 emergency casualty response helpline banner with one-tap dialing and WhatsApp quick-link. |
-| **Consulting Templates** (Basic, Retro, Ninja) | Quick-service summary cards right below hero, "Why Choose Us" stat counters, client logo grids, multi-column footers. | High-utility card layouts, 4-stat proof bar (35+ years combined experience, 24/7 dispatch, RSO/ISPS approved, global P&I trusted). |
+| Reference Platform                             | Notable Strengths & Patterns                                                                                          | Translation to Modern MarineCare                                                                                                               |
+| :--------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Columbia Group** (`columbiagroup.org`)       | Executive maritime gravitas, dark navy tones, bold human-centric taglines, strong ESG/leadership focus.               | Hero tone: _"Trusted Maritime Intelligence Across the Bay of Bengal & Global Waters."_ Sophisticated dark corporate theme with crisp contrast. |
+| **BMT Maritime** (`bmt.org`)                   | Comprehensive service taxonomy, structured capability matrices, evidence-based technical authority.                   | 8 clear service pillars with structured sub-items, investigation procedures, and survey scopes.                                                |
+| **DP Marine Bangladesh** (`dpmarine.org`)      | Authority via accreditation (IIMS, AVI, IMCA, ISO standards), highlighted surveyor credentials.                       | Prominent surveyor qualification badges (Master Mariner UK, NAMS-CMS USA, IIMS, LISCR, IRS).                                                   |
+| **Swift Logistics** (`swift-bd.com`)           | Clear Bangladesh shipping & port focus (Chattogram, Mongla, Payra, ICDs), direct 24/7 dispatch CTAs.                  | Dedicated 24/7 emergency casualty response helpline banner with one-tap dialing and WhatsApp quick-link.                                       |
+| **Consulting Templates** (Basic, Retro, Ninja) | Quick-service summary cards right below hero, "Why Choose Us" stat counters, client logo grids, multi-column footers. | High-utility card layouts, 4-stat proof bar (35+ years combined experience, 24/7 dispatch, RSO/ISPS approved, global P&I trusted).             |
 
 ---
 
@@ -70,6 +70,7 @@ MarineCare Platform
 ## 4. Visual Design System
 
 ### 4.1 Color Palette
+
 - **Deep Marine Abyssal Navy (`#0A192F` / `#0F172A`)**: Primary background & brand base, conveying maritime authority, safety, and institutional trust.
 - **Oceanic Slate Blue (`#1E293B` / `#334155`)**: Secondary surface color for cards, panels, and table headers.
 - **Electric Cyan / Seafoam Teal (`#06B6D4` / `#14B8A6`)**: Interactive accents, badge highlights, active tab states, and callout icons.
@@ -77,11 +78,13 @@ MarineCare Platform
 - **Pure Polar White (`#FFFFFF`) & Slate Gray (`#94A3B8`)**: High-contrast, WCAG AA compliant typography for effortless reading under direct daylight and mobile viewports.
 
 ### 4.2 Typography
+
 - **Primary Headings & Display**: `Inter` / `Geist Sans` (Bold, tight tracking `-0.02em`, sharp hierarchy).
 - **Body & Technical Specs**: `Inter` (16px base, 1.6 line height for legal and technical survey descriptions).
 - **Numbers & Coordinates**: `Geist Mono` for vessel dimensions, cargo metrics, timestamps, and GPS coordinates.
 
 ### 4.3 Component Patterns
+
 - **Quick-Access Emergency Bar**: Pinned or floating bar with direct click-to-call links for both Principal Surveyors.
 - **Surveyor Credential Cards**: Verified badge chips (Master Mariner, DipMS, NAMS-CMS) with expandable CV details.
 - **Service Modal / Deep-Dive Accordions**: Clean progressive disclosure preventing cognitive overload while retaining technical depth.
@@ -119,4 +122,3 @@ MarineCare Platform
    - Mobile responsive testing (320px to 4K).
    - SEO and structured data verification.
    - Git commit & release packaging.
-
