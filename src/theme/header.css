@@ -1,0 +1,12 @@
+.topbar { background: var(--deep); color: #cfdae4; font-size: 11px; letter-spacing: .02em; }
+.topbar-inner { min-height: 36px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.topbar strong { color: white; font-weight: 600; }
+.topbar-links { display: flex; gap: 26px; }
+.header { background: white; position: relative; z-index: 10; border-bottom: 1px solid var(--line); }
+.header-inner { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+.brand { display: block; width: 210px; flex: none; }
+.brand svg { display: block; width: 100%; height: auto; }
+.nav { display: flex; align-items: center; gap: clamp(18px, 2.5vw, 38px); font-size: 13px; font-weight: 600; }
+.nav a:hover { color: var(--blue); }
+.nav .button { color: white; min-height: 46px; }
+.menu-toggle { display: none; cursor: pointer; border: 1px solid var(--line); background: white; color: var(--ink); padding: 10px 13px; font-weight: 700; }

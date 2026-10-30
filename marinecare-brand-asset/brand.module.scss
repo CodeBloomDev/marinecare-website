@@ -1,0 +1,19 @@
+.brand {
+  padding: 0 var(--brand-inline-padding);
+  margin-bottom: var(--brand-bottom-spacing);
+  max-width: var(--brand-width);
+}
+.logo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.caption {
+  fill: var(--color-logo-caption);
+}
+.navy {
+  fill: var(--color-logo-navy);
+}
+.blue {
+  fill: var(--color-logo-blue);
+}

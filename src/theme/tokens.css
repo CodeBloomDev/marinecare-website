@@ -1,0 +1,17 @@
+:root {
+  --navy: #092346;
+  --color-logo-navy: #092346;
+  --color-logo-blue: #0875b5;
+  --color-logo-caption: #47494c;
+  --deep: #061b36;
+  --blue: #0875b5;
+  --cyan: #48b8cf;
+  --ink: #112b43;
+  --muted: #5c6d7d;
+  --line: #dce5e9;
+  --paper: #f4f7f7;
+  --white: #fff;
+  --max: 1250px;
+  --gutter: clamp(22px, 5vw, 72px);
+  --section: clamp(72px, 8vw, 122px);
+}
