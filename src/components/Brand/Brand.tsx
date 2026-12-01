@@ -1,10 +1,7 @@
-import { brandPaths } from "../../../marinecare-brand-asset/brandPaths";
+import Image from "next/image";
+import logo from "../../../marinecare-brand-asset/logo-cropped.png";
 import { brandTitle } from "../../../marinecare-brand-asset/brandCopy";
 
 export function Brand() {
-  return <svg viewBox="35 140 915 168" role="img" aria-label={brandTitle}>
-    <path d={brandPaths.navy} fill="var(--color-logo-navy)" fillRule="evenodd" />
-    <path d={brandPaths.blue} fill="var(--color-logo-blue)" fillRule="evenodd" />
-    <path d={brandPaths.caption} fill="var(--color-logo-caption)" fillRule="evenodd" />
-  </svg>;
+  return <Image src={logo} alt={brandTitle} style={{ width: "100%", height: "auto", display: "block" }} />;
 }
