@@ -38,3 +38,7 @@
 - Build modular, highly reusable UI primitives (`Button`, `Card`, `Container`, `Badge`, `Heading`).
 - Minimize code duplication across views by sharing foundational components and master utilities.
 
+## 7. Content hierarchy
+- Do not use eyebrow labels above headings. Lead sections with clear headings and supporting copy.
+- Keep the project knowledge base and architecture documentation current when changes affect them.
+

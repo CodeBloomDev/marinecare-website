@@ -1,4 +1,5 @@
 "use client";
+import { ArrowUpRight } from "lucide-react";
 import { services } from "@/data/services";
 export function EnquiryForm() {
   function send(event: React.FormEvent<HTMLFormElement>) {
@@ -17,5 +18,5 @@ export function EnquiryForm() {
     <label className="field">Phone number<input name="Phone" type="tel" autoComplete="tel" /></label>
     <label className="field">Company<input name="Company" autoComplete="organization" /></label>
     <label className="field full">How can we help?<textarea name="Details" required /></label>
-  </div><p className="form-note">This opens an email draft in your email app. Please send the draft to complete your enquiry.</p><button className="button" type="submit">Prepare enquiry email ↗</button></form>;
+  </div><p className="form-note">This opens an email draft in your email app. Please send the draft to complete your enquiry.</p><button className="button" type="submit">Prepare enquiry email <ArrowUpRight aria-hidden="true" size="1em" /></button></form>;
 }

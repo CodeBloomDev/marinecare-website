@@ -14,4 +14,5 @@
   --max: 1250px;
   --gutter: clamp(22px, 5vw, 72px);
   --section: clamp(72px, 8vw, 122px);
+  --footer-brand-gap: 20px;
 }

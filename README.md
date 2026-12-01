@@ -26,6 +26,15 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 - `tsconfig.json` - TypeScript configuration
 - `eslint.config.mjs` - ESLint configuration
 
+## Content and layout
+
+- Page introductions use `src/components/PageIntro` for a title and description.
+- Sections lead with headings and supporting copy. Do not add eyebrow labels.
+- Shared styles live in `src/theme/`. Update this knowledge base and relevant architecture documentation when changes affect them.
+- The shared `Brand` uses the cropped original PNG. The footer uses a transparent light variant with white lettering and the original blue artwork.
+- Footer logo-to-description spacing is controlled by `--footer-brand-gap` in the theme tokens.
+- Desktop header navigation is evenly spaced within the content width; mobile navigation stacks vertically.
+
 ## Available Scripts
 
 - `npm run dev` - Starts the development server.

@@ -1,6 +1,5 @@
 .page-hero { background: var(--deep); color: white; padding-block: 82px 90px; }
-.page-hero .eyebrow { color: #79cfdd; }
-.page-hero h1 { font-size: clamp(40px, 5vw, 68px); margin: 24px 0 16px; max-width: 850px; line-height: 1.08; }
+.page-hero h1 { font-size: clamp(40px, 5vw, 68px); margin: 0 0 16px; max-width: 850px; line-height: 1.08; }
 .page-hero p { max-width: 700px; color: #c3d3df; margin: 0; }
 .content-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 8%; }
 .content-grid h2 { font-size: 32px; }
@@ -16,7 +15,7 @@
 .profile .role { color: var(--blue); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; }
 .contact-band { background: #eaf3f4; }
 .contact-band .container { display: flex; justify-content: space-between; align-items: center; gap: 30px; }
-.contact-band h2 { margin: 16px 0 8px; }
+.contact-band h2 { margin: 0 0 8px; }
 .contact-band p { margin: 0; color: var(--muted); }
 .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .field { display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 700; }
@@ -26,7 +25,8 @@
 .form-note { color: var(--muted); font-size: 13px; }
 .footer { background: var(--deep); color: #b7c9d6; padding: 65px 0 24px; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 50px; }
-.footer-brand { background: white; padding: 12px; width: 220px; }
+.footer-brand { width: 220px; }
+.footer-brand + p { margin-top: var(--footer-brand-gap); }
 .footer p { font-size: 13px; max-width: 340px; }
 .footer h3 { color: white; font-size: 13px; letter-spacing: .05em; margin-bottom: 22px; }
 .footer-links { display: grid; gap: 13px; font-size: 13px; }

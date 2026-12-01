@@ -6,21 +6,21 @@
     "semantic_hash": ""
   },
   "next.config.ts": {
-    "mtime": 1792926208.2655911,
-    "seen": 1792928854.544607,
-    "ast_hash": "269c414be7f67b30f505aace194ab393",
+    "mtime": 1796098248.5699275,
+    "seen": 1796101868.744954,
+    "ast_hash": "49ea615fa0429f9c67d8d384734c50d0",
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1792926261.7349067,
-    "seen": 1792928854.544608,
-    "ast_hash": "76cf82ef244df27f950c3cc6ce9bcd07",
+    "mtime": 1796101689.5968664,
+    "seen": 1796101868.7449548,
+    "ast_hash": "2af8d373e30a168a3062f6a7825ec1c7",
     "semantic_hash": ""
   },
   "postcss.config.mjs": {
-    "mtime": 1792926184.521891,
-    "seen": 1792928854.544608,
-    "ast_hash": "940634c42d02c5296805f5817e932cf9",
+    "mtime": 1796097287.2340245,
+    "seen": 1796101868.7449548,
+    "ast_hash": "239f3ebf717465dc636818a1a619398d",
     "semantic_hash": ""
   },
   "resources/content_inventory/marinecare_data.json": {
@@ -42,39 +42,39 @@
     "semantic_hash": ""
   },
   "src/app/layout.tsx": {
-    "mtime": 1792925828.9320922,
-    "seen": 1792928854.544611,
-    "ast_hash": "fd8c7ab429744ce13f7cdb6da87119fc",
+    "mtime": 1793346166.9713936,
+    "seen": 1796101868.744961,
+    "ast_hash": "c99b138fd3d31be7ecc87a73031b91a8",
     "semantic_hash": ""
   },
   "src/app/page.tsx": {
-    "mtime": 1792926163.0525284,
-    "seen": 1792928854.544611,
-    "ast_hash": "c268f3ee54156cee33fdd20a94cb2c28",
+    "mtime": 1793346166.949318,
+    "seen": 1796101868.744962,
+    "ast_hash": "7acd2afa92f9a4c8705732c1f2fca84a",
     "semantic_hash": ""
   },
   "tsconfig.json": {
-    "mtime": 1792925748.7026763,
-    "seen": 1792928854.5446122,
+    "mtime": 1793345459.5401573,
+    "seen": 1796101868.744971,
     "ast_hash": "ee17fd1c97c735e9f3564e3f5251f125",
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1792925801.6155558,
-    "seen": 1792928854.5446122,
-    "ast_hash": "c98dbebb744eadc1acc4b9f58bfe0f42",
+    "mtime": 1793340898.477419,
+    "seen": 1796101868.744972,
+    "ast_hash": "065855969a97cfab78335479776063a6",
     "semantic_hash": ""
   },
   "MODERNIZATION_PLAN.md": {
-    "mtime": 1792928465.9323854,
-    "seen": 1792928854.5446131,
-    "ast_hash": "7a2031e45ef1264128f8a42c97443ed3",
+    "mtime": 1792930593.907776,
+    "seen": 1796101868.744973,
+    "ast_hash": "277dde818657294a8d0332773f14ecf1",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1792925837.0668468,
-    "seen": 1792928854.5446131,
-    "ast_hash": "7a5a406fc0122b88f96d642c27d713b9",
+    "mtime": 1796102201.556148,
+    "seen": 1796102212.259229,
+    "ast_hash": "ea957c4aadcd7762a0d9607976dfb103",
     "semantic_hash": ""
   },
   "resources/scraped/benchmarks/basic_template.html": {
@@ -233,34 +233,190 @@
     "ast_hash": "1f41b1c086a960d1a9eba44628043c22",
     "semantic_hash": ""
   },
-  "public/file.svg": {
-    "mtime": 1792925748.701201,
-    "seen": 1792928854.544626,
-    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+  "marinecare-brand-asset/Brand.tsx": {
+    "mtime": 1796099185.4993587,
+    "seen": 1796101868.744951,
+    "ast_hash": "5592c70c33a4bc8286a405d24ed6223c",
     "semantic_hash": ""
   },
-  "public/globe.svg": {
-    "mtime": 1792925748.7014644,
-    "seen": 1792928854.544627,
-    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+  "marinecare-brand-asset/brandCopy.ts": {
+    "mtime": 1796099185.5066588,
+    "seen": 1796101868.744952,
+    "ast_hash": "eb2b0c0230c16c4c611d34f52b1d4193",
     "semantic_hash": ""
   },
-  "public/next.svg": {
-    "mtime": 1792925748.7013307,
-    "seen": 1792928854.544627,
-    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+  "marinecare-brand-asset/brandPaths.ts": {
+    "mtime": 1796099185.5073812,
+    "seen": 1796101868.7449532,
+    "ast_hash": "d4d4f813467ba2fd6706fbc93567a3d0",
     "semantic_hash": ""
   },
-  "public/vercel.svg": {
-    "mtime": 1792925748.701553,
-    "seen": 1792928854.544628,
-    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+  "src/app/about/page.tsx": {
+    "mtime": 1796101862.5481713,
+    "seen": 1796101868.7449589,
+    "ast_hash": "3a18d6631429d274eb1c829058677f48",
     "semantic_hash": ""
   },
-  "public/window.svg": {
-    "mtime": 1792925748.7015915,
-    "seen": 1792928854.544629,
-    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+  "src/app/assignments/page.tsx": {
+    "mtime": 1796101862.5492017,
+    "seen": 1796101868.74496,
+    "ast_hash": "7fd00cf52ab519e7c9d2ebc566cb0442",
+    "semantic_hash": ""
+  },
+  "src/app/contact/page.tsx": {
+    "mtime": 1796101862.5484884,
+    "seen": 1796101868.74496,
+    "ast_hash": "4c36d6d909deb82df8c0c56a351fd875",
+    "semantic_hash": ""
+  },
+  "src/app/equipment/page.tsx": {
+    "mtime": 1796101862.549065,
+    "seen": 1796101868.744961,
+    "ast_hash": "197d7330ba0c956e107d71a5e86dba1c",
+    "semantic_hash": ""
+  },
+  "src/app/services/[slug]/page.tsx": {
+    "mtime": 1796101842.8528957,
+    "seen": 1796101868.7449632,
+    "ast_hash": "517ef5f7079a37ae91e1d337c11366ff",
+    "semantic_hash": ""
+  },
+  "src/app/services/page.tsx": {
+    "mtime": 1796101862.549334,
+    "seen": 1796101868.7449632,
+    "ast_hash": "e52919eb75c0731dd5d539b13056200b",
+    "semantic_hash": ""
+  },
+  "src/components/Brand/Brand.tsx": {
+    "mtime": 1796102201.432379,
+    "seen": 1796102212.2592158,
+    "ast_hash": "084ed214e3fae85f75bfbb8fa378a436",
+    "semantic_hash": ""
+  },
+  "src/components/Brand/index.ts": {
+    "mtime": 1793346227.2696753,
+    "seen": 1796101868.7449641,
+    "ast_hash": "b6daff44b55876e4a9e8d76ad7716d75",
+    "semantic_hash": ""
+  },
+  "src/components/EnquiryForm/EnquiryForm.tsx": {
+    "mtime": 1796101699.370324,
+    "seen": 1796101868.744965,
+    "ast_hash": "e80f4324cb107cbe170ac072827de950",
+    "semantic_hash": ""
+  },
+  "src/components/EnquiryForm/index.ts": {
+    "mtime": 1793346254.9011242,
+    "seen": 1796101868.744965,
+    "ast_hash": "ea848e4379875446240cbdfb5417fda5",
+    "semantic_hash": ""
+  },
+  "src/components/Footer/Footer.tsx": {
+    "mtime": 1796102201.4712067,
+    "seen": 1796102212.259219,
+    "ast_hash": "2019fcb0203f975201f5ffcc1f38a51f",
+    "semantic_hash": ""
+  },
+  "src/components/Footer/index.ts": {
+    "mtime": 1793346227.4847841,
+    "seen": 1796101868.7449658,
+    "ast_hash": "42ffbeb2f6c494428d6a15cb4d7d0635",
+    "semantic_hash": ""
+  },
+  "src/components/Header/Header.constants.ts": {
+    "mtime": 1793346227.3395662,
+    "seen": 1796101868.744967,
+    "ast_hash": "fe2517a5e7914d75eb71082aba6c40c5",
+    "semantic_hash": ""
+  },
+  "src/components/Header/Header.tsx": {
+    "mtime": 1796101708.384831,
+    "seen": 1796101868.744967,
+    "ast_hash": "cbde247e123392c1db9d8e5c33acc754",
+    "semantic_hash": ""
+  },
+  "src/components/Header/index.ts": {
+    "mtime": 1793346227.3906693,
+    "seen": 1796101868.744967,
+    "ast_hash": "b1b15bc1230f82de4a9e3666dbdaa0a1",
+    "semantic_hash": ""
+  },
+  "src/components/Home/Home.tsx": {
+    "mtime": 1796101842.8532398,
+    "seen": 1796101868.744968,
+    "ast_hash": "746256e11ba4d126d2c25e8d1417cb57",
+    "semantic_hash": ""
+  },
+  "src/components/Home/index.ts": {
+    "mtime": 1793346227.6601894,
+    "seen": 1796101868.744968,
+    "ast_hash": "04b6e0693856f0bdd087f591316be54e",
+    "semantic_hash": ""
+  },
+  "src/components/PageIntro/PageIntro.tsx": {
+    "mtime": 1796101842.8539972,
+    "seen": 1796101868.744969,
+    "ast_hash": "d5e586f68228ec9e256fb9ee9c505b86",
+    "semantic_hash": ""
+  },
+  "src/components/PageIntro/index.ts": {
+    "mtime": 1793346254.4943037,
+    "seen": 1796101868.744969,
+    "ast_hash": "cb451e52b405b5bb8d4e106489facfab",
+    "semantic_hash": ""
+  },
+  "src/data/company.ts": {
+    "mtime": 1793346227.5759947,
+    "seen": 1796101868.74497,
+    "ast_hash": "2c2f79797948d34c607be67ef8c7124a",
+    "semantic_hash": ""
+  },
+  "src/data/services.ts": {
+    "mtime": 1793346227.5541625,
+    "seen": 1796101868.74497,
+    "ast_hash": "1739c39c386cdb2942b19def409522a4",
+    "semantic_hash": ""
+  },
+  "MASTER_INSTRUCTIONS.md": {
+    "mtime": 1796101856.2408507,
+    "seen": 1796101868.744972,
+    "ast_hash": "665cd88ac5bf49afee55ed11fd044a09",
+    "semantic_hash": ""
+  },
+  "marinecare-brand-asset/README.md": {
+    "mtime": 1796102206.4384341,
+    "seen": 1796102212.25923,
+    "ast_hash": "58b888f562341aec2a084e956dbac572",
+    "semantic_hash": ""
+  },
+  "resources/MarineCare_Website_Gap_Analysis_Updated.pdf": {
+    "mtime": 1793340312.2029562,
+    "seen": 1796101868.744992,
+    "ast_hash": "13d8aa29b69df7abd67be6973c695cfc",
+    "semantic_hash": ""
+  },
+  "marinecare-brand-asset/ChatGPT Image Oct 30, 2026, 01_32_17 PM.png": {
+    "mtime": 1796099185.5020282,
+    "seen": 1796101868.744992,
+    "ast_hash": "043a729a931cc13895210595c5a98706",
+    "semantic_hash": ""
+  },
+  "src/app/icon.svg": {
+    "mtime": 1793347021.7578304,
+    "seen": 1796101868.744993,
+    "ast_hash": "a36644d40b9ac4a8cb6f69a0b1fe635e",
+    "semantic_hash": ""
+  },
+  "marinecare-brand-asset/logo-cropped.png": {
+    "mtime": 1796102181.3577237,
+    "seen": 1796102212.25925,
+    "ast_hash": "e12cc03dd92670ab9986b52de6caab94",
+    "semantic_hash": ""
+  },
+  "marinecare-brand-asset/logo-footer.png": {
+    "mtime": 1796102181.3774006,
+    "seen": 1796102212.25925,
+    "ast_hash": "210162a413df0074883a633876d8d07d",
     "semantic_hash": ""
   }
 }
