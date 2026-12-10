@@ -1,0 +1,57 @@
+{
+  "framework": null,
+  "buildCommand": "pnpm build",
+  "outputDirectory": "out",
+  "redirects": [
+    {
+      "source": "/instruct",
+      "destination": "/contact/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/welcome",
+      "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/services",
+      "destination": "/services/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/principal-surveyors",
+      "destination": "/surveyors/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/equipment",
+      "destination": "/equipment/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/contact-us",
+      "destination": "/contact/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/clientele",
+      "destination": "/clients/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/standard-terms-conditions",
+      "destination": "/terms/",
+      "statusCode": 301
+    },
+    {
+      "source": "/what_we_do",
+      "destination": "/assignments/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/:id(\\d+(?:-\\d+)?)",
+      "destination": "/assignments/",
+      "statusCode": 301
+    }
+  ]
+}

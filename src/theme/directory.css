@@ -1,0 +1,95 @@
+.serviceGrid,
+.cards,
+.firmGrid,
+.portGrid {
+  display: grid;
+  gap: var(--gap);
+}
+.serviceGrid {
+  grid-template-columns: repeat(3, 1fr);
+}
+.serviceGrid a,
+.profileCard {
+  position: relative;
+  display: block;
+  text-decoration: none;
+  padding: 1.6rem;
+  background: var(--paper);
+  border: var(--rule);
+  border-radius: var(--radius);
+}
+.serviceGrid a:hover,
+.profileCard:hover {
+  border-color: var(--blue);
+  background: var(--tint);
+}
+.serviceIcon {
+  width: 1.7rem;
+  height: 1.7rem;
+  color: var(--blue);
+  stroke-width: 1.5;
+}
+.serviceGrid h3 {
+  margin: 1.6rem 0 0.65rem;
+}
+.serviceGrid p {
+  font-size: var(--small);
+}
+.corner {
+  position: absolute;
+  top: var(--gap);
+  right: var(--gap);
+  color: var(--blue);
+}
+.cards,
+.firmGrid {
+  grid-template-columns: repeat(3, 1fr);
+}
+.profileCard img {
+  object-fit: cover;
+  display: block;
+  margin-bottom: var(--gap);
+  border-radius: var(--radius);
+}
+.profileCard h3 {
+  margin: 0.5rem 0;
+}
+.profileCard small,
+.firmGrid small {
+  color: var(--deep);
+  font-size: 0.7rem;
+}
+.firmGrid {
+  gap: 0;
+}
+.firmGrid > div,
+.portGrid div {
+  padding: 1.4rem 0.5rem;
+  border-top: var(--rule);
+}
+.firmGrid small {
+  display: block;
+  margin-top: 0.55rem;
+}
+.cards figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+}
+.cards figcaption {
+  margin-top: 0.65rem;
+  color: var(--muted);
+  font-size: var(--small);
+}
+.portGrid {
+  grid-template-columns: repeat(4, 1fr);
+}
+.portGrid div {
+  gap: 0.6rem;
+  font: 1.4rem var(--serif);
+}
+.portGrid svg {
+  color: var(--blue);
+}

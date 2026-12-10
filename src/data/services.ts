@@ -1,8 +1,63 @@
 export const services = [
-  { id: "surveys-inspections", title: "Surveys & inspections", description: "Independent condition, risk and pre-entry assessments for vessels and marine interests.", scope: ["P&I pre-entry and condition surveys", "H&M risk assessment and loss prevention", "Pre-purchase inspections", "Marine warranty and JH 2006/010 surveys"] },
-  { id: "cargo-loss-control", title: "Cargo & loss control", description: "Practical support for cargo damage, quantity disputes and loss prevention.", scope: ["Dry bulk, bagged, liquid and container cargo surveys", "Draft, ullage and tally surveys", "Cargo damage investigation and loss mitigation", "Cargo outturn and discharge supervision"] },
-  { id: "casualty-claims", title: "Casualty & claims", description: "Investigation and technical support when incidents put vessels, cargo or operations at risk.", scope: ["Collision, contact and grounding investigations", "Hull damage and repair cost assessment", "Pollution incidents and authority liaison", "Machinery breakdown investigation"] },
-  { id: "marine-operations", title: "Marine operations", description: "Survey attendance and oversight throughout vessel and cargo operations.", scope: ["On- and off-hire condition surveys", "Bunker quantity and sampling surveys", "Pre-loading, stowage and heavy lift supervision", "Towage, lashing and pre-demolition surveys"] },
-  { id: "flag-state-security", title: "Flag state & security", description: "Inspection and advisory support for vessel safety and port facility security.", scope: ["Flag state safety inspection", "ISM and ISPS audits", "Port facility security assessments and plans", "Classification society survey support"] },
-  { id: "consultancy", title: "Marine consultancy", description: "Nautical and engineering expertise for insurers, owners, charterers and port interests.", scope: ["Technical advice and independent reporting", "P&I and hull and machinery matters", "Casualty management and claims support", "Marine risk and loss prevention"] },
+  {
+    slug: "insurance-surveys",
+    title: "Insurance surveys",
+    description:
+      "Condition and risk assessments for P&I clubs, H&M insurers and prospective buyers.",
+    scope: [
+      "P&I pre-entry and condition surveys",
+      "H&M risk and condition surveys",
+      "JH 2006/010 A, B & C surveys",
+      "Pre-purchase inspections and warranty surveys",
+    ],
+  },
+  {
+    slug: "casualty-claims",
+    title: "Casualty and claims",
+    description:
+      "Independent investigation of damage to vessels, machinery and marine infrastructure.",
+    scope: [
+      "Collision and grounding",
+      "Pollution incidents",
+      "Damage to fixed and floating objects",
+      "Machinery breakdown and repair assessment",
+    ],
+  },
+  {
+    slug: "cargo-loss-control",
+    title: "Cargo damage and loss control",
+    description:
+      "Establish cargo condition and quantity, document damage and identify practical measures to limit loss.",
+    scope: [
+      "Cargo damage and loss mitigation",
+      "Draft and ullage surveys",
+      "Tally and outturn surveys",
+      "Documentation of loading and discharge condition",
+    ],
+  },
+  {
+    slug: "marine-operations",
+    title: "Marine operations",
+    description:
+      "Attendance during charter handovers, cargo handling and vessel operations.",
+    scope: [
+      "On/off-hire and bunker quantity and quality surveys",
+      "Hatch and hold inspections",
+      "Loading and discharge supervision",
+      "Towage and lashing approvals",
+      "Pre-demolition surveys",
+    ],
+  },
+  {
+    slug: "flag-registry-class",
+    title: "Flag, registry, class and ISPS",
+    description:
+      "Inspection and security work within the scope of the relevant appointment.",
+    scope: [
+      "Flag and registry inspections",
+      "Classification survey support",
+      "ISPS assessments and RSO work",
+      "Confirm current authority and scope with a principal before instruction.",
+    ],
+  },
 ];

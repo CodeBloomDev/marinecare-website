@@ -1,0 +1,44 @@
+import { createReadStream } from "node:fs";
+import { stat } from "node:fs/promises";
+import { resolve, extname, sep } from "node:path";
+const root = resolve("out");
+const mime = {
+  ".css": "text/css",
+  ".js": "text/javascript",
+  ".json": "application/json",
+  ".svg": "image/svg+xml",
+  ".webmanifest": "application/manifest+json",
+  ".png": "image/png",
+  ".ico": "image/x-icon",
+  ".webp": "image/webp",
+  ".xml": "application/xml",
+  ".html": "text/html",
+  ".txt": "text/plain",
+};
+export async function servePage(url, res) {
+  if (url.pathname.replace(/\/$/, "") === "/instruct") {
+    res.writeHead(301, { Location: "/contact/" + url.search });
+    res.end();
+    return;
+  }
+  let file = resolve(root, "." + decodeURIComponent(url.pathname));
+  if (file !== root && !file.startsWith(root + sep)) {
+    res.writeHead(403);
+    res.end();
+    return;
+  }
+  try {
+    if ((await stat(file)).isDirectory()) file = resolve(file, "index.html");
+    await stat(file);
+  } catch {
+    res.statusCode = 404;
+    file = resolve(root, "404.html");
+  }
+  res.setHeader(
+    "content-type",
+    mime[extname(file)] || "application/octet-stream",
+  );
+  createReadStream(file)
+    .on("error", () => res.destroy())
+    .pipe(res);
+}

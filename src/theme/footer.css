@@ -1,0 +1,95 @@
+.sectionHead {
+  justify-content: space-between;
+  gap: var(--gap);
+  margin-bottom: var(--wide);
+}
+.tint,
+.band,
+.panel {
+  background: var(--tint);
+}
+.band {
+  text-align: center;
+}
+.band p {
+  margin: var(--gap);
+}
+.band .button {
+  margin: auto;
+}
+footer {
+  background: var(--dark);
+  color: white;
+  font-size: var(--small);
+}
+.footgrid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 0.85fr 1.3fr;
+  gap: var(--wide);
+  padding-block: var(--wide);
+}
+footer p,
+footer a {
+  color: var(--footText);
+}
+footer p {
+  margin-top: var(--gap);
+}
+footer nav a {
+  display: block;
+  width: fit-content;
+  padding-block: calc(var(--unit) / 2);
+}
+footer a {
+  text-decoration: none;
+}
+.footgrid strong {
+  display: block;
+  margin-bottom: var(--unit);
+}
+footer a:focus-visible {
+  outline-color: var(--footText);
+}
+.footerContact {
+  display: grid;
+  gap: var(--unit);
+  font-style: normal;
+  color: var(--footText);
+}
+.footerContact a,
+.addressRow,
+.phoneRow {
+  display: flex;
+  align-items: center;
+  gap: var(--unit);
+}
+.phoneRow {
+  flex-wrap: wrap;
+  column-gap: var(--gap);
+}
+.addressRow {
+  align-items: baseline;
+}
+.footerContact svg {
+  width: var(--normal);
+  height: var(--normal);
+  align-self: flex-start;
+  margin-top: calc(var(--unit) / 2);
+}
+.footerContact .chatLink {
+  font-size: var(--tiny);
+}
+.footerNav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  column-gap: var(--gap);
+}
+.footerNav strong {
+  grid-column: 1 / -1;
+}
+.copyright {
+  padding-block: var(--gap);
+  border-top: 1px solid #586568;
+  color: var(--footText);
+}

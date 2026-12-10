@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://marinecare-bd.com/sitemap.xml

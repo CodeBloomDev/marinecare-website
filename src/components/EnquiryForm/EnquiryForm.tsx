@@ -1,22 +1,92 @@
 "use client";
-import { ArrowUpRight } from "lucide-react";
-import { services } from "@/data/services";
+import Link from "next/link";
+import { useRef, useState } from "react";
+import f from "@/data/form.json";
+import { Fields } from "./Fields";
 export function EnquiryForm() {
-  function send(event: React.FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const data = new FormData(event.currentTarget);
-    const body = Array.from(data.entries()).map(([key, value]) => `${key}: ${value}`).join("\n");
-    window.location.href = `mailto:mail@marinecare-bd.com?subject=${encodeURIComponent("Marine survey enquiry")}&body=${encodeURIComponent(body)}`;
+  const [busy, setBusy] = useState(false),
+    [message, setMessage] = useState(""),
+    [failed, setFailed] = useState(false);
+  const [survey, setSurvey] = useState(false);
+  const status = useRef<HTMLParagraphElement>(null);
+  async function submit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    if (busy) return;
+    const form = e.currentTarget;
+    setBusy(true);
+    setFailed(false);
+    setMessage(f.sending);
+    try {
+      const r = await fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { Accept: "application/json" },
+      });
+      if (r.status === 413) throw Error(f.hint);
+      const result = await r.json();
+      if (!r.ok) throw Error(result.message || f.failure);
+      form.reset();
+      setSurvey(false);
+      setMessage(f.success);
+    } catch (err) {
+      setFailed(true);
+      setMessage(
+        err instanceof Error && err.name === "Error" ? err.message : f.failure,
+      );
+    } finally {
+      setBusy(false);
+      requestAnimationFrame(() => status.current?.focus());
+    }
   }
-  return <form onSubmit={send}><div className="form-grid">
-    <label className="field">Service<select name="Service" required defaultValue=""><option value="" disabled>Select a service</option>{services.map((service) => <option key={service.id}>{service.title}</option>)}<option>Other enquiry</option></select></label>
-    <label className="field">Vessel / IMO number (if applicable)<input name="Vessel / IMO" /></label>
-    <label className="field">Port / location<input name="Port / location" required /></label>
-    <label className="field">Requested attendance date<input name="Requested attendance date" type="date" /></label>
-    <label className="field">Your name<input name="Name" autoComplete="name" required /></label>
-    <label className="field">Email address<input name="Email" type="email" autoComplete="email" required /></label>
-    <label className="field">Phone number<input name="Phone" type="tel" autoComplete="tel" /></label>
-    <label className="field">Company<input name="Company" autoComplete="organization" /></label>
-    <label className="field full">How can we help?<textarea name="Details" required /></label>
-  </div><p className="form-note">This opens an email draft in your email app. Please send the draft to complete your enquiry.</p><button className="button" type="submit">Prepare enquiry email <ArrowUpRight aria-hidden="true" size="1em" /></button></form>;
+  return (
+    <form
+      action="/api/contact"
+      method="post"
+      encType="multipart/form-data"
+      onSubmit={submit}
+    >
+      <iframe src="/api/contact?check=1" title={f.security} hidden />
+      <label>
+        {f.kind}
+        <select
+          name="kind"
+          defaultValue="contact"
+          onChange={(e) => setSurvey(e.target.value === "instruction")}
+        >
+          <option value="contact">{f.general}</option>
+          <option value="instruction">{f.surveyRequest}</option>
+        </select>
+      </label>
+      <label className="trap" aria-hidden>
+        {f.trap}
+        <input tabIndex={-1} autoComplete="off" name="website" />
+      </label>
+      <p>{f.required}</p>
+      <Fields />
+      {survey && <Fields survey />}
+      <noscript>
+        <details>
+          <summary>{f.surveyDetails}</summary>
+          <Fields survey optional />
+        </details>
+      </noscript>
+      <label className="consent">
+        <input required type="checkbox" name="consent" value="yes" />{" "}
+        {f.consent} <Link href="/terms/">{f.terms}</Link> {f.and}{" "}
+        <Link href="/privacy/">{f.privacy}</Link>.
+      </label>
+      <button className="button" disabled={busy}>
+        {busy ? f.sending : f.send}
+      </button>
+      <p
+        className="status"
+        role="status"
+        aria-live="polite"
+        tabIndex={-1}
+        ref={status}
+      >
+        {message} {failed && <a href={"mailto:" + f.email}>{f.email}</a>}
+      </p>
+    </form>
+  );
 }

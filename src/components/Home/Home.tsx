@@ -1,15 +1,92 @@
-import { ArrowUpRight } from "lucide-react";
-import Link from "next/link";
-import { services } from "@/data/services";
-import { people } from "@/data/company";
+import Image from "next/image";
+import { ArrowDownRight, ShieldCheck } from "lucide-react";
+import { office } from "@/data/office";
+import { copy as c, navLabels } from "@/data/copy";
+import { Action, SectionHead } from "../Links/Links";
+import { Firms, Gallery, Ports, Services, Team } from "../Directory/Directory";
 export function Home() {
-  return <main id="main">
-    <section className="hero"><div className="container hero-inner"><div className="hero-copy"><div className="eyebrow">Independent expertise. Local knowledge.</div><h1>Clarity when it matters <em>at sea.</em></h1><p>Independent marine surveying and consultancy in Bangladesh. Local knowledge, technical expertise and a rapid response when you need it.</p><div className="hero-actions"><Link className="button button-light" href="/contact">Request a surveyor <ArrowUpRight aria-hidden="true" size="1em" /></Link><a className="hero-call" href="tel:+8801922666111">Call +880 1922 666111 &nbsp; <ArrowUpRight aria-hidden="true" size="1em" /></a></div></div></div><span className="hero-meta">Chattogram, Bangladesh &nbsp; / &nbsp; Marine expertise</span></section>
-    <section className="trust"><div className="container trust-inner"><div className="trust-lead">Practical expertise.<br />A dependable response.</div><div className="trust-item">24 hours / 365 days<small>Response availability</small></div><div className="trust-item">Marine professionals<small>Nautical & engineering disciplines</small></div><div className="trust-item">Based in Chattogram<small>Serving the maritime industry</small></div></div></section>
-    <section className="section"><div className="container"><div className="section-head"><div><div className="eyebrow">What we do</div><h2>Expertise across the maritime landscape.</h2></div><p>From routine attendance to complex casualties, our team brings independent judgement to every instruction.</p></div><div className="services-grid">{services.map((service, index) => <Link className="service-card" href={`/services/${service.id}`} key={service.id}><span className="service-num">0{index + 1} / SERVICE</span><h3>{service.title}</h3><p>{service.description}</p><span className="text-link">Explore service <ArrowUpRight aria-hidden="true" size="1em" /></span></Link>)}</div></div></section>
-    <section className="section about-band"><div className="container about-grid"><div className="about-visual" role="img" aria-label="Marine operations in Bangladesh" /><div className="about-copy"><div className="eyebrow">About MarineCare</div><h2>Local insight. Independent perspective.</h2><p>Based in Chattogram, MarineCare brings together experienced Master Mariners, Marine Engineers, Naval Architects and cargo surveyors.</p><p>We support insurers, shipowners, charterers and the port and shipping industry with clear, practical advice.</p><Link className="text-link" href="/about">Meet our surveyors <ArrowUpRight aria-hidden="true" size="1em" /></Link></div></div></section>
-    <section className="section"><div className="container"><div className="section-head"><div><div className="eyebrow">The people behind the work</div><h2>Experienced minds. Sound judgement.</h2></div><p>Our leadership combines nautical and engineering experience with hands-on survey expertise.</p></div><div className="profile-grid">{people.map((person) => <article className="profile" key={person.name}><span className="role">{person.role}</span><h3>{person.name}</h3><p>{person.credentials}</p><Link className="text-link" href="/about">View experience <ArrowUpRight aria-hidden="true" size="1em" /></Link></article>)}</div></div></section>
-    <ContactBand />
-  </main>;
+  return (
+    <>
+      <section className="hero wrap">
+        <div className="heroCopy">
+          <p className="eyebrow">
+            <i />
+            {c.eyebrow}
+          </p>
+          <h1>
+            {c.hero}
+            <br />
+            <em>{c.region}</em>
+          </h1>
+          <p className="lead">{c.lead}</p>
+          <div className="actions">
+            <Action />
+            <a className="textLink" href="#services">
+              {c.explore}
+              <ArrowDownRight />
+            </a>
+          </div>
+        </div>
+        <figure className="heroPhoto">
+          <Image
+            src="/media/deck.webp"
+            alt={c.deckAlt}
+            fill
+            priority
+            sizes="(max-width: 740px) 100vw, 48vw"
+          />
+          <figcaption>
+            <span>{c.archive}</span>
+            {c.caption}
+          </figcaption>
+        </figure>
+      </section>
+      <div className="proof">
+        <div className="wrap">
+          <span className="eyebrow">
+            <ShieldCheck />
+            {c.members}
+          </span>
+          {office.memberships.map((n) => (
+            <strong key={n}>{n}</strong>
+          ))}
+        </div>
+      </div>
+      <section className="wrap section" id="services">
+        <SectionHead title={c.services} to="services" label={c.allServices} />
+        <Services />
+      </section>
+      <section className="tint">
+        <div className="wrap section">
+          <SectionHead title={c.team} to="surveyors" label={c.allTeam} />
+          <Team />
+        </div>
+      </section>
+      <section className="wrap section">
+        <SectionHead title={c.firms} to="clients" label={navLabels.clients} />
+        <Firms />
+      </section>
+      <section className="tint">
+        <div className="wrap section">
+          <SectionHead title={c.work} to="assignments" label={c.allWork} />
+          <Gallery />
+        </div>
+      </section>
+      <section className="wrap section">
+        <SectionHead
+          title={c.coverage}
+          to="coverage"
+          label={navLabels.coverage}
+        />
+        <Ports />
+      </section>
+      <div className="band">
+        <div className="wrap section">
+          <h2>{c.contact}</h2>
+          <p>{c.contactText}</p>
+          <Action />
+        </div>
+      </div>
+    </>
+  );
 }
-export function ContactBand() { return <section className="section contact-band"><div className="container"><div><div className="eyebrow">Ready when you need us</div><h2>Let’s discuss your instruction.</h2><p>Tell us what you need, where and when. Our team is available around the clock.</p></div><Link className="button" href="/contact">Contact MarineCare <ArrowUpRight aria-hidden="true" size="1em" /></Link></div></section>; }

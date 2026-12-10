@@ -1,0 +1,33 @@
+{
+  "title": "Order, Payment and Refund Policy",
+  "clauses": [
+    [
+      "Placing an instruction",
+      "Use the instruction form or contact us by email, telephone or WhatsApp. We confirm the scope, estimated fee and attendance arrangements in writing. Tell us promptly if the vessel’s schedule or the work changes."
+    ],
+    [
+      "Fees, expenses and currency",
+      "Our fee basis is [FEE BASIS, e.g. per attendance, daily or hourly rate]. We charge travel, accommodation, launch hire and other agreed out-of-pocket expenses at cost. We invoice in [CURRENCY, e.g. USD for foreign clients, BDT for local clients]."
+    ],
+    [
+      "Invoices and payment",
+      "Payment is due under [PAYMENT TERMS]. Use the bank details on the invoice and quote the invoice reference. You pay bank charges. Late payment is subject to [LATE PAYMENT TERMS]. Release of reports pending payment: [IF WANTED]."
+    ],
+    [
+      "Advance payments",
+      "For a new client, the advance required before dispatch is [ADVANCE PAYMENT, IF ANY]. We credit any advance against the final invoice."
+    ],
+    [
+      "Cancellation",
+      "Before dispatch, no fee applies unless we have agreed [CANCELLATION FEE]. After dispatch or attendance, we charge for time and expenses already incurred. Notify us promptly using the contact details on your confirmation."
+    ],
+    [
+      "Refunds",
+      "We refund advances for work not started within [REFUND PERIOD] by the original payment method, after accounting for any agreed cancellation fee. Fees for completed work are not refundable. If you dispute a report, identify the finding and provide supporting records. A principal will review the evidence and respond in writing."
+    ],
+    [
+      "Invoice disputes",
+      "Raise invoice disputes within [INVOICE DISPUTE PERIOD] by emailing mail@marinecare-bd.com with the invoice reference, amount disputed and reason. We review the records and provide a written response or corrected invoice."
+    ]
+  ]
+}
