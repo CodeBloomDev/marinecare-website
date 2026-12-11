@@ -19,6 +19,8 @@ export const copy = {
   eyebrow: "Marine survey & consultancy",
   lead: "Master Mariners and a former Chief Engineer serving insurers, shipowners and international survey firms across Bangladesh.",
   explore: "Explore services",
+  playHero: "Play footage",
+  pauseHero: "Pause footage",
   caption: "Cargo operations",
   archive: "Marinecare field archive",
   deckAlt: "View along a vessel’s cargo holds beneath yellow shipboard cranes.",

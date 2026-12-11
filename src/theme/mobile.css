@@ -1,21 +1,8 @@
 @media (max-width: 46rem) {
-  .hero,
   .cards,
   .policyGrid,
   .formGrid {
     grid-template-columns: 1fr;
-  }
-  .hero {
-    gap: var(--gap);
-  }
-  .heroCopy {
-    padding-block: 0.8rem;
-  }
-  .heroPhoto {
-    min-height: 20rem;
-  }
-  .heroPhoto img {
-    object-position: 50% 44%;
   }
   .utility span {
     display: none;

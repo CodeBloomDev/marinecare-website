@@ -1,16 +1,6 @@
-.hero {
-  display: grid;
-  grid-template-columns: 1fr 0.92fr;
-  gap: clamp(2rem, 4vw, 5rem);
-  align-items: stretch;
-  padding-block: clamp(2rem, 4.2vw, 4.2rem);
-}
-.heroCopy {
-  padding-block: clamp(1.4rem, 3vw, 3.5rem);
-}
+@import "./hero-media.css";
 .eyebrow,
-small,
-.heroPhoto figcaption span {
+small {
   font: 650 var(--tiny)/1.5 var(--sans);
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -24,50 +14,52 @@ small,
   height: 2px;
   background: var(--blue);
 }
-.hero h1 {
-  margin-block: 1.5rem;
-  line-height: 0.99;
-}
-.hero h1 em {
-  color: var(--blue);
-  font-weight: 400;
-}
 .lead {
   font-size: clamp(1.05rem, 1.6vw, 1.32rem);
   line-height: 1.55;
   max-width: 43rem;
 }
+.heroCopy {
+  max-width: 40rem;
+}
+.hero .eyebrow,
+.hero .lead,
+.hero .textLink,
+.heroCredit {
+  color: var(--paper);
+}
+.hero .eyebrow i {
+  background: currentColor;
+}
+.hero h1 {
+  font-size: clamp(3.3rem, 5.5vw, 5.6rem);
+  line-height: 0.99;
+  margin-block: 1.1rem;
+}
+.hero h1 em {
+  font-weight: 400;
+  color: #ceeafb;
+}
 .hero .lead {
-  max-width: 31rem;
+  max-width: 33rem;
+  font-size: var(--medium);
 }
 .actions {
   flex-wrap: wrap;
   gap: var(--wide);
   margin-top: var(--wide);
 }
-.heroPhoto {
-  position: relative;
-  min-height: 25rem;
-  isolation: isolate;
-  overflow: hidden;
-  border-radius: var(--radius);
+.heroCredit {
+  border-left: 1px solid currentColor;
+  padding-left: var(--gap);
+  font: 1.4rem var(--serif);
 }
-.heroPhoto img {
-  object-fit: cover;
-  object-position: center 50%;
-}
-.heroPhoto figcaption {
-  position: absolute;
-  inset: auto 0 0;
-  padding: 4rem 1.6rem 1.4rem;
-  color: white;
-  background: linear-gradient(transparent, rgba(15, 22, 24, 0.85));
-  font: 1.6rem var(--serif);
-}
-.heroPhoto figcaption span {
+.heroCredit span {
   display: block;
-  font-size: 0.66rem;
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.35rem;
+  font: 600 var(--tiny) var(--sans);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
 }
 .proof {
   background: var(--tint);

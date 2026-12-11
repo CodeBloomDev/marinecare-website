@@ -8,6 +8,7 @@ import "@/theme/hero.css";
 import "@/theme/footer.css";
 import "@/theme/directory.css";
 import "@/theme/content.css";
+import "@/theme/examples.css";
 import "@/theme/forms.css";
 import "@/theme/policy.css";
 import "@/theme/tablet.css";

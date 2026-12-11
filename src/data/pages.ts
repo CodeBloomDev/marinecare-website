@@ -1,3 +1,4 @@
+import { caseStudy, testimonial } from "./examples";
 import terms from "./policies/terms.json";
 import privacy from "./policies/privacy.json";
 import payment from "./policies/payment-refund.json";
@@ -29,6 +30,16 @@ export const pages: Record<string, [string, string]> = {
   clients: [
     "Clients and instructing firms",
     "Marinecare provides local attendance for international survey firms, correspondents and claims consultants.",
+  ],
+  [testimonial.path]: [testimonial.title, testimonial.summary],
+  [caseStudy.path]: [caseStudy.title, caseStudy.summary],
+  testimonials: [
+    "Testimonials",
+    "A sample of the feedback a claims handler might give after a cargo survey.",
+  ],
+  "case-studies": [
+    "Case studies",
+    "An illustrative cargo survey, from the insurer’s first question to the evidence gathered on the quay.",
   ],
   assignments: [
     "Selected assignments",

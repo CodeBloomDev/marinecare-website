@@ -1,0 +1,46 @@
+.sampleQuote,
+.sampleCase {
+  max-width: 48rem;
+}
+.sampleQuote {
+  padding: var(--wide);
+  border-left: solid var(--radius) var(--blue);
+  background: var(--tint);
+}
+.sampleQuote blockquote {
+  margin: var(--gap) 0;
+  font: clamp(1.45rem, 3vw, 2.1rem)/1.4 var(--serif);
+}
+.sampleCase section {
+  margin-top: var(--wide);
+}
+.sampleCase section h2 {
+  margin-bottom: var(--unit);
+}
+
+.exampleCard {
+  display: block;
+  width: min(100%, 36rem);
+  padding: var(--wide);
+  border: var(--rule);
+  border-radius: var(--radius);
+  background: var(--paper);
+  text-decoration: none;
+}
+.exampleCard:hover,
+.exampleCard:focus-visible {
+  border-color: var(--blue);
+  background: var(--tint);
+}
+.inside .exampleCard h2 {
+  margin: var(--gap) 0;
+  font-size: var(--wide);
+}
+.exampleAction {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--unit);
+  margin-top: var(--wide);
+  font-weight: 600;
+  color: var(--deep);
+}

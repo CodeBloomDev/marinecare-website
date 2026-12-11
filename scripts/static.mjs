@@ -10,6 +10,8 @@ const mime = {
   ".webmanifest": "application/manifest+json",
   ".png": "image/png",
   ".ico": "image/x-icon",
+  ".mp4": "video/mp4",
+  ".webm": "video/webm",
   ".webp": "image/webp",
   ".xml": "application/xml",
   ".html": "text/html",

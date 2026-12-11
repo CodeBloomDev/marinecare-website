@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { HeroVideo } from "../HeroVideo/HeroVideo";
 import { ArrowDownRight, ShieldCheck } from "lucide-react";
 import { office } from "@/data/office";
 import { copy as c, navLabels } from "@/data/copy";
@@ -7,39 +8,46 @@ import { Firms, Gallery, Ports, Services, Team } from "../Directory/Directory";
 export function Home() {
   return (
     <>
-      <section className="hero wrap">
-        <div className="heroCopy">
-          <p className="eyebrow">
-            <i />
-            {c.eyebrow}
-          </p>
-          <h1>
-            {c.hero}
-            <br />
-            <em>{c.region}</em>
-          </h1>
-          <p className="lead">{c.lead}</p>
-          <div className="actions">
-            <Action />
-            <a className="textLink" href="#services">
-              {c.explore}
-              <ArrowDownRight />
-            </a>
-          </div>
-        </div>
-        <figure className="heroPhoto">
+      <section className="hero">
+        <picture className="heroBackdrop">
+          <source media="(max-width: 46rem)" srcSet="/media/deck.webp" />
           <Image
-            src="/media/deck.webp"
+            src="/media/deck-wide.webp"
             alt={c.deckAlt}
             fill
-            priority
-            sizes="(max-width: 740px) 100vw, 48vw"
+            sizes="100vw"
+            fetchPriority="high"
+            loading="eager"
           />
-          <figcaption>
+        </picture>
+        {process.env.HERO_VIDEO_SRC && (
+          <HeroVideo src={process.env.HERO_VIDEO_SRC} />
+        )}
+        <div className="wrap heroInner">
+          <div className="heroCopy">
+            <p className="eyebrow">
+              <i />
+              {c.eyebrow}
+            </p>
+            <h1>
+              {c.hero}
+              <br />
+              <em>{c.region}</em>
+            </h1>
+            <p className="lead">{c.lead}</p>
+            <div className="actions">
+              <Action />
+              <a className="textLink" href="#services">
+                {c.explore}
+                <ArrowDownRight />
+              </a>
+            </div>
+          </div>
+          <p className="heroCredit">
             <span>{c.archive}</span>
             {c.caption}
-          </figcaption>
-        </figure>
+          </p>
+        </div>
       </section>
       <div className="proof">
         <div className="wrap">

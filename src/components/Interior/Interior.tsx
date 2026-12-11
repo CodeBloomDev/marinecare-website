@@ -1,6 +1,10 @@
 import { Placeholder } from "../Placeholder/Placeholder";
 import Link from "next/link";
-import { pages } from "@/data/pages";
+import { Testimonial } from "../Testimonial/Testimonial";
+import { CaseStudy } from "../CaseStudy/CaseStudy";
+import { ExampleCard } from "../ExampleCard/ExampleCard";
+import { caseStudy, testimonial } from "@/data/examples";
+import { pages, href } from "@/data/pages";
 import { equipment } from "@/data/company";
 import { copy as c } from "@/data/copy";
 import { Action } from "../Links/Links";
@@ -10,8 +14,14 @@ import { Contacts } from "../OfficeContacts/OfficeContacts";
 import { ProfileDetail } from "../ProfileDetail/ProfileDetail";
 import { Practice } from "../Practice/Practice";
 function Content({ page }: { page: string }) {
+  if (page === testimonial.path) return <Testimonial />;
+  if (page === caseStudy.path) return <CaseStudy />;
   if (page.includes("/")) return <ProfileDetail page={page} />;
   switch (page) {
+    case "testimonials":
+      return <ExampleCard entry={testimonial} />;
+    case "case-studies":
+      return <ExampleCard entry={caseStudy} />;
     case "services":
       return <Services />;
     case "surveyors":
@@ -64,11 +74,15 @@ function Content({ page }: { page: string }) {
 }
 export function Interior({ page }: { page: string }) {
   const [title, description] = pages[page];
+  const parent =
+    page === testimonial.path || page === caseStudy.path
+      ? page.split("/")[0]
+      : "home";
   return (
     <div className="wrap section inside">
       <div className="intro">
-        <Link className="crumb" href="/">
-          {c.home}
+        <Link className="crumb" href={href(parent)}>
+          {parent === "home" ? c.home : pages[parent][0]}
         </Link>
         <h1>{title}</h1>
         <p className="lead">{description}</p>
