@@ -9,7 +9,8 @@
     "start": "node --env-file-if-exists=.env.local scripts/dev.mjs",
     "lint": "eslint",
     "test": "node --test scripts/*.test.mjs",
-    "dev:ui": "next dev --webpack -p 3030"
+    "dev:ui": "next dev --webpack -p 3030",
+    "push": "git add . && git commit -m 'update' && git push"
   },
   "dependencies": {
     "lucide-react": "^1.84.0",

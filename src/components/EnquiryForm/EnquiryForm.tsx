@@ -63,13 +63,9 @@ export function EnquiryForm() {
       </label>
       <p>{f.required}</p>
       <Fields />
-      {survey && <Fields survey />}
-      <noscript>
-        <details>
-          <summary>{f.surveyDetails}</summary>
-          <Fields survey optional />
-        </details>
-      </noscript>
+      <div className="surveyFields">
+        <Fields survey optional={!survey} />
+      </div>
       <label className="consent">
         <input required type="checkbox" name="consent" value="yes" />{" "}
         {f.consent} <Link href="/terms/">{f.terms}</Link> {f.and}{" "}

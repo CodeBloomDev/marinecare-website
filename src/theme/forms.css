@@ -51,3 +51,7 @@ form > button {
 .consent input {
   width: auto;
 }
+
+form:has(select[name="kind"] option[value="contact"]:checked) .surveyFields {
+  display: none;
+}
