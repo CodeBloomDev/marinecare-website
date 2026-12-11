@@ -34,10 +34,15 @@ The endpoint retains basic IP counters in memory per running instance for 15 min
 
 ## Content and approval
 
-The 21 public pages include five service pages, three principal profiles and three policies. Edit `src/data/` for copy and `src/theme/` for styling. Regenerate the Word draft and register with `python3 scripts/policies.py` in an environment with python-docx. Review `PLACEHOLDERS.md` and obtain client and legal approval before publishing. Review dates and rebuild when the footer year changes.
+The 22 public pages include five service pages, three principal profiles and four draft policies. Edit `src/data/` for copy and `src/theme/` for styling. Regenerate the Word draft and register with `python3 scripts/policies.py` in an environment with python-docx. Review `PLACEHOLDERS.md` and obtain client and legal approval before publishing. Review dates and rebuild when the footer year changes.
 
 ## Design note
 
 Large serif headings and open spacing give the principals, affiliations and original field photographs room to lead. Blue comes from the CARE lettering (#016AAD). The sticky duty line keeps telephone and WhatsApp contact visible. The favicon isolates the wordmark’s M on a white tile, preserving its silhouette at 16 pixels and its contrast on light and dark tabs.
 
 Photography comes from Marinecare’s original assignment gallery and principal profiles. WebP delivery removes embedded camera metadata. Captions describe visible subjects. Anonymised assignment findings await client approval. The SVG and transparent PNG logos use the same vector artwork, with CARE matched to the weight of MARINE.
+
+## Launch checklist
+
+- After client and legal approval, remove the draft pages’ noindex directive and sitemap exclusion together, regenerate the Word copy and rebuild.
+- Enable Cloudflare Turnstile or host-level rate limiting for the contact endpoint before launch.

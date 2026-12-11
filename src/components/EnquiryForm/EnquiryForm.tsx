@@ -1,13 +1,18 @@
 "use client";
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useRef, useState, useSyncExternalStore } from "react";
 import f from "@/data/form.json";
 import { Fields } from "./Fields";
+import { EnquiryType } from "../EnquiryType/EnquiryType";
+const subscribe = () => () => {};
+const client = () => true;
+const server = () => false;
 export function EnquiryForm() {
   const [busy, setBusy] = useState(false),
     [message, setMessage] = useState(""),
     [failed, setFailed] = useState(false);
   const [survey, setSurvey] = useState(false);
+  const enhanced = useSyncExternalStore(subscribe, client, server);
   const status = useRef<HTMLParagraphElement>(null);
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -35,7 +40,10 @@ export function EnquiryForm() {
       );
     } finally {
       setBusy(false);
-      requestAnimationFrame(() => status.current?.focus());
+      requestAnimationFrame(() => {
+        status.current?.focus({ preventScroll: true });
+        status.current?.scrollIntoView({ block: "nearest" });
+      });
     }
   }
   return (
@@ -46,30 +54,23 @@ export function EnquiryForm() {
       onSubmit={submit}
     >
       <iframe src="/api/contact?check=1" title={f.security} hidden />
-      <label>
-        {f.kind}
-        <select
-          name="kind"
-          defaultValue="contact"
-          onChange={(e) => setSurvey(e.target.value === "instruction")}
-        >
-          <option value="contact">{f.general}</option>
-          <option value="instruction">{f.surveyRequest}</option>
-        </select>
-      </label>
+      <EnquiryType changed={setSurvey} />
       <label className="trap" aria-hidden>
         {f.trap}
         <input tabIndex={-1} autoComplete="off" name="website" />
       </label>
       <p>{f.required}</p>
       <Fields />
-      <div className="surveyFields">
-        <Fields survey optional={!survey} />
-      </div>
+      {(!enhanced || survey) && (
+        <div className="surveyFields">
+          {!enhanced && <p>{f.surveyNote}</p>}
+          <Fields survey optional={!enhanced} />
+        </div>
+      )}
       <label className="consent">
         <input required type="checkbox" name="consent" value="yes" />{" "}
         {f.consent} <Link href="/terms/">{f.terms}</Link> {f.and}{" "}
-        <Link href="/privacy/">{f.privacy}</Link>.
+        <Link href="/privacy/">{f.privacy}</Link>. *
       </label>
       <button className="button" disabled={busy}>
         {busy ? f.sending : f.send}

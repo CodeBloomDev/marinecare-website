@@ -8,7 +8,7 @@
 .formFields {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: var(--gap);
+  gap: var(--wide) var(--gap);
 }
 label {
   display: grid;
@@ -23,7 +23,7 @@ textarea {
   color: inherit;
   border: 1px solid #819398;
   background: white;
-  border-radius: var(--radius);
+  border-radius: var(--unit);
   padding: 0.7rem;
   width: 100%;
   min-width: 0;
@@ -50,8 +50,4 @@ form > button {
 }
 .consent input {
   width: auto;
-}
-
-form:has(select[name="kind"] option[value="contact"]:checked) .surveyFields {
-  display: none;
 }

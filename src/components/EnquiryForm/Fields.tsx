@@ -22,6 +22,7 @@ export function Fields({
         return (
           <label key={k} className={k === "message" ? "full" : undefined}>
             {f.fields[k]}
+            {k !== "imo" && " *"}
             {options ? (
               <select {...props} defaultValue="">
                 <option value="" disabled>

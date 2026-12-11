@@ -1,3 +1,4 @@
+import { Placeholder } from "../Placeholder/Placeholder";
 import { copy as c } from "@/data/copy";
 import { policies } from "@/data/pages";
 export function Policy({ page }: { page: keyof typeof policies }) {
@@ -6,7 +7,9 @@ export function Policy({ page }: { page: keyof typeof policies }) {
     <article className="wrap section policy">
       <p className="eyebrow">{c.draft}</p>
       <h1>{p.title}</h1>
-      <p>{c.date}</p>
+      <p>
+        <Placeholder text={c.date} />
+      </p>
       <div className="policyGrid">
         <nav aria-label={c.contents}>
           <h2>{c.contents}</h2>
@@ -24,7 +27,9 @@ export function Policy({ page }: { page: keyof typeof policies }) {
               <h2>
                 {i + 1}. {title}
               </h2>
-              <p>{body}</p>
+              <p>
+                <Placeholder text={body} />
+              </p>
             </section>
           ))}
         </div>

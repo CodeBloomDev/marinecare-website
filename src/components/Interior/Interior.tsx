@@ -1,3 +1,4 @@
+import { Placeholder } from "../Placeholder/Placeholder";
 import Link from "next/link";
 import { pages } from "@/data/pages";
 import { equipment } from "@/data/company";
@@ -48,7 +49,7 @@ function Content({ page }: { page: string }) {
           <Gallery />
           <h2>{c.caseTitle}</h2>
           <p>
-            {c.case} · {c.caseNote}
+            <Placeholder text={c.case} /> · {c.caseNote}
           </p>
         </>
       );

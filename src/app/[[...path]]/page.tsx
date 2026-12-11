@@ -5,6 +5,7 @@ import { Policy } from "@/components/Policy/Policy";
 import { pages, policies, href } from "@/data/pages";
 import { people } from "@/data/company";
 import { office } from "@/data/office";
+import { social } from "@/data/social";
 type Props = { params: Promise<{ path?: string[] }> };
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -23,6 +24,8 @@ export async function generateMetadata({ params }: Props) {
   return {
     title: name + " | Marinecare",
     description,
+    ...social(name, description, href(k)),
+    robots: Object.hasOwn(policies, k) ? "noindex" : undefined,
     alternates: { canonical: href(k) },
   };
 }
@@ -34,6 +37,7 @@ export default async function Page({ params }: Props) {
     "@id": office.url + "/#office",
     name: office.name,
     url: office.url,
+    logo: office.url + "/logo-blue.svg",
     address: {
       "@type": "PostalAddress",
       streetAddress: "Faruk Chamber (7th Fl), 1403 Sk. Mujib Road",

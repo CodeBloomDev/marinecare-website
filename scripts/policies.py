@@ -31,7 +31,7 @@ field.set(qn("w:instr"), "PAGE")
 section.footer.paragraphs[0].alignment = 1
 section.footer.paragraphs[0]._p.append(field)
 policies = {slug: json.loads((root / f"src/data/policies/{slug}.json").read_text())
-            for slug in ("terms", "privacy", "payment-refund")}
+            for slug in ("terms", "privacy", "payment-refund", "refund")}
 document.add_paragraph("MARINECARE Consultants Bangladesh Limited")
 document.add_paragraph("Website Policies, Draft for Approval", "Title")
 document.add_paragraph(date.today().strftime("%d %B %Y"))
@@ -58,11 +58,14 @@ items.update({
     "[TRADE LICENCE NO.]": ["/about/", "site footer"],
     "[FOUNDING YEAR]": ["/about/"],
     "[CERTIFICATE NO.]": ["/credentials/ · LISCR, St Kitts & Nevis, IRS and RSO"],
+    "[PRINCIPAL HEADSHOTS]": ["Client to supply headshots at least 600px wide for all three principal profiles and cards."],
     "[CASE STUDY]": ["/assignments/ · client-approved anonymised case summary"],
 })
 document.add_heading("Items to confirm", 1)
 table = document.add_table(rows=0, cols=2)
 table.style = "Light Shading Accent 1"
+table.autofit = False
+table.columns[0].width, table.columns[1].width = Inches(4.3), Inches(2.2)
 for left, right in [("Item to confirm", "Where it appears"), *items.items()]:
     row = table.add_row()
     row.cells[0].text = left

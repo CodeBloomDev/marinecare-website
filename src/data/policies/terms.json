@@ -1,49 +1,46 @@
 {
-  "title": "Standard Terms & Conditions of Business",
+  "title": "Terms of Service",
   "clauses": [
     [
-      "Instructions and acceptance",
-      "These terms apply to every instruction unless we agree otherwise in writing. You may instruct us by form, email, telephone or WhatsApp. We confirm the scope, fee basis and reporting arrangements in writing before accepting the work."
+      "Scope and acceptance",
+      "[CONFIRM: which instructions these terms cover, how clients accept them and how written variations take effect.]"
     ],
     [
-      "Our role",
-      "Marinecare acts as an independent marine surveyor and consultant. We record facts observed at the time of attendance and give professional opinions within the agreed scope. We do not act as an insurer, guarantor or classification authority. A survey does not guarantee seaworthiness or cargo condition."
+      "Surveyor’s role",
+      "Marinecare provides independent marine surveys and consultancy. [CONFIRM: the scope of the surveyor’s opinion, limits on assurances about seaworthiness or cargo condition, and distinctions from insurance and classification.]"
     ],
     [
-      "Your responsibilities",
-      "Give us accurate information, relevant documents and timely notice of changes. Arrange permissions and safe access to the vessel, cargo or site. We may suspend attendance if conditions are unsafe."
+      "Client responsibilities",
+      "[CONFIRM: the client’s duties to supply accurate information, documents, safe access and notice of changes.] [CONFIRM: when unsafe conditions permit suspension of attendance.]"
     ],
     [
       "Attendance and reporting",
-      "We make reasonable efforts to attend promptly and report as agreed. We are not liable for delay caused by weather, port restrictions, refusal of access or other events beyond our reasonable control. We will tell you about material delays and agree the next steps."
+      "[CONFIRM: attendance and reporting commitments, notice of delays, and how weather, port restrictions or other events outside the parties’ control affect responsibility.]"
     ],
     [
       "Reports and confidentiality",
-      "We prepare reports for the instructing client in confidence. No third party may rely on a report without our prior written consent. Intellectual property in the report passes to you on full payment. We may retain copies for our records and use anonymised data that identifies neither the parties nor the assignment."
+      "[CONFIRM: who may receive, use or rely on a report and when written consent is required.] [CONFIRM: ownership of intellectual property and whether it transfers on full payment.] [CONFIRM: whether Marinecare may retain report copies or use anonymised assignment data.]"
     ],
     [
       "Associates and conflicts",
-      "We may appoint qualified associate surveyors or network partners when needed. We remain responsible for their work. We disclose known conflicts of interest before accepting an instruction and tell you if a conflict arises later."
+      "[CONFIRM: whether Marinecare may appoint qualified associates and who is responsible for their work.] [CONFIRM: when and how conflicts of interest must be disclosed.]"
     ],
-    [
-      "Fees and expenses",
-      "Our Order, Payment and Refund Policy sets out how we estimate fees, invoice for attendance and deal with cancellations, refunds and disputes."
-    ],
+    ["Fees and expenses", "See the draft Payment Policy and Refund Policy."],
     [
       "Liability and insurance",
-      "Subject to applicable law, our total liability for an instruction is limited to [LIABILITY CAP]. We are not liable for indirect or consequential loss. Notify us of a claim in writing within [CLAIM NOTICE PERIOD]. Professional indemnity cover: [PI INSURANCE DETAILS, OR REMOVE]."
+      "[CONFIRM: whether liability is capped and whether indirect or consequential losses are excluded.] [LIABILITY CAP] [CONFIRM: the procedure and deadline for notifying claims.] [CLAIM NOTICE PERIOD] [PI INSURANCE DETAILS, OR REMOVE]"
     ],
     [
       "Integrity",
-      "Both parties must comply with applicable anti-bribery and sanctions requirements. We may decline or suspend an instruction if proceeding would breach those requirements."
+      "[CONFIRM: anti-bribery and sanctions commitments and any right to decline or suspend work.]"
     ],
     [
       "Law and disputes",
-      "The laws of Bangladesh govern the instruction. The courts of [JURISDICTION, e.g. Chattogram] have jurisdiction. [ARBITRATION CLAUSE]"
+      "[CONFIRM: governing law and the court or arbitration process for disputes.] [JURISDICTION, e.g. Chattogram] [ARBITRATION CLAUSE]"
     ],
     [
       "Changes and contact",
-      "Changes apply to instructions accepted after the revised terms are published. For questions or notices, email mail@marinecare-bd.com or write to MARINECARE Consultants Bangladesh Limited, Faruk Chamber (7th Fl), 1403 Sk. Mujib Road, Chattogram 4100, Bangladesh."
+      "[CONFIRM: how changes are communicated and which instructions they affect.] Contact mail@marinecare-bd.com or MARINECARE Consultants Bangladesh Limited, Faruk Chamber (7th Fl), 1403 Sk. Mujib Road, Chattogram 4100, Bangladesh."
     ]
   ]
 }

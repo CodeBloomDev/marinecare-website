@@ -8,14 +8,14 @@
     "imo": "IMO number (optional)",
     "port": "Port",
     "survey": "Survey type",
-    "date": "Date needed",
+    "date": "Preferred date",
     "message": "Message"
   },
   "common": ["name", "company", "email", "phone"],
   "instruction": ["vessel", "imo", "port", "survey", "date"],
   "files": "Attachments (optional)",
   "hint": "PDF, JPG, PNG or DOCX. Up to two files, 5 MB in total.",
-  "required": "All fields are required unless marked optional.",
+  "required": "* required",
   "choose": "Select an option",
   "send": "Send message",
   "sending": "Sending…",
@@ -51,5 +51,6 @@
   "kind": "Enquiry type",
   "general": "General enquiry",
   "surveyRequest": "Survey request",
-  "surveyDetails": "Details for survey requests"
+  "surveyDetails": "Details for survey requests",
+  "surveyNote": "Survey fields marked * are required for survey requests and optional for general enquiries."
 }

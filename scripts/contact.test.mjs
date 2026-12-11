@@ -27,6 +27,7 @@ test("sends escaped HTML, reply-to, fields and local time", async () => {
   });
   assert.equal(r.status, 200);
   assert.equal(messages.length, 1);
+  assert.equal(messages[0].subject, "[General enquiry] Test");
   assert.match(messages[0].html, /&lt;Firm&gt;/);
   assert.match(messages[0].text, /Asia\/Dhaka/);
   assert.equal(messages[0].replyTo, "test@example.test");
@@ -84,7 +85,7 @@ test("instruction validates IMO and sends attachments", async () => {
   assert.equal((await post(d, success)).status, 400);
   d.set("imo", "1234567");
   const r = await post(d, async (m) => {
-    assert.match(m.subject, /Instruction: Insurance surveys – Example – Payra/);
+    assert.equal(m.subject, "[Survey request] Example, Payra");
     assert.equal(m.attachments.length, 1);
     return success();
   });

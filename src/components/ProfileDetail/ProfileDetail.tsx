@@ -1,4 +1,5 @@
-import Image from "next/image";
+import { Portrait } from "../Portrait/Portrait";
+
 import { people } from "@/data/company";
 import { services } from "@/data/services";
 import { copy as c } from "@/data/copy";
@@ -21,12 +22,7 @@ export function ProfileDetail({ page }: { page: string }) {
   if (person)
     return (
       <div className="person">
-        <Image
-          src={"/media/" + person.photo + ".webp"}
-          alt={person.name}
-          width={160}
-          height={196}
-        />
+        <Portrait photo={person.photo} name={person.name} />
         <div>
           <h2>{person.qualification}</h2>
           <p>{person.bio}</p>

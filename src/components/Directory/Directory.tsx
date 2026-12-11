@@ -1,3 +1,4 @@
+import { Portrait } from "../Portrait/Portrait";
 import Image from "next/image";
 import {
   ArrowUpRight,
@@ -38,12 +39,7 @@ export function Team() {
           key={p.slug}
           href={"/surveyors/" + p.slug + "/"}
         >
-          <Image
-            src={"/media/" + p.photo + ".webp"}
-            alt=""
-            width={100}
-            height={120}
-          />
+          <Portrait photo={p.photo} compact />
           <div>
             <small>{p.qualification}</small>
             <h3>{p.name}</h3>

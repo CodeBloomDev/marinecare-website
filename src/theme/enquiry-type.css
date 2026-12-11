@@ -1,0 +1,45 @@
+.enquiryType {
+  border: 0;
+  padding: 0;
+  margin: 0 0 var(--gap);
+}
+.enquiryType legend {
+  font-size: var(--small);
+  font-weight: 600;
+  margin-bottom: var(--unit);
+}
+.enquiryType > div {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--unit);
+}
+.enquiryType label {
+  position: relative;
+  cursor: pointer;
+}
+.enquiryType input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  cursor: pointer;
+  margin: 0;
+}
+.enquiryType span {
+  padding: var(--unit) var(--gap);
+  border: var(--rule);
+  border-radius: var(--unit);
+  color: var(--ink);
+}
+.enquiryType input:checked + span {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: white;
+}
+.enquiryType input:focus-visible + span {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+.surveyFields,
+.formFields {
+  margin-top: var(--gap);
+}

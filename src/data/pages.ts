@@ -3,7 +3,8 @@ import privacy from "./policies/privacy.json";
 import payment from "./policies/payment-refund.json";
 import { people } from "./company";
 import { services } from "./services";
-export const policies = { terms, privacy, "payment-refund": payment };
+import refund from "./policies/refund.json";
+export const policies = { terms, privacy, "payment-refund": payment, refund };
 export const pages: Record<string, [string, string]> = {
   home: [
     "Independent marine surveys in Bangladesh",
@@ -48,7 +49,7 @@ export const pages: Record<string, [string, string]> = {
   ...Object.fromEntries(
     Object.entries(policies).map(([k, v]) => [
       k,
-      [v.title, "Draft for approval. " + v.clauses[0][1]],
+      [v.title, v.title + " for Marinecare clients. Draft for approval."],
     ]),
   ),
   ...Object.fromEntries(

@@ -1,3 +1,4 @@
+import { Placeholder } from "../Placeholder/Placeholder";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import Image from "next/image";
 import { office, chatUrl, phoneUrl } from "@/data/office";
@@ -12,9 +13,9 @@ export function Footer() {
           <Image src="/logo-white.svg" width={190} height={35} alt={c.brand} />
           <p>{office.name}</p>
           <p>
-            {c.registered} {office.registration}
+            {c.registered} <Placeholder text={office.registration} />
             <br />
-            {c.licence} {office.licence}
+            {c.licence} <Placeholder text={office.licence} />
           </p>
         </div>
         <nav className="footerNav" aria-label={c.navigation}>

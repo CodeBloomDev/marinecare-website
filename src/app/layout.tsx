@@ -13,8 +13,14 @@ import "@/theme/policy.css";
 import "@/theme/tablet.css";
 import "@/theme/mobile.css";
 import "@/theme/print.css";
+import { ContactBar } from "@/components/ContactBar/ContactBar";
+import { social } from "@/data/social";
+import { pages } from "@/data/pages";
+import "@/theme/contact-controls.css";
+export const viewport = { themeColor: "#016aad" };
 export const metadata: Metadata = {
   metadataBase: new URL(office.url),
+  ...social(...pages.home, "/"),
   manifest: "/site.webmanifest",
   icons: {
     icon: [
@@ -31,6 +37,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <ContactBar />
       </body>
     </html>
   );
