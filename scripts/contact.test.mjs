@@ -70,7 +70,7 @@ test("delivery failure is recoverable, without exposing provider data", async ()
   assert.equal(r.status, 502);
   assert.doesNotMatch(await r.text(), /private error/);
 });
-test("instruction validates IMO and sends attachments", async () => {
+test("survey request validates IMO and submits vessel details", async () => {
   const d = form();
   for (const [k, v] of Object.entries({
     kind: "instruction",
@@ -82,12 +82,11 @@ test("instruction validates IMO and sends attachments", async () => {
     imo: "12",
   }))
     d.set(k, v);
-  d.append("files", pdf(9));
   assert.equal((await post(d, success)).status, 400);
   d.set("imo", "1234567");
   const r = await post(d, async (m) => {
-    assert.equal(m.subject, "[Survey request] Example, Payra");
-    assert.equal(m.attachments.length, 1);
+    assert.equal(m.subject, "[Survey request] Example");
+    assert.equal(m.attachments.length, 0);
     return success();
   });
   assert.equal(r.status, 200);

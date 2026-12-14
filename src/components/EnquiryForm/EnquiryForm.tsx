@@ -16,7 +16,6 @@ export function EnquiryForm() {
   const enhanced = search !== null;
   const query = new URLSearchParams(search ?? "");
   const survey = selection ?? query.get("type") === "survey";
-  const selectedService = query.get("service") ?? "";
   const status = useRef<HTMLParagraphElement>(null);
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -68,12 +67,7 @@ export function EnquiryForm() {
       {(!enhanced || survey) && (
         <div className="surveyFields">
           {!enhanced && <p>{f.surveyNote}</p>}
-          <Fields
-            key={selectedService}
-            survey
-            optional={!enhanced}
-            selectedService={selectedService}
-          />
+          <Fields survey optional={!enhanced} />
         </div>
       )}
       <label className="consent">

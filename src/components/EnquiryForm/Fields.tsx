@@ -1,13 +1,10 @@
-import { services } from "@/data/services";
 import f from "@/data/form.json";
 export function Fields({
   survey = false,
   optional = false,
-  selectedService = "",
 }: {
   survey?: boolean;
   optional?: boolean;
-  selectedService?: string;
 }) {
   const keys = (
     survey ? f.instruction : [...f.common, "message"]
@@ -20,31 +17,11 @@ export function Fields({
           required: !optional && k !== "imo",
           maxLength: f.limits[k],
         };
-        const options =
-          k === "port"
-            ? f.ports.map((port) => ({ slug: port, title: port }))
-            : k === "survey"
-              ? services
-              : null;
         return (
           <label key={k} className={k === "message" ? "full" : undefined}>
             {f.fields[k]}
             {k !== "imo" && " *"}
-            {options ? (
-              <select
-                {...props}
-                defaultValue={k === "survey" ? selectedService : ""}
-              >
-                <option value="" disabled>
-                  {f.choose}
-                </option>
-                {options.map((o) => (
-                  <option key={o.slug} value={o.slug}>
-                    {o.title}
-                  </option>
-                ))}
-              </select>
-            ) : k === "message" ? (
+            {k === "message" ? (
               <textarea {...props} />
             ) : (
               <input
@@ -74,18 +51,6 @@ export function Fields({
           </label>
         );
       })}
-      {survey && (
-        <label className="full">
-          {f.files}
-          <input
-            name="files"
-            type="file"
-            accept=".pdf,.jpg,.jpeg,.png,.docx"
-            multiple
-          />
-          <small>{f.hint}</small>
-        </label>
-      )}
     </div>
   );
 }

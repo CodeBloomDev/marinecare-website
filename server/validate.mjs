@@ -1,4 +1,3 @@
-import services from "../src/data/services.json" with { type: "json" };
 import f from "../src/data/form.json" with { type: "json" };
 import { FormError } from "./security.mjs";
 import { attachments } from "./attachments.mjs";
@@ -28,19 +27,6 @@ export async function validate(form) {
     throw new FormError("Enter a valid email address.");
   if (values.imo && !/^\d{7}$/.test(values.imo))
     throw new FormError("IMO must contain seven digits.");
-  if (instruction) {
-    const service = services.find((s) => s.slug === values.survey);
-    if (!f.ports.includes(values.port) || !service)
-      throw new FormError("Select a listed port and survey type.");
-    values.survey = service.title;
-    const date = new Date(values.date + "T00:00:00Z");
-    if (
-      !/^\d{4}-\d{2}-\d{2}$/.test(values.date) ||
-      isNaN(date) ||
-      date.toISOString().slice(0, 10) !== values.date
-    )
-      throw new FormError("Enter a valid attendance date.");
-  }
   return {
     instruction,
     values,

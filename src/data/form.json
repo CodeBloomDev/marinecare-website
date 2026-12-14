@@ -12,8 +12,16 @@
     "message": "Message",
     "partyRole": "Instructing party role"
   },
-  "common": ["name", "company", "email", "phone"],
-  "instruction": ["vessel", "imo", "port", "survey", "date", "partyRole"],
+  "common": [
+    "name",
+    "company",
+    "email",
+    "phone"
+  ],
+  "instruction": [
+    "vessel",
+    "imo"
+  ],
   "files": "Attachments (optional)",
   "hint": "PDF, JPG, PNG or DOCX. Up to two files, 5 MB in total.",
   "required": "* required",
@@ -28,7 +36,12 @@
   "privacy": "Privacy Policy",
   "and": "and acknowledge the",
   "trap": "Leave this field empty",
-  "ports": ["Chattogram", "Matarbari", "Mongla", "Payra"],
+  "ports": [
+    "Chattogram",
+    "Matarbari",
+    "Mongla",
+    "Payra"
+  ],
   "limits": {
     "name": 100,
     "company": 160,

@@ -17,7 +17,7 @@ export async function deliver({ instruction, values: v, files }, env, send) {
     send = (m) => resend.emails.send(m);
   }
   const subject = instruction
-    ? "[Survey request] " + v.vessel + ", " + v.port
+    ? "[Survey request] " + v.vessel
     : "[General enquiry] " + v.name;
   const rows = Object.entries(v).map(([k, value]) => [
     f.fields[k],
