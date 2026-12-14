@@ -77,7 +77,8 @@ test("instruction validates IMO and sends attachments", async () => {
     vessel: "Example",
     port: "Payra",
     date: "2027-01-10",
-    survey: "Insurance surveys",
+    survey: "risk-assessment",
+    partyRole: "Broker",
     imo: "12",
   }))
     d.set(k, v);

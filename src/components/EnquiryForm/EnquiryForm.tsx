@@ -5,14 +5,18 @@ import f from "@/data/form.json";
 import { Fields } from "./Fields";
 import { EnquiryType } from "../EnquiryType/EnquiryType";
 const subscribe = () => () => {};
-const client = () => true;
-const server = () => false;
+const client = () => window.location.search;
+const server = () => null;
 export function EnquiryForm() {
   const [busy, setBusy] = useState(false),
     [message, setMessage] = useState(""),
     [failed, setFailed] = useState(false);
-  const [survey, setSurvey] = useState(false);
-  const enhanced = useSyncExternalStore(subscribe, client, server);
+  const [selection, setSurvey] = useState<boolean>();
+  const search = useSyncExternalStore(subscribe, client, server);
+  const enhanced = search !== null;
+  const query = new URLSearchParams(search ?? "");
+  const survey = selection ?? query.get("type") === "survey";
+  const selectedService = query.get("service") ?? "";
   const status = useRef<HTMLParagraphElement>(null);
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -54,7 +58,7 @@ export function EnquiryForm() {
       onSubmit={submit}
     >
       <iframe src="/api/contact?check=1" title={f.security} hidden />
-      <EnquiryType changed={setSurvey} />
+      <EnquiryType changed={setSurvey} survey={survey} />
       <label className="trap" aria-hidden>
         {f.trap}
         <input tabIndex={-1} autoComplete="off" name="website" />
@@ -64,7 +68,12 @@ export function EnquiryForm() {
       {(!enhanced || survey) && (
         <div className="surveyFields">
           {!enhanced && <p>{f.surveyNote}</p>}
-          <Fields survey optional={!enhanced} />
+          <Fields
+            key={selectedService}
+            survey
+            optional={!enhanced}
+            selectedService={selectedService}
+          />
         </div>
       )}
       <label className="consent">

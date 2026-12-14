@@ -43,7 +43,7 @@ export function Header() {
                 priority
               />
             </Link>
-            <nav className="desktop">
+            <nav className="desktop" aria-label={c.quickLinks}>
               <NavLinks items={primary} />
             </nav>
             <Action />
@@ -51,7 +51,7 @@ export function Header() {
               <summary aria-label={c.menu}>
                 <Menu />
               </summary>
-              <nav>
+              <nav aria-label={c.quickLinks}>
                 <NavLinks items={primary} />
               </nav>
             </details>

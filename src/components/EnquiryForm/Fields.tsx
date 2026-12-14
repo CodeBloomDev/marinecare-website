@@ -1,10 +1,13 @@
+import { services } from "@/data/services";
 import f from "@/data/form.json";
 export function Fields({
   survey = false,
   optional = false,
+  selectedService = "",
 }: {
   survey?: boolean;
   optional?: boolean;
+  selectedService?: string;
 }) {
   const keys = (
     survey ? f.instruction : [...f.common, "message"]
@@ -18,18 +21,27 @@ export function Fields({
           maxLength: f.limits[k],
         };
         const options =
-          k === "port" ? f.ports : k === "survey" ? f.surveys : null;
+          k === "port"
+            ? f.ports.map((port) => ({ slug: port, title: port }))
+            : k === "survey"
+              ? services
+              : null;
         return (
           <label key={k} className={k === "message" ? "full" : undefined}>
             {f.fields[k]}
             {k !== "imo" && " *"}
             {options ? (
-              <select {...props} defaultValue="">
+              <select
+                {...props}
+                defaultValue={k === "survey" ? selectedService : ""}
+              >
                 <option value="" disabled>
                   {f.choose}
                 </option>
                 {options.map((o) => (
-                  <option key={o}>{o}</option>
+                  <option key={o.slug} value={o.slug}>
+                    {o.title}
+                  </option>
                 ))}
               </select>
             ) : k === "message" ? (

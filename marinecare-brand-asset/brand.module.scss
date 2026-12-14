@@ -8,12 +8,8 @@
   width: 100%;
   height: auto;
 }
-.caption {
-  fill: var(--color-logo-caption);
-}
-.navy {
-  fill: var(--color-logo-navy);
-}
+.caption,
+.navy,
 .blue {
-  fill: var(--color-logo-blue);
+  fill: var(--brand-logo-color);
 }

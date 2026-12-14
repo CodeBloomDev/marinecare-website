@@ -1,5 +1,5 @@
 export const office = {
-  name: "MARINECARE Consultants Bangladesh Limited",
+  name: "Marinecare Consultants Bangladesh Limited",
   short: "Marinecare",
   url: "https://marinecare-bd.com",
   address:
@@ -7,8 +7,7 @@ export const office = {
   phones: ["+880 1922 666111", "+880 1714 136110"],
   emails: ["mail@marinecare-bd.com", "mail.marinecare@gmail.com"],
   ports: ["Chattogram", "Matarbari", "Mongla", "Payra"],
-  memberships: ["IIMS", "Nautical Institute", "MSAB", "TMN Survey Group"],
-  pending: ["LISCR", "St Kitts & Nevis", "IRS", "RSO"],
+  // Keep firm names as text pending client confidentiality and IP confirmation.
   firms: [
     ["Battermann & Tillery", "Germany"],
     ["JLB Expertises", "France"],
@@ -17,9 +16,11 @@ export const office = {
     ["KORHI Average Adjusters & Surveyors", "South Korea"],
     ["Offing Group", "India"],
   ],
-  registration: "[COMPANY REG. NO.]",
-  licence: "[TRADE LICENCE NO.]",
-  founded: "[FOUNDING YEAR]",
+  registration: "CH-6440(146) of 2007 (RJSC, Chattogram)",
+  // FY 2025-26 on file, FY 2026-27 renewal pending.
+  licence:
+    "TRAD/CHTG/022415/2018 (Chattogram City Corporation e-Trade License)",
+  founded: "2007",
 };
 export const phoneUrl = (n: string) => "tel:" + n.replaceAll(" ", "");
 export const chatUrl = (n: string) => "https://wa.me/" + n.replace(/\D/g, "");

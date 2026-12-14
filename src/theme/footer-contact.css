@@ -1,0 +1,93 @@
+.footerContact {
+  display: grid;
+  gap: var(--unit);
+  max-width: var(--content-measure);
+  font-style: normal;
+}
+.contactReveal {
+  --icon-size: var(--medium);
+  --slide: calc(100% - var(--icon-size));
+  --details-opacity: 0;
+  --label-opacity: 1;
+  --details-visibility: hidden;
+  display: grid;
+  align-items: center;
+  overflow: hidden;
+  min-height: var(--tap);
+  padding: var(--unit) var(--gap);
+  border-radius: var(--wide);
+  background: var(--contact-pill);
+  color: var(--footer-bg);
+}
+.contactReveal:hover,
+.contactReveal:focus-within {
+  --slide: 0%;
+  --details-opacity: 1;
+  --label-opacity: 0;
+  --details-visibility: visible;
+  background: var(--contact-pill-hover);
+}
+.contactLabel,
+.contactSlide {
+  grid-area: 1 / 1;
+}
+.contactLabel {
+  font-weight: 650;
+  opacity: var(--label-opacity);
+  transition: opacity 180ms ease;
+}
+.contactSlide {
+  display: flex;
+  align-items: center;
+  gap: var(--gap);
+  transform: translateX(var(--slide));
+  transition: transform 300ms ease;
+}
+.contactSlide svg {
+  width: var(--icon-size);
+  flex: none;
+}
+.contactValues {
+  display: grid;
+  overflow-wrap: anywhere;
+  opacity: var(--details-opacity);
+  visibility: var(--details-visibility);
+  transition: opacity 220ms ease;
+}
+.contactValues:has(a + a) {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--gap);
+}
+.contactValues:has(a + a) a {
+  white-space: nowrap;
+}
+.contactValues a {
+  width: fit-content;
+  color: inherit;
+}
+.contactValues a:hover,
+.contactValues a:focus-visible {
+  color: var(--footer-bg);
+  text-decoration: underline;
+}
+@media (hover: none) {
+  .contactReveal {
+    --slide: 0%;
+    --details-opacity: 1;
+    --details-visibility: visible;
+    --label-opacity: 1;
+    gap: var(--unit);
+  }
+  .contactLabel,
+  .contactSlide {
+    grid-area: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .contactSlide,
+  .contactLabel,
+  .contactValues {
+    transition: none;
+  }
+}

@@ -42,3 +42,6 @@ next-env.d.ts
 
 !.env.example
 graphify-out/
+
+# Local research and source references
+/.local-reference/

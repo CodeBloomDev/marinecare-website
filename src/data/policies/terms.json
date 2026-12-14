@@ -2,45 +2,44 @@
   "title": "Terms of Service",
   "clauses": [
     [
-      "Scope and acceptance",
-      "[CONFIRM: which instructions these terms cover, how clients accept them and how written variations take effect.]"
+      "Appointment and variations",
+      "Marinecare Consultants Bangladesh Limited (MCB) confirms instructions by Appointment Confirmation Advice, issued by letter or email. For variations, MCB advises the client of the impact on cost and completion."
     ],
     [
-      "Surveyor’s role",
-      "Marinecare provides independent marine surveys and consultancy. [CONFIRM: the scope of the surveyor’s opinion, limits on assurances about seaworthiness or cargo condition, and distinctions from insurance and classification.]"
+      "Payment and late interest",
+      "Payment is due before receipt of the report unless agreed otherwise in writing. Late payments incur interest at 2% per month."
     ],
     [
-      "Client responsibilities",
-      "[CONFIRM: the client’s duties to supply accurate information, documents, safe access and notice of changes.] [CONFIRM: when unsafe conditions permit suspension of attendance.]"
+      "Fees and expenses",
+      "Fees exclude VAT and AIT. Travel, hotel and visa expenses are charged at cost plus 10%. Other expenses are charged at cost."
     ],
     [
-      "Attendance and reporting",
-      "[CONFIRM: attendance and reporting commitments, notice of delays, and how weather, port restrictions or other events outside the parties’ control affect responsibility.]"
+      "Copyright",
+      "Copyright transfers only on full payment."
     ],
     [
-      "Reports and confidentiality",
-      "[CONFIRM: who may receive, use or rely on a report and when written consent is required.] [CONFIRM: ownership of intellectual property and whether it transfers on full payment.] [CONFIRM: whether Marinecare may retain report copies or use anonymised assignment data.]"
+      "Advisory capacity and report use",
+      "MCB acts in an advisory capacity and may rely on unverified third-party information. The report is for the client’s use only. MCB treats client information as confidential."
     ],
     [
-      "Associates and conflicts",
-      "[CONFIRM: whether Marinecare may appoint qualified associates and who is responsible for their work.] [CONFIRM: when and how conflicts of interest must be disclosed.]"
-    ],
-    ["Fees and expenses", "See the draft Payment Policy and Refund Policy."],
-    [
-      "Liability and insurance",
-      "[CONFIRM: whether liability is capped and whether indirect or consequential losses are excluded.] [LIABILITY CAP] [CONFIRM: the procedure and deadline for notifying claims.] [CLAIM NOTICE PERIOD] [PI INSURANCE DETAILS, OR REMOVE]"
+      "Clause 5(e) · Property",
+      "[CONFIRM: MARINECARE Consultants Bangladesh Limited (MCB)]"
     ],
     [
-      "Integrity",
-      "[CONFIRM: anti-bribery and sanctions commitments and any right to decline or suspend work.]"
+      "Errors, omissions and liability",
+      "Give written notice of errors or omissions within three months. [CONFIRM: liability cap — Clause 5(b) says 5x fee max US$10,000 vs Clause 6(b) 1x fee]. [CONFIRM: sub-contractor liability — Clause 5(b) disclaims when reporting directly vs Clause 8 MCB remains fully liable]. [CONFIRM: 12-month time bar start — Clause 5(b) completion of Services vs Clause 9 Report submission date]."
     ],
     [
-      "Law and disputes",
-      "[CONFIRM: governing law and the court or arbitration process for disputes.] [JURISDICTION, e.g. Chattogram] [ARBITRATION CLAUSE]"
+      "Conflict of interest",
+      "If a conflict of interest is identified and notified, fees and expenses incurred up to the notification date are payable."
     ],
     [
-      "Changes and contact",
-      "[CONFIRM: how changes are communicated and which instructions they affect.] Contact mail@marinecare-bd.com or MARINECARE Consultants Bangladesh Limited, Faruk Chamber (7th Fl), 1403 Sk. Mujib Road, Chattogram 4100, Bangladesh."
+      "Force majeure",
+      "MCB is excused from performance to the extent prevented by events outside its control."
+    ],
+    [
+      "Governing law and jurisdiction",
+      "Bangladesh law governs these terms. The courts of Bangladesh have exclusive jurisdiction."
     ]
   ]
 }

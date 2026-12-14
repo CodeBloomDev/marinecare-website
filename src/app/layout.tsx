@@ -7,9 +7,10 @@ import "@/theme/navigation.css";
 import "@/theme/hero.css";
 import "@/theme/footer.css";
 import "@/theme/directory.css";
+import "@/theme/service-photos.css";
 import "@/theme/content.css";
-import "@/theme/examples.css";
 import "@/theme/forms.css";
+import "@/theme/office-contacts.css";
 import "@/theme/policy.css";
 import "@/theme/tablet.css";
 import "@/theme/mobile.css";
@@ -18,10 +19,11 @@ import { ContactBar } from "@/components/ContactBar/ContactBar";
 import { social } from "@/data/social";
 import { pages } from "@/data/pages";
 import "@/theme/contact-controls.css";
+import "@/theme/header-refinement.css";
 export const viewport = { themeColor: "#016aad" };
 export const metadata: Metadata = {
   metadataBase: new URL(office.url),
-  ...social(...pages.home, "/"),
+  ...social(pages.home[0]+" | MARINECARE",pages.home[1], "/"),
   manifest: "/site.webmanifest",
   icons: {
     icon: [

@@ -1,25 +1,21 @@
 {
-  "title": "Payment Policy",
+  "title": "Payment policy",
   "clauses": [
     [
-      "Requesting a survey",
-      "Contact us by form, email, telephone or WhatsApp. [CONFIRM: how scope, estimated fees and attendance are agreed and how changes are authorised.]"
+      "Payment and late interest",
+      "Payment is due before receipt of the report unless agreed otherwise in writing. Late payments incur interest at 2% per month."
     ],
     [
-      "Fees, expenses and currency",
-      "[FEE BASIS, e.g. per attendance, daily or hourly rate] [CONFIRM: which travel, accommodation, launch hire and other expenses are chargeable and how they are calculated.] [CURRENCY, e.g. USD for foreign clients, BDT for local clients]"
+      "Fees and expenses",
+      "Fees exclude VAT and AIT. Travel, hotel and visa expenses are charged at cost plus 10%. Other expenses are charged at cost."
     ],
     [
-      "Invoices and settlement",
-      "[PAYMENT TERMS] [CONFIRM: payment instructions, required invoice reference and who pays bank charges.] [LATE PAYMENT TERMS] [CONFIRM: whether reports may be held pending payment.]"
+      "Copyright",
+      "Copyright transfers only on full payment."
     ],
     [
-      "Advance payments",
-      "[ADVANCE PAYMENT, IF ANY] [CONFIRM: when an advance is due and how it is credited against the invoice.]"
-    ],
-    [
-      "Invoice disputes",
-      "[INVOICE DISPUTE PERIOD] [CONFIRM: how to raise an invoice dispute, which records are needed and how Marinecare responds.]"
+      "Currency, advances and refunds",
+      "[CONFIRM: payment currency] [CONFIRM: advance payment terms] [CONFIRM: refund eligibility, timing and method]"
     ]
   ]
 }

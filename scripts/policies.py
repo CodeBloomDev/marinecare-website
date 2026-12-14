@@ -25,14 +25,15 @@ for name, size in [("Title", 24), ("Heading 1", 18), ("Heading 2", 14)]:
     for border in style.element.xpath("./w:pPr/w:pBdr/w:bottom"):
         border.set(qn("w:val"), "nil")
 section = document.sections[0]
+section.top_margin = section.bottom_margin = Inches(0.75)
 section.left_margin = section.right_margin = Inches(1)
 field = OxmlElement("w:fldSimple")
 field.set(qn("w:instr"), "PAGE")
 section.footer.paragraphs[0].alignment = 1
 section.footer.paragraphs[0]._p.append(field)
 policies = {slug: json.loads((root / f"src/data/policies/{slug}.json").read_text())
-            for slug in ("terms", "privacy", "payment-refund", "refund")}
-document.add_paragraph("MARINECARE Consultants Bangladesh Limited")
+            for slug in ("terms", "privacy", "payment-refund", "standard-operating-procedures")}
+document.add_paragraph("Marinecare Consultants Bangladesh Limited")
 document.add_paragraph("Website Policies, Draft for Approval", "Title")
 document.add_paragraph(date.today().strftime("%d %B %Y"))
 document.add_paragraph("For client approval and legal review.")
@@ -45,8 +46,8 @@ for slug, policy in policies.items():
     document.add_page_break()
     document.add_paragraph("Draft for approval")
     document.add_heading(policy["title"], 1)
-    document.add_paragraph("Last updated: [DATE]")
-    items["[DATE]"].append(f"/{slug}/")
+    document.add_paragraph("Last updated: [CONFIRM: policy date]")
+    items["[CONFIRM: policy date]"].append(f"/{slug}/")
     for number, (title, body) in enumerate(policy["clauses"], 1):
         document.add_heading(f"{number}. {title}", 2)
         document.add_paragraph(body)
@@ -54,12 +55,15 @@ for slug, policy in policies.items():
             items[item].append(f"/{slug}/ · clause {number}")
 document.add_page_break()
 items.update({
-    "[COMPANY REG. NO.]": ["/about/", "site footer"],
-    "[TRADE LICENCE NO.]": ["/about/", "site footer"],
-    "[FOUNDING YEAR]": ["/about/"],
-    "[CERTIFICATE NO.]": ["/credentials/ · LISCR, St Kitts & Nevis, IRS and RSO"],
-    "[PRINCIPAL HEADSHOTS]": ["Client to supply headshots at least 600px wide for all three principal profiles and cards."],
-    "[CASE STUDY]": ["/assignments/ · client-approved anonymised case summary"],
+    "[CONFIRM: policy approval]": ["/privacy/"],
+    "[CONFIRM: active status]": ["/surveyors/zillur-r-bhuiyan/ · NAMS-Global"],
+    "[CONFIRM: exact body name]": ["/surveyors/mohammed-ansarul-hoque/ · professional membership"],
+    "[CONFIRM: JH 2006/010 vs JH 2013/007]": ["/services/risk-assessment/"],
+    "[CONFIRM: whether this service is offered]": ["/services/marine-operations/ · On / Off Hire Condition Surveys"],
+    "[CONFIRM: assignment case summary]": ["/assignments/"],
+    "[CONFIRM: equipment and assignment content]": ["/equipment/", "/assignments/"],
+    "[CONFIRM: client confidentiality and IP approval]": ["/clients/ · logo permissions"],
+    "[CONFIRM: approved testimonials and case studies]": ["Awaiting client content"],
 })
 document.add_heading("Items to confirm", 1)
 table = document.add_table(rows=0, cols=2)

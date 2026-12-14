@@ -1,0 +1,102 @@
+.officeCard {
+  min-width: 0;
+  background: var(--paper);
+  border: var(--rule);
+  border-radius: var(--unit);
+}
+
+.officeCardHeader,
+.officeCardSection {
+  display: flex;
+  gap: var(--gap);
+}
+
+.officeCardHeader {
+  align-items: center;
+  padding: var(--gap) var(--wide);
+  color: var(--paper);
+  background: var(--dark);
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.inside .officeCardHeader h2 {
+  margin: 0;
+  font-size: var(--wide);
+}
+
+.officeCardBody {
+  padding: var(--gap) var(--wide);
+  overflow-wrap: anywhere;
+}
+
+.officeCard a {
+  color: var(--deep);
+  text-decoration: none;
+}
+
+.officeCard a:hover,
+.officeCard a:focus-visible {
+  text-decoration: underline;
+}
+
+.officeCallList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.officeCallList li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--unit);
+  padding-block: var(--unit);
+}
+
+.officeNumber {
+  font-size: var(--medium);
+  font-weight: 650;
+}
+
+.officeChat {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--unit);
+  padding: var(--unit);
+  background: var(--tint);
+  border-radius: var(--radius);
+  font-size: var(--small);
+}
+
+.officeCardSection {
+  padding-block: var(--gap);
+  border-top: var(--rule);
+  color: var(--muted);
+}
+
+.officeCardSection svg {
+  color: var(--deep);
+}
+
+.officeCardSection h3 {
+  margin: 0 0 var(--unit);
+  color: var(--ink);
+  font: 650 var(--normal) var(--sans);
+}
+
+.officeCardSection a {
+  display: block;
+  width: fit-content;
+}
+
+.officeCardSection address {
+  font-style: normal;
+}
+
+@media (max-width: 46rem) {
+  .officeCardHeader,
+  .officeCardBody {
+    padding-inline: var(--gap);
+  }
+}

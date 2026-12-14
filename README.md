@@ -34,7 +34,7 @@ The endpoint retains basic IP counters in memory per running instance for 15 min
 
 ## Content and approval
 
-The 26 public pages include five service pages, three principal profiles and four draft policies. Edit `src/data/` for copy and `src/theme/` for styling. Regenerate the Word draft and register with `python3 scripts/policies.py` in an environment with python-docx. Review `PLACEHOLDERS.md` and obtain client and legal approval before publishing. Review dates and rebuild when the footer year changes.
+The 23 public pages include six service pages, three principal profiles and four policy pages. Edit `src/data/` for copy and `src/theme/` for styling. Regenerate the Word draft and register with `python3 scripts/policies.py` in an environment with python-docx. Review `PLACEHOLDERS.md` and obtain client and legal approval before publishing. Review dates and rebuild when the footer year changes.
 
 ## Design note
 
@@ -49,4 +49,4 @@ Photography comes from Marinecare’s original assignment gallery and principal 
 
 ## Homepage hero media
 
-The hero uses the landscape archive photograph on desktop and its portrait crop on phones. To enable video, place a silent MP4 or WebM clip in `public/media/` and set `HERO_VIDEO_SRC` to its public path (for example, `/media/hero.mp4`) in the build environment. Rebuild to apply the change. Visitors can play or pause the footage. Leaving the setting empty displays the photograph alone.
+Place the supplied hero files in `resources/Videos/` and service JPEGs in `resources/Photos/`. The build copies the complete hero set and creates optimized service WebPs in `public/media/`. With missing sources, it uses available published files and falls back to the archive photograph for the hero. Video starts muted for visitors who allow motion and regular data usage. Replace immutable assets under new URLs when changing them on a live deployment.

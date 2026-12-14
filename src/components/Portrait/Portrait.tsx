@@ -1,3 +1,5 @@
+import { media } from "@/data/media";
+
 export function Portrait({
   photo,
   name = "",
@@ -7,16 +9,22 @@ export function Portrait({
   name?: string;
   compact?: boolean;
 }) {
-  const base = "/media/" + photo;
+  const srcSet = [
+    [media[photo + "-72"], 72],
+    [media[photo], 240],
+    [media[photo + "-600"], 600],
+  ]
+    .map(([url, width]) => url + " " + width + "w")
+    .join(", ");
   return (
     <picture>
       <source
-        srcSet={base + "-72.webp 72w, " + base + ".webp 122w"}
+        srcSet={srcSet}
         sizes={compact ? "(max-width: 46rem) 70px, 100px" : "122px"}
       />
       {/* The static export supplies its own width candidates. */}
       <img
-        src={base + ".webp"}
+        src={media[photo]}
         alt={name}
         width={compact ? 100 : 122}
         height={compact ? 120 : 148}

@@ -1,6 +1,13 @@
+import { readFileSync } from "node:fs";
 import { createReadStream } from "node:fs";
 import { stat } from "node:fs/promises";
 import { resolve, extname, sep } from "node:path";
+const redirects = new Map(
+  readFileSync(new URL("../public/_redirects", import.meta.url), "utf8")
+    .trim()
+    .split("\n")
+    .map((line) => line.split(/\s+/).slice(0, 2)),
+);
 const root = resolve("out");
 const mime = {
   ".css": "text/css",
@@ -18,8 +25,9 @@ const mime = {
   ".txt": "text/plain",
 };
 export async function servePage(url, res) {
-  if (url.pathname.replace(/\/$/, "") === "/instruct") {
-    res.writeHead(301, { Location: "/contact/" + url.search });
+  const destination = redirects.get(url.pathname);
+  if (destination) {
+    res.writeHead(301, { Location: destination + url.search });
     res.end();
     return;
   }

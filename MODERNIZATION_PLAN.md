@@ -96,7 +96,7 @@ MarineCare Platform
 
 - **Framework**: Next.js 16 (App Router) + React 19
 - **Styling**: Tailwind CSS v4 + PostCSS with custom maritime design tokens
-- **Data Source**: Static JSON content inventory (`resources/content_inventory/marinecare_data.json`) allowing easy future integration with headless CMS or dynamic APIs without refactoring frontend code.
+- **Data Source**: Static JSON content inventory (`.local-reference/content_inventory/marinecare_data.json`) allowing easy future integration with headless CMS or dynamic APIs without refactoring frontend code.
 - **Performance & SEO Target**:
   - 100/100 Lighthouse performance score via static rendering (`output: 'export'` or SSG).
   - OpenGraph cards tailored for maritime brokers, underwriters, and port agents.
@@ -107,9 +107,9 @@ MarineCare Platform
 ## 6. Implementation Roadmap (Phases)
 
 1. **Phase 1: Resource Gathering & Scraped Archive (Completed)**
-   - All legacy HTML pages, text, contacts, services, equipment, and clientele preserved under `resources/scraped/marinecare_bd/`.
-   - Inspiration benchmark metrics archived under `resources/scraped/benchmarks/`.
-   - Structured JSON content model authored in `resources/content_inventory/marinecare_data.json`.
+   - All legacy HTML pages, text, contacts, services, equipment, and clientele preserved under `.local-reference/scraped/marinecare_bd/`.
+   - Inspiration benchmark metrics archived under `.local-reference/scraped/benchmarks/`.
+   - Structured JSON content model authored in `.local-reference/content_inventory/marinecare_data.json`.
 2. **Phase 2: Modern UI Component System (Next Step)**
    - Header with emergency dispatch hotline.
    - Hero banner with high-impact maritime visual and primary call-to-actions.

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, MessageCircle, Mail } from "lucide-react";
+import { Phone, MessageCircle } from "lucide-react";
 import { office, chatUrl, phoneUrl } from "@/data/office";
 import { copy as c } from "@/data/copy";
 export function ContactBar() {
@@ -14,8 +14,8 @@ export function ContactBar() {
         <MessageCircle aria-hidden />
         {c.chat}
       </a>
-      <Link href="/contact/">
-        <Mail aria-hidden />
+      <Link className="contactButton" href="/contact/">
+        <Phone aria-hidden />
         {c.contactUs}
       </Link>
     </nav>

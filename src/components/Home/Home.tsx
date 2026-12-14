@@ -1,28 +1,18 @@
-import Image from "next/image";
-import { HeroVideo } from "../HeroVideo/HeroVideo";
+import { heroMedia } from "@/data/hero";
+import { publishedMedia } from "@/data/media";
+import { HeroBackdrop } from "../HeroBackdrop/HeroBackdrop";
 import { ArrowDownRight, ShieldCheck } from "lucide-react";
-import { office } from "@/data/office";
 import { copy as c, navLabels } from "@/data/copy";
 import { Action, SectionHead } from "../Links/Links";
 import { Firms, Gallery, Ports, Services, Team } from "../Directory/Directory";
 export function Home() {
+  const archive =
+    !publishedMedia(heroMedia.posterWebp) &&
+    !publishedMedia(heroMedia.posterJpeg);
   return (
     <>
       <section className="hero">
-        <picture className="heroBackdrop">
-          <source media="(max-width: 46rem)" srcSet="/media/deck.webp" />
-          <Image
-            src="/media/deck-wide.webp"
-            alt={c.deckAlt}
-            fill
-            sizes="100vw"
-            fetchPriority="high"
-            loading="eager"
-          />
-        </picture>
-        {process.env.HERO_VIDEO_SRC && (
-          <HeroVideo src={process.env.HERO_VIDEO_SRC} />
-        )}
+        <HeroBackdrop />
         <div className="wrap heroInner">
           <div className="heroCopy">
             <p className="eyebrow">
@@ -43,27 +33,27 @@ export function Home() {
               </a>
             </div>
           </div>
-          <p className="heroCredit">
-            <span>{c.archive}</span>
-            {c.caption}
-          </p>
+          {archive && (
+            <p className="heroCredit">
+              <span>{c.archive}</span>
+              {c.caption}
+            </p>
+          )}
         </div>
+      </section>
+      <section className="wrap section" id="services">
+        <SectionHead title={c.services} to="services" label={c.allServices} />
+        <Services />
       </section>
       <div className="proof">
         <div className="wrap">
           <span className="eyebrow">
             <ShieldCheck />
-            {c.members}
+            {c.details}
           </span>
-          {office.memberships.map((n) => (
-            <strong key={n}>{n}</strong>
-          ))}
+          {c.proof} · {c.rjsc}
         </div>
       </div>
-      <section className="wrap section" id="services">
-        <SectionHead title={c.services} to="services" label={c.allServices} />
-        <Services />
-      </section>
       <section className="tint">
         <div className="wrap section">
           <SectionHead title={c.team} to="surveyors" label={c.allTeam} />
@@ -90,8 +80,7 @@ export function Home() {
       </section>
       <div className="band">
         <div className="wrap section">
-          <h2>{c.contact}</h2>
-          <p>{c.contactText}</p>
+          <h2>{c.networks}</h2>
           <Action />
         </div>
       </div>

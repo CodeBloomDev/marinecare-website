@@ -2,7 +2,7 @@
   position: relative;
   isolation: isolate;
   display: grid;
-  align-items: end;
+  align-items: start;
   min-height: clamp(32rem, 43vw, 43rem);
   background: var(--dark);
   color: var(--paper);
@@ -25,6 +25,7 @@
   object-position: center;
 }
 .heroClip {
+  object-position: center;
   opacity: 0;
 }
 .heroClip[data-started="true"] {
@@ -47,34 +48,19 @@
   align-items: end;
   justify-content: space-between;
   gap: var(--wide);
-  padding-block: var(--section);
-}
-.heroToggle {
-  position: absolute;
-  right: var(--edge);
-  top: var(--gap);
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  gap: var(--unit);
-  background: var(--dark);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: var(--unit) var(--gap);
-  color: white;
-  cursor: pointer;
+  padding-block: var(--wide) var(--section);
 }
 .hero :focus-visible {
   outline-color: white;
 }
-@media (max-width: 46rem) {
+@media (max-width: 767px) {
   .hero {
     min-height: 36rem;
   }
   .heroInner {
     display: grid;
     gap: var(--wide);
-    padding-block: 4.5rem var(--wide);
+    padding-block: var(--wide);
   }
   .hero::before {
     background: linear-gradient(

@@ -1,15 +1,14 @@
-import { caseStudy, testimonial } from "./examples";
 import terms from "./policies/terms.json";
 import privacy from "./policies/privacy.json";
 import payment from "./policies/payment-refund.json";
+import procedures from "./policies/standard-operating-procedures.json";
 import { people } from "./company";
 import { services } from "./services";
-import refund from "./policies/refund.json";
-export const policies = { terms, privacy, "payment-refund": payment, refund };
+export const policies = { terms, privacy, "payment-refund": payment, "standard-operating-procedures": procedures };
 export const pages: Record<string, [string, string]> = {
   home: [
-    "Independent marine surveys in Bangladesh",
-    "Master Mariner-led marine surveys, casualty investigation and cargo inspections across four Bangladesh ports.",
+    "Marine Surveyors & Consultants in Bangladesh",
+    "Independent marine surveyors in Bangladesh since 2007. Casualty, H&M/P&I, cargo surveys & regulatory audits across Chattogram, Matarbari, Mongla & Payra.",
   ],
   about: [
     "About Marinecare",
@@ -25,21 +24,11 @@ export const pages: Record<string, [string, string]> = {
   ],
   credentials: [
     "Credentials register",
-    "Professional memberships, network affiliation and appointments awaiting verification.",
+    "Individual professional memberships and the TMN Survey Group network affiliation.",
   ],
   clients: [
     "Clients and instructing firms",
     "Marinecare provides local attendance for international survey firms, correspondents and claims consultants.",
-  ],
-  [testimonial.path]: [testimonial.title, testimonial.summary],
-  [caseStudy.path]: [caseStudy.title, caseStudy.summary],
-  testimonials: [
-    "Testimonials",
-    "A sample of the feedback a claims handler might give after a cargo survey.",
-  ],
-  "case-studies": [
-    "Case studies",
-    "An illustrative cargo survey, from the insurer’s first question to the evidence gathered on the quay.",
   ],
   assignments: [
     "Selected assignments",

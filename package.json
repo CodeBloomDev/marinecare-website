@@ -5,11 +5,11 @@
   "packageManager": "pnpm@10.32.1",
   "scripts": {
     "dev": "pnpm build && pnpm start",
-    "build": "next build --webpack",
+    "build": "node scripts/prepare-media.mjs && next build --webpack",
     "start": "node --env-file-if-exists=.env.local scripts/dev.mjs",
     "lint": "eslint",
     "test": "node --test scripts/*.test.mjs",
-    "dev:ui": "next dev --webpack -p 3030",
+    "dev:ui": "node scripts/prepare-media.mjs && next dev --webpack -p 3030",
     "push": "git add . && git commit -m 'update' && git push"
   },
   "dependencies": {

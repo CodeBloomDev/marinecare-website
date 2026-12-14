@@ -1,15 +1,26 @@
-import { ArrowUpRight, ArrowRight } from "lucide-react";
+import { ArrowUpRight, ArrowRight, Phone } from "lucide-react";
 import { copy, navLabels } from "@/data/copy";
 import { href, pages } from "@/data/pages";
 export function Action({
   to = "contact",
   label = copy.contactUs,
   plain = false,
+  query = "",
 }) {
   return (
-    <a className={plain ? "textLink" : "button"} href={href(to)}>
+    <a
+      className={
+        plain
+          ? "textLink"
+          : label === copy.contactUs
+            ? "button contactButton"
+            : "button"
+      }
+      href={href(to) + query}
+    >
+      {label === copy.contactUs && <Phone aria-hidden />}
       {label}
-      <ArrowUpRight aria-hidden />
+      {label !== copy.contactUs && <ArrowUpRight aria-hidden />}
     </a>
   );
 }

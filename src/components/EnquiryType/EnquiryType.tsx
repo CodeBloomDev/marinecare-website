@@ -2,7 +2,9 @@ import f from "@/data/form.json";
 
 export function EnquiryType({
   changed,
+  survey,
 }: {
+  survey: boolean;
   changed: (survey: boolean) => void;
 }) {
   return (
@@ -18,6 +20,7 @@ export function EnquiryType({
               type="radio"
               name="kind"
               value={value}
+              checked={survey ? value === "instruction" : value === "contact"}
               required
               onChange={() => changed(value === "instruction")}
             />

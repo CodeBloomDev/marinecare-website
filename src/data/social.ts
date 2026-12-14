@@ -1,6 +1,7 @@
+import { media } from "@/data/media";
 import { office } from "./office";
 export function social(title: string, description: string, url: string) {
-  const images = [office.url + "/media/deck.webp"];
+  const images = [office.url + media.deck];
   return {
     openGraph: {
       title,

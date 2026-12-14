@@ -3,11 +3,11 @@
   "clauses": [
     [
       "Who controls your data",
-      "MARINECARE Consultants Bangladesh Limited is the data controller. Our registered office is Faruk Chamber (7th Fl), 1403 Sk. Mujib Road, Chattogram 4100, Bangladesh. Contact mail@marinecare-bd.com about this policy or your information."
+      "Marinecare Consultants Bangladesh Limited is the data controller. Our registered office is Faruk Chamber (7th Fl), 1403 Sk. Mujib Road, Chattogram 4100, Bangladesh. Contact mail@marinecare-bd.com about this policy or your information."
     ],
     [
       "Information we receive",
-      "We collect your name, company, email address, phone number and message. Instructions may include a vessel name, IMO number, port, survey type, date needed and uploaded files. We also receive correspondence by email, telephone and WhatsApp. Technical data may include an IP address, request time and information needed to prevent spam."
+      "We collect your name, company, email address, phone number and message. Instructions may include a vessel name, IMO number, port, survey type, preferred date, instructing party role and uploaded files. We also receive correspondence by email, telephone and WhatsApp. Technical data may include an IP address, request time and information needed to prevent spam."
     ],
     [
       "Why we use it",
@@ -19,7 +19,7 @@
     ],
     [
       "Who receives it",
-      "Only staff and qualified associates or network partners who need information for an assignment receive it. Our hosting provider, [HOSTING PROVIDER], processes website traffic. Resend, Inc. delivers form messages and attachments by email. We disclose information to authorities where legally required."
+      "Only staff and qualified associates or network partners who need information for an assignment receive it. Our hosting provider, [CONFIRM: hosting provider], processes website traffic. Resend, Inc. delivers form messages and attachments by email. We disclose information to authorities where legally required."
     ],
     [
       "International transfers",
@@ -27,7 +27,7 @@
     ],
     [
       "Retention and security",
-      "We retain information for [RETENTION PERIOD], subject to legal obligations and the resolution of outstanding claims. We restrict access to those who need it and use appropriate technical and organisational safeguards. Please send only documents needed for your enquiry."
+      "We retain information for [CONFIRM: retention period], subject to legal obligations and the resolution of outstanding claims. We restrict access to those who need it and use appropriate technical and organisational safeguards. Please send only documents needed for your enquiry."
     ],
     [
       "Your rights",
@@ -35,7 +35,7 @@
     ],
     [
       "Cookies, analytics and WhatsApp",
-      "The forms use a short-lived security cookie to help prevent automated submissions. Analytics provision: [ANALYTICS TOOL, IF ANY]. Messages sent through WhatsApp are also subject to WhatsApp’s own terms and privacy policy."
+      "The forms use a short-lived security cookie to help prevent automated submissions. Analytics provision: [CONFIRM: analytics tool, if any]. Messages sent through WhatsApp are also subject to WhatsApp’s own terms and privacy policy."
     ],
     [
       "Review and updates",

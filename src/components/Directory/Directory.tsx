@@ -1,35 +1,9 @@
+import { media } from "@/data/media";
 import { Portrait } from "../Portrait/Portrait";
 import Image from "next/image";
-import {
-  ArrowUpRight,
-  ShieldCheck,
-  Ship,
-  Boxes,
-  Waves,
-  ClipboardCheck,
-  MapPin,
-} from "lucide-react";
+import { ArrowUpRight, MapPin } from "lucide-react";
 import { office } from "@/data/office";
-import { services } from "@/data/services";
 import { people, gallery } from "@/data/company";
-const icons = [ShieldCheck, Ship, Boxes, Waves, ClipboardCheck];
-export function Services() {
-  return (
-    <div className="serviceGrid">
-      {services.map((s, i) => {
-        const Icon = icons[i];
-        return (
-          <a key={s.slug} href={"/services/" + s.slug + "/"}>
-            <Icon className="serviceIcon" />
-            <h3>{s.title}</h3>
-            <p>{s.description}</p>
-            <ArrowUpRight className="corner" />
-          </a>
-        );
-      })}
-    </div>
-  );
-}
 export function Team() {
   return (
     <div className="cards">
@@ -68,12 +42,7 @@ export function Gallery() {
     <div className="cards">
       {gallery.map(([id, caption]) => (
         <figure key={id}>
-          <Image
-            src={"/media/" + id + ".webp"}
-            width={480}
-            height={320}
-            alt={caption}
-          />
+          <Image src={media[id]} width={480} height={320} alt={caption} />
           <figcaption>{caption}</figcaption>
         </figure>
       ))}
@@ -92,3 +61,5 @@ export function Ports() {
     </div>
   );
 }
+
+export { Services } from "../ServiceCards/ServiceCards";

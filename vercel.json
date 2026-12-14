@@ -9,6 +9,36 @@
       "statusCode": 301
     },
     {
+      "source": "/surveyors/mohammad-elias",
+      "destination": "/surveyors/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/insurance-surveys",
+      "destination": "/services/risk-assessment/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/casualty-claims",
+      "destination": "/services/casualty-investigation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/cargo-loss-control",
+      "destination": "/services/cargo-damage-loss-control/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/flag-registry-class",
+      "destination": "/services/regulatory-compliance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/refund",
+      "destination": "/payment-refund/",
+      "statusCode": 301
+    },
+    {
       "source": "/content/welcome",
       "destination": "/about/",
       "statusCode": 301
@@ -52,6 +82,17 @@
       "source": "/content/:id(\\d+(?:-\\d+)?)",
       "destination": "/assignments/",
       "statusCode": 301
+    }
+  ],
+  "headers": [
+    {
+      "source": "/media/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
   ]
 }

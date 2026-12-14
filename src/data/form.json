@@ -9,17 +9,18 @@
     "port": "Port",
     "survey": "Survey type",
     "date": "Preferred date",
-    "message": "Message"
+    "message": "Message",
+    "partyRole": "Instructing party role"
   },
   "common": ["name", "company", "email", "phone"],
-  "instruction": ["vessel", "imo", "port", "survey", "date"],
+  "instruction": ["vessel", "imo", "port", "survey", "date", "partyRole"],
   "files": "Attachments (optional)",
   "hint": "PDF, JPG, PNG or DOCX. Up to two files, 5 MB in total.",
   "required": "* required",
   "choose": "Select an option",
   "send": "Send message",
   "sending": "Sending…",
-  "success": "Thank you, we'll respond shortly. For urgent attendance call +880 1922 666111, 24/7.",
+  "success": "Thank you. We’ve received your message. For urgent attendance call +880 1922 666111, 24/7.",
   "failure": "We couldn’t send your message. Please email our office.",
   "email": "mail@marinecare-bd.com",
   "consent": "I agree to the",
@@ -28,13 +29,6 @@
   "and": "and acknowledge the",
   "trap": "Leave this field empty",
   "ports": ["Chattogram", "Matarbari", "Mongla", "Payra"],
-  "surveys": [
-    "Insurance surveys",
-    "Casualty and claims",
-    "Cargo damage and loss control",
-    "Marine operations",
-    "Flag, registry, class and ISPS"
-  ],
   "limits": {
     "name": 100,
     "company": 160,
@@ -45,7 +39,8 @@
     "port": 64,
     "survey": 100,
     "date": 10,
-    "message": 5000
+    "message": 5000,
+    "partyRole": 120
   },
   "security": "Form security check",
   "kind": "Enquiry type",

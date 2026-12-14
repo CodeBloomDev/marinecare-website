@@ -1,0 +1,97 @@
+[
+  {
+    "slug": "casualty-investigation",
+    "title": "Casualty Investigation",
+    "description": "Investigation of marine casualties, damage and repair costs.",
+    "scope": [
+      "Collision and contact damage, including speed and angle of blow, hull damage and repair cost assessment.",
+      "Groundings, including damage and repair cost.",
+      "Pollution, including control measures, clean-up and liaison with local authorities.",
+      "Damage to fixed and floating objects, including pre-existing damage, contributory negligence, delay, consequential losses, extent of damage and repair cost.",
+      "Full investigation of machinery breakdown."
+    ],
+    "photo": {
+      "file": "01-casualty-investigation.jpg",
+      "key": "casualty-investigation",
+      "alt": "Marine casualty investigation"
+    }
+  },
+  {
+    "slug": "risk-assessment",
+    "title": "Risk Assessment — H&M, P&I & Transport Liability",
+    "description": "Vessel condition surveys and risk assessments for marine insurers and charterers.",
+    "scope": [
+      "Loss Prevention & Risk Assessment for P&I Clubs and H&M Underwriters (vessel condition survey)",
+      "Pre-Entry & Pre-Charter Condition Surveys",
+      "Pre-Purchase Vessel Inspections",
+      "Marine Warranty Surveys",
+      "Joint Hull Committee surveys [CONFIRM: JH 2006/010 vs JH 2013/007]"
+    ],
+    "photo": {
+      "file": "02-risk-assessment.jpg",
+      "key": "risk-assessment",
+      "alt": "Vessel condition and marine risk assessment"
+    }
+  },
+  {
+    "slug": "cargo-damage-loss-control",
+    "title": "Cargo Damage Surveys & Loss Control",
+    "description": "Cargo damage investigation, loss assessment and loss control.",
+    "scope": [
+      "Investigation into cargo damage for dry bulk, bagged, liquid and containerised cargo.",
+      "Cargo loss control by draft, ullage and tally surveys.",
+      "Mitigation of cargo loss."
+    ],
+    "photo": {
+      "file": "03-cargo-damage-loss-control.jpg",
+      "key": "cargo-damage-loss-control",
+      "alt": "Cargo condition inspection for damage and loss control"
+    }
+  },
+  {
+    "slug": "marine-operations",
+    "title": "Marine Operations Matters",
+    "description": "Marine surveys and supervision for vessel and cargo operations.",
+    "scope": [
+      "Bunker surveys and sampling.",
+      "Cargo outturn surveys.",
+      "Hatch and hold surveys for shippers and charterers.",
+      "Pre-loading, stowage and discharge supervision, including heavy lift operations.",
+      "Towage and lashing approvals.",
+      "Pre-demolition surveys.",
+      "On / Off Hire Condition Surveys [CONFIRM: whether this service is offered]"
+    ],
+    "photo": {
+      "file": "04-marine-operations.jpg",
+      "key": "marine-operations",
+      "alt": "Shipboard and cargo operations"
+    }
+  },
+  {
+    "slug": "regulatory-compliance",
+    "title": "Regulatory Compliance",
+    "description": "Liberia Flag State inspections and audits, and internal onboard audits.",
+    "scope": [
+      "Liberia Flag State (LISCR) – Annual Safety Inspection (ASI), ISM, ISPS and MLC audits.",
+      "Internal onboard audits for ship technical managers."
+    ],
+    "photo": {
+      "file": "05-regulatory-compliance.jpg",
+      "key": "regulatory-compliance",
+      "alt": "Vessel inspection and marine regulatory compliance"
+    }
+  },
+  {
+    "slug": "isps-port-facility-compliance",
+    "title": "ISPS Code Compliance for Port Facilities",
+    "description": "Security assessments and plans for port facilities and coastal vessels in Bangladesh.",
+    "scope": [
+      "Security assessment and preparation of a security plan for Bangladesh coastal vessels, all port facilities (terminals and installations) and port-related areas (ICD) of Bangladesh."
+    ],
+    "photo": {
+      "file": "06-isps-port-facility-ctg.jpg",
+      "key": "isps-port-facility-compliance",
+      "alt": "Chattogram Port terminal and port facilities"
+    }
+  }
+]

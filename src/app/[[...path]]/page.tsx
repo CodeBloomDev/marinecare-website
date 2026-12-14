@@ -1,3 +1,4 @@
+import { media } from "@/data/media";
 import { notFound } from "next/navigation";
 import { Home } from "@/components/Home/Home";
 import { Interior } from "@/components/Interior/Interior";
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: Props) {
   const k = await key(params);
   const [name, description] = pages[k];
   return {
-    title: name + " | Marinecare",
+    title: name + " | MARINECARE",
     description,
     ...social(name, description, href(k)),
     robots: Object.hasOwn(policies, k) ? "noindex" : undefined,
@@ -35,7 +36,9 @@ export default async function Page({ params }: Props) {
   const firm = {
     "@type": "LocalBusiness",
     "@id": office.url + "/#office",
-    name: office.name,
+    name: "MARINECARE",
+    legalName: office.name,
+    foundingDate: office.founded,
     url: office.url,
     logo: office.url + "/logo-blue.svg",
     address: {
@@ -48,18 +51,20 @@ export default async function Page({ params }: Props) {
     telephone: office.phones,
     email: office.emails[0],
     areaServed: office.ports,
-    image: office.url + "/media/deck.webp",
+    image: office.url + media.deck,
   };
-  const entity = person
-    ? {
-        "@type": "Person",
-        name: person.name,
-        jobTitle: person.role,
-        url: office.url + href(k),
-        image: office.url + "/media/" + person.photo + ".webp",
-        worksFor: firm,
-      }
-    : firm;
+  const principals = people.map((p) => ({
+    "@type": "Person",
+    name: p.name,
+    jobTitle: p.role,
+    telephone: p.phone,
+    url: office.url + href("surveyors/" + p.slug),
+    ...(p.photo ? { image: office.url + media[p.photo] } : {}),
+  }));
+  const profile = principals.find((p) => p.name === person?.name);
+  const entity = profile
+    ? { ...profile, worksFor: firm }
+    : { ...firm, employee: principals };
   return (
     <>
       <script

@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { people } from "@/data/company";
 import { Placeholder } from "../Placeholder/Placeholder";
 import { office } from "@/data/office";
 import { copy as c } from "@/data/copy";
@@ -30,20 +32,20 @@ export function Practice({ page }: { page: string }) {
         <>
           <h2>{c.affiliation}</h2>
           <ul className="lines">
-            {office.memberships.map((n) => (
-              <li key={n}>
-                {n === office.memberships.at(-1) ? c.membersNote : n}
+            {people.map((p) => (
+              <li key={p.slug}>
+                <Link href={"/surveyors/" + p.slug + "/"}>{p.name}</Link>
+                <ul>
+                  {p.memberships.map((m) => (
+                    <li key={m}>
+                      <Placeholder text={m} />
+                    </li>
+                  ))}
+                </ul>
               </li>
             ))}
           </ul>
-          <h2>{c.appointments}</h2>
-          <ul className="lines">
-            {office.pending.map((n) => (
-              <li key={n}>
-                <b>{n}</b> · {c.pending} · <Placeholder text={c.certificate} />
-              </li>
-            ))}
-          </ul>
+          <p>{c.membersNote}</p>
         </>
       );
     default:
