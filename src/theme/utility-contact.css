@@ -1,0 +1,73 @@
+.utilityContact {
+  position: relative;
+  margin-inline-start: auto;
+}
+
+.utilityContact button {
+  display: flex;
+  align-items: center;
+  gap: var(--unit);
+  min-height: var(--bar);
+  font-size: var(--small);
+  cursor: pointer;
+  background: none;
+  border: 0;
+  color: inherit;
+  anchor-name: --utility-contact;
+}
+
+.utilityBubble {
+  position: fixed;
+  position-anchor: --utility-contact;
+  inset: auto;
+  inset-block-start: calc(anchor(bottom) + var(--unit));
+  inset-inline-end: anchor(end);
+  margin: 0;
+  z-index: 1;
+  opacity: 0;
+  transition:
+    opacity 180ms ease,
+    display 180ms allow-discrete,
+    overlay 180ms allow-discrete;
+  width: max-content;
+}
+
+.utility .utilityBubble a {
+  color: var(--header-utility);
+  min-height: var(--tap);
+  padding: var(--unit) var(--gap);
+  border-radius: var(--unit);
+}
+
+.utility .utilityBubble a:hover,
+.utility .utilityBubble a:focus-visible {
+  background: var(--header-highlight);
+}
+
+.utility .utilityBubble .utilityChat {
+  color: var(--header-utility);
+  background: var(--header-highlight);
+  font-weight: 700;
+}
+
+.utility .utilityBubble .utilityChat:hover,
+.utility .utilityBubble .utilityChat:focus-visible {
+  background: var(--pale);
+}
+
+.utilityBubble:popover-open {
+  display: grid;
+  opacity: 1;
+}
+
+@starting-style {
+  .utilityBubble:popover-open {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .utilityBubble {
+    transition: none;
+  }
+}

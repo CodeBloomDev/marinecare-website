@@ -1,6 +1,5 @@
 import {
   Mail,
-  MapPin,
   MessageCircle,
   Phone,
   type LucideIcon,
@@ -49,10 +48,6 @@ export function FooterContact() {
       <ContactRow label={c.email} icon={Mail}>
         <a href={"mailto:" + office.emails[0]}>{office.emails[0]}</a>
       </ContactRow>
-      <div className="footerAddress">
-        <MapPin aria-hidden />
-        <span>{office.address}</span>
-      </div>
     </address>
   );
 }

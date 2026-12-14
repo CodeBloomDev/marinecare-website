@@ -1,10 +1,12 @@
 import Link from "next/link";
-import { Phone, MapPin, MessageCircle, Menu } from "lucide-react";
+import { Phone, MapPin, MessageCircle, Menu, ChevronDown } from "lucide-react";
 import Image from "next/image";
 import { office, chatUrl, phoneUrl } from "@/data/office";
 import { copy as c } from "@/data/copy";
-import { Action, NavLinks } from "../Links/Links";
-const primary = ["about", "services", "surveyors", "credentials"];
+import { Action } from "../Links/Links";
+import { DropdownPanel } from "../Dropdown/Dropdown";
+import { HoverDropdown } from "../Dropdown/HoverDropdown";
+import { HeaderNav } from "./HeaderNav";
 export function Header() {
   return (
     <>
@@ -18,18 +20,29 @@ export function Header() {
               <MapPin />
               {c.location}
             </span>
-            <a href={phoneUrl(office.phones[0])}>
-              <Phone />
-              {c.urgent} · {office.phones[0]}
-            </a>
-            <a className="secondPhone" href={phoneUrl(office.phones[1])}>
-              <Phone />
-              {office.phones[1]}
-            </a>
-            <a href={chatUrl(office.phones[0])}>
-              <MessageCircle />
-              {c.chat}
-            </a>
+            <HoverDropdown className="utilityContact">
+              <button type="button" popoverTarget="utility-contact-bubble">
+                <Phone aria-hidden />
+                {c.contactDetails}
+                <ChevronDown aria-hidden />
+              </button>
+              <DropdownPanel
+                className="utilityBubble"
+                id="utility-contact-bubble"
+                popover="auto"
+              >
+                {office.phones.map((number) => (
+                  <a href={phoneUrl(number)} key={number}>
+                    <Phone aria-hidden />
+                    {number}
+                  </a>
+                ))}
+                <a className="utilityChat" href={chatUrl(office.phones[0])}>
+                  <MessageCircle aria-hidden />
+                  {c.chat}
+                </a>
+              </DropdownPanel>
+            </HoverDropdown>
           </div>
         </div>
         <header>
@@ -44,7 +57,7 @@ export function Header() {
               />
             </Link>
             <nav className="desktop" aria-label={c.quickLinks}>
-              <NavLinks items={primary} />
+              <HeaderNav />
             </nav>
             <Action />
             <details className="mobile">
@@ -52,7 +65,7 @@ export function Header() {
                 <Menu />
               </summary>
               <nav aria-label={c.quickLinks}>
-                <NavLinks items={primary} />
+                <HeaderNav />
               </nav>
             </details>
           </div>

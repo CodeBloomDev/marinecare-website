@@ -1,3 +1,4 @@
+import { MapPin } from "lucide-react";
 import Link from "next/link";
 import { FooterContact } from "../FooterContact/FooterContact";
 import Image from "next/image";
@@ -11,26 +12,10 @@ export function Footer() {
       <div className="wrap footgrid">
         <div>
           <Image src="/logo-white.svg" width={190} height={35} alt={c.brand} />
-          <dl className="footerRegistration">
-            <div>
-              <dt>{c.registered}</dt>
-              <dd>
-                {office.registration.replace(
-                  / of 2007 \(RJSC, Chattogram\)$/,
-                  "",
-                )}
-              </dd>
-            </div>
-            <div>
-              <dt>{c.licence}</dt>
-              <dd>
-                {office.licence.replace(
-                  / \(Chattogram City Corporation e-Trade License\)$/,
-                  "",
-                )}
-              </dd>
-            </div>
-          </dl>
+          <address className="footerAddress">
+            <MapPin aria-hidden />
+            <span>{office.address}</span>
+          </address>
         </div>
         <nav className="footerNav" aria-label={c.quickLinks}>
           <strong>{c.quickLinks}</strong>
@@ -38,7 +23,6 @@ export function Footer() {
             items={[
               "about",
               "services",
-              "surveyors",
               "credentials",
               "clients",
               "assignments",

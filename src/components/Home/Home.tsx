@@ -56,7 +56,7 @@ export function Home() {
       </div>
       <section className="tint">
         <div className="wrap section">
-          <SectionHead title={c.team} to="surveyors" label={c.allTeam} />
+          <SectionHead title={c.team} to="about" label={c.allTeam} />
           <Team />
         </div>
       </section>

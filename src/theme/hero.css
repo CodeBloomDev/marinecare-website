@@ -76,3 +76,7 @@ small {
 .proof .eyebrow {
   max-width: 12rem;
 }
+
+.lead.aboutLead {
+  max-width: none;
+}

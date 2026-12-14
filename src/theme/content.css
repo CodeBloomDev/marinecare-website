@@ -66,3 +66,11 @@
 .panel h3 {
   margin-top: var(--wide);
 }
+
+.intro:has(.aboutLead) {
+  margin-bottom: calc(max(var(--section), var(--wide)) * 0.4);
+}
+
+.inside .intro:has(.aboutLead) + h2 {
+  margin-block-start: 0;
+}

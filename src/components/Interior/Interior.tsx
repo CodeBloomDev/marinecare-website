@@ -5,7 +5,7 @@ import { pages } from "@/data/pages";
 import { equipment } from "@/data/company";
 import { copy as c } from "@/data/copy";
 import { Action } from "../Links/Links";
-import { Team, Firms, Gallery, Ports, Services } from "../Directory/Directory";
+import { Firms, Gallery, Ports, Services } from "../Directory/Directory";
 import { EnquiryForm } from "../EnquiryForm/EnquiryForm";
 import { Contacts } from "../OfficeContacts/OfficeContacts";
 import { ProfileDetail } from "../ProfileDetail/ProfileDetail";
@@ -15,8 +15,6 @@ function Content({ page }: { page: string }) {
   switch (page) {
     case "services":
       return <Services />;
-    case "surveyors":
-      return <Team />;
     case "clients":
       return <Firms />;
     case "coverage":
@@ -73,7 +71,9 @@ export function Interior({ page }: { page: string }) {
           {c.home}
         </Link>
         <h1>{title}</h1>
-        <p className="lead">{description}</p>
+        <p className={page === "about" ? "lead aboutLead" : "lead"}>
+          {description}
+        </p>
       </div>
       <Content page={page} />
     </div>

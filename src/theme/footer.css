@@ -64,9 +64,10 @@ footer a:focus-visible {
 }
 .footerAddress {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: var(--unit);
-  padding: var(--unit) var(--gap);
+  margin-block-start: var(--gap);
+  font-style: normal;
   color: var(--footText);
 }
 .footerAddress svg {

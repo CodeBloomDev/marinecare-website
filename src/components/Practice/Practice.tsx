@@ -9,7 +9,8 @@ export function Practice({ page }: { page: string }) {
     case "about":
       return (
         <>
-          <p className="measure">{c.company}</p>
+          <h2>{c.meetPrincipalSurveyors}</h2>
+          <Team />
           <h2>{c.details}</h2>
           <p>
             {office.name}
@@ -23,8 +24,6 @@ export function Practice({ page }: { page: string }) {
             <br />
             {c.licence} · <Placeholder text={office.licence} />
           </p>
-          <h2>{c.team}</h2>
-          <Team />
         </>
       );
     case "credentials":
