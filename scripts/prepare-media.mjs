@@ -7,11 +7,11 @@ import secondary from "../src/data/terminal-photos.json" with { type: "json" };
 
 const require = createRequire(import.meta.url);
 const heroFiles = [
-  "hero-desktop.webm",
-  "hero-desktop.mp4",
-  "hero-mobile.mp4",
-  "hero-poster.webp",
-  "hero-poster.jpg",
+  "hero-loop-desktop.webm",
+  "hero-loop-desktop.mp4",
+  "hero-loop-mobile.mp4",
+  "hero-loop-poster.webp",
+  "hero-loop-poster.jpg",
 ];
 
 async function present(path) {
@@ -46,10 +46,7 @@ async function prepareHero() {
 
 async function preparePhotos() {
   const destination = "public/media/services";
-  const photos = [
-    ...services.map(({ photo }) => ({ ...photo, thumbnail: true })),
-    ...secondary,
-  ];
+  const photos = [...services.map(({ photo }) => photo), ...secondary];
   const available = await Promise.all(
     photos.map(({ file }) => present(join("resources/Photos", file))),
   );
@@ -66,15 +63,13 @@ async function preparePhotos() {
   await Promise.all(
     photos
       .filter((_, index) => available[index])
-      .map(async ({ file, key, thumbnail }) => {
+      .map(async ({ file, key }) => {
         const source = join("resources/Photos", file);
         const modified = (await stat(source)).mtimeMs;
-        const variants = thumbnail
-          ? [
-              ["", 1600],
-              ["-800", 800],
-            ]
-          : [["", 1600]];
+        const variants = [
+          ["", 1600],
+          ["-800", 800],
+        ];
         await Promise.all(
           variants.map(async ([suffix, width]) => {
             const target = join(destination, key + suffix + ".webp");

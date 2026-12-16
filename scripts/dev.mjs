@@ -7,7 +7,8 @@ const hostname = "127.0.0.1",
 createServer(async (req, res) => {
   const url = new URL(req.url, "http://" + hostname + ":" + port);
   try {
-    if (url.pathname !== "/api/contact") return await servePage(url, res);
+    if (url.pathname !== "/api/contact")
+      return await servePage(url, res, req.headers.range);
     const body = req.method === "POST" ? Readable.toWeb(req) : undefined;
     const request = new Request(url, {
       method: req.method,

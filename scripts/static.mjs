@@ -1,7 +1,7 @@
-import { readFileSync } from "node:fs";
-import { createReadStream } from "node:fs";
+import { createReadStream, readFileSync } from "node:fs";
 import { stat } from "node:fs/promises";
 import { resolve, extname, sep } from "node:path";
+import { parseRange } from "./range.mjs";
 const redirects = new Map(
   readFileSync(new URL("../public/_redirects", import.meta.url), "utf8")
     .trim()
@@ -24,7 +24,7 @@ const mime = {
   ".html": "text/html",
   ".txt": "text/plain",
 };
-export async function servePage(url, res) {
+export async function servePage(url, res, rangeHeader) {
   const destination = redirects.get(url.pathname);
   if (destination) {
     res.writeHead(301, { Location: destination + url.search });
@@ -37,18 +37,37 @@ export async function servePage(url, res) {
     res.end();
     return;
   }
+  let size;
   try {
     if ((await stat(file)).isDirectory()) file = resolve(file, "index.html");
-    await stat(file);
+    size = (await stat(file)).size;
   } catch {
     res.statusCode = 404;
     file = resolve(root, "404.html");
+    size = (await stat(file)).size;
   }
+  // Browsers need byte ranges to seek in, and loop, the hero video.
+  const range =
+    res.statusCode === 200 ? parseRange(rangeHeader, size) : undefined;
+  res.setHeader("accept-ranges", "bytes");
+  if (range === null) {
+    res.writeHead(416, { "content-range": "bytes */" + size });
+    res.end();
+    return;
+  }
+  if (range) {
+    res.statusCode = 206;
+    res.setHeader(
+      "content-range",
+      "bytes " + range.start + "-" + range.end + "/" + size,
+    );
+  }
+  res.setHeader("content-length", range ? range.end - range.start + 1 : size);
   res.setHeader(
     "content-type",
     mime[extname(file)] || "application/octet-stream",
   );
-  createReadStream(file)
+  createReadStream(file, range)
     .on("error", () => res.destroy())
     .pipe(res);
 }
