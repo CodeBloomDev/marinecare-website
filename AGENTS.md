@@ -49,6 +49,7 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-16: Fix the spacing of the home page CTA band.
 - 2026-12-16: Instructing firms show the logo and country only, with no text name. Logos must be easy to read, without altering them.
 - 2026-12-16: Merge the malware guard from `main`, document it, and lock its files. Only Arnab pushes. Never force push.
+- 2026-12-16: Agents must never run any `git` or `gh` command, including read-only ones, unless Arnab explicitly authorizes it.
 
 ## Technical decisions
 - **Firm logos:** files come from each firm's own site. Only scale them in proportion or trim blank margins. Never recolour, redraw or crop the mark. The firm name is the image's alt text.
