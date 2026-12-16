@@ -23,12 +23,12 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 
 - **Scan:** `scripts/security/malware-scan.sh` checks tracked files for script and executable types, committed env files, `.gitignore` tampering, known worm files, payload signatures, code hidden after long whitespace, and suspicious package scripts. Run it with `pnpm security:scan`.
 - **Local hook:** `pnpm install` runs the `prepare` script, which sets `core.hooksPath` to `.githooks`. The `pre-push` hook then runs the scan and stops an infected push. Each clone needs one `pnpm install` to turn it on. Never skip it with `--no-verify`.
-- **CI:** `.github/workflows/malware-guard.yml` runs the same scan on every push and pull request. If a push to a branch other than `main` fails, the workflow deletes that branch on GitHub and opens an issue.
+- **CI:** `.github/workflows/malware-guard.yml` runs the same scan on every push and pull request. If the scan flags a push to a branch other than `main`, the workflow deletes that branch on GitHub and opens an issue.
 - **GitHub rules:** force pushes are blocked on every branch and tag. `main` needs a pull request and a passing `malware-guard` check. Secret push protection is on.
-- **Git workflow:** update a branch with `git merge origin/main`. Never rebase or amend pushed commits, and never force push. Push only when Arnab says so.
+- **Git workflow:** update a branch with `git merge origin/main`. Never rebase or amend pushed commits, and never force push. Arnab does the pushing.
 - **Secrets:** keep real values in `.env.local` or the host's settings. Only `.env.example`, without secret values, belongs in git.
 - **If the scan fails:** stop. Do not run dev or build. Report the flagged files to Arnab before changing them.
-- **Known gap (2026-12-16):** on macOS the payload signature check stops with a `maximum repetition exceeds 255` error, and the scan still passes. CI on Linux is the working check for signatures until Arnab approves a fix.
+- **Exit codes:** the scan exits 1 when it flags something and 2 when a check could not run. Both stop a push and fail CI. Only exit 1 deletes the branch.
 
 ## Locked: do not touch without Arnab's confirmation
 
@@ -48,7 +48,7 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-16: Make the Ports Covered section creative. Arnab chose the coastline strip.
 - 2026-12-16: Fix the spacing of the home page CTA band.
 - 2026-12-16: Instructing firms show the logo and country only, with no text name. Logos must be easy to read, without altering them.
-- 2026-12-16: Merge the malware guard from `main`, document it, and lock its files. Do not push without Arnab's go-ahead, and never force push.
+- 2026-12-16: Merge the malware guard from `main`, document it, and lock its files. Only Arnab pushes. Never force push.
 
 ## Technical decisions
 - **Firm logos:** files come from each firm's own site. Only scale them in proportion or trim blank margins. Never recolour, redraw or crop the mark. The firm name is the image's alt text.
@@ -65,3 +65,4 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-16: Replaced the port name row with a coastline chart on the home and coverage pages. Added a 2rem gap above the CTA band button and balanced its heading.
 - 2026-12-16: Removed firm names beside the logos, enlarged the logos, and used one column on phones.
 - 2026-12-16: Merged the malware guard from `main` into `new-design`. Made the `pre-push` hook executable. Added the Security and Locked sections.
+- 2026-12-16: With Arnab's approval, fixed the payload signature check on macOS, made scan errors fail, and limited branch deletion to real findings.
