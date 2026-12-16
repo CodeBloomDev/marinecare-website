@@ -1,0 +1,91 @@
+.aboutMenu {
+  position: relative;
+}
+
+.mast nav .aboutMenu summary {
+  display: flex;
+  align-items: center;
+  gap: var(--unit);
+  padding: var(--unit) var(--gap);
+  border: 0;
+  border-radius: var(--unit);
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.aboutMenu summary::-webkit-details-marker {
+  display: none;
+}
+
+.mast nav .aboutMenu summary:hover,
+.mast nav .aboutMenu[open] summary {
+  background: var(--header-highlight);
+  color: var(--header-utility);
+}
+
+.aboutMenu summary svg {
+  width: var(--normal);
+  transition: transform 180ms ease;
+}
+
+.aboutMenu[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.desktop .aboutMenuPanel {
+  position: absolute;
+  inset-block-start: calc(100% + var(--unit));
+  inset-inline-start: 0;
+  width: max-content;
+  min-width: 20rem;
+}
+
+.mast nav .aboutMenuPanel a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--wide);
+  min-height: var(--tap);
+  padding: var(--unit) var(--gap);
+  border-radius: var(--unit);
+  color: var(--ink);
+  font-size: var(--small);
+  font-weight: 500;
+}
+
+.mast nav .aboutMenuPanel a:first-child {
+  background: var(--header-highlight);
+  color: var(--header-utility);
+  font-weight: 700;
+}
+
+.mast nav .aboutMenuPanel a:hover,
+.mast nav .aboutMenuPanel a:focus-visible {
+  background: var(--pale);
+  color: var(--deep);
+}
+
+.aboutMenuPanel a svg {
+  width: var(--normal);
+  flex: none;
+  color: var(--blue);
+}
+
+.mast nav .aboutMenuPanel p {
+  margin: var(--unit) var(--gap) 0;
+  padding-block: var(--unit);
+  border-bottom: var(--rule);
+  color: var(--header-utility);
+  font-size: var(--small);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: calc(var(--unit) / 2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aboutMenu summary svg {
+    transition: none;
+  }
+}

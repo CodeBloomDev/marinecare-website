@@ -1,0 +1,12 @@
+.dropdownPanel {
+  gap: calc(var(--unit) / 2);
+  padding: var(--gap);
+  background: var(--paper);
+  border: var(--rule);
+  border-radius: var(--unit);
+  box-shadow: 0 var(--gap) var(--wide) rgba(8, 42, 85, 0.15);
+}
+
+.aboutMenuPanel {
+  display: grid;
+}

@@ -1,0 +1,49 @@
+.formGrid {
+  grid-template-columns: 1.4fr 1fr;
+}
+.formFields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--wide) var(--gap);
+}
+label {
+  display: grid;
+  gap: 0.25rem;
+  font-weight: 600;
+  font-size: var(--small);
+}
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #819398;
+  background: white;
+  border-radius: var(--unit);
+  padding: 0.7rem;
+  width: 100%;
+  min-width: 0;
+}
+textarea {
+  resize: vertical;
+  min-height: 8rem;
+}
+.full {
+  grid-column: 1/-1;
+}
+form > p,
+form > button {
+  margin-top: var(--gap);
+}
+.trap {
+  position: absolute;
+  left: -10000px;
+}
+.consent {
+  font-weight: 400;
+  display: block;
+  margin-top: var(--gap);
+}
+.consent input {
+  width: auto;
+}

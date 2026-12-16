@@ -1,11 +1,50 @@
 import type { Metadata } from "next";
-import { Header } from "@/components/Header";
-import { Footer } from "@/components/Footer";
-import "./globals.css";
+import { Header } from "@/components/Header/Header";
+import { Footer } from "@/components/Footer/Footer";
+import { office } from "@/data/office";
+import "@/theme/base.css";
+import "@/theme/navigation.css";
+import "@/theme/hero.css";
+import "@/theme/footer.css";
+import "@/theme/directory.css";
+import "@/theme/firms.css";
+import "@/theme/ports.css";
+import "@/theme/port-labels.css";
+import "@/theme/service-photos.css";
+import "@/theme/content.css";
+import "@/theme/forms.css";
+import "@/theme/office-contacts.css";
+import "@/theme/policy.css";
+import "@/theme/tablet.css";
+import "@/theme/mobile.css";
+import "@/theme/print.css";
+import { ContactBar } from "@/components/ContactBar/ContactBar";
+import { social } from "@/data/social";
+import { pages } from "@/data/pages";
+import "@/theme/contact-controls.css";
+import "@/theme/header-refinement.css";
+export const viewport = { themeColor: "#016aad" };
 export const metadata: Metadata = {
-  title: { default: "MarineCare | Marine Surveyors in Bangladesh", template: "%s | MarineCare" },
-  description: "Independent marine surveying, inspection and consultancy in Bangladesh.",
+  metadataBase: new URL(office.url),
+  ...social(pages.home[0] + " | MARINECARE", pages.home[1], "/"),
+  manifest: "/site.webmanifest",
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
 };
-export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return <html lang="en"><body><a className="skip-link" href="#main">Skip to content</a><Header />{children}<Footer /></body></html>;
+export default function Layout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en-GB">
+      <body>
+        <Header />
+        <main id="main">{children}</main>
+        <Footer />
+        <ContactBar />
+      </body>
+    </html>
+  );
 }

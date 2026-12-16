@@ -1,13 +1,10 @@
 import type { NextConfig } from "next";
-import path from "path";
 
-const nextConfig: NextConfig = {
-  experimental: {
-    agentUpgrade: "security",
-  },
-  turbopack: {
-    root: path.resolve(__dirname),
-  },
+const config: NextConfig = {
+  output: "export",
+  trailingSlash: true,
+  images: { unoptimized: true },
+  experimental: { agentUpgrade: "security" },
 };
 
-export default nextConfig;
+export default config;

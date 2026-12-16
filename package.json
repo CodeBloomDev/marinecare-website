@@ -4,28 +4,33 @@
   "private": true,
   "packageManager": "pnpm@10.32.1",
   "scripts": {
-    "dev": "next dev --webpack -p 3030",
-    "build": "next build --webpack",
-    "start": "next start",
+    "dev": "pnpm build && pnpm start",
+    "build": "node scripts/prepare-media.mjs && next build --webpack",
+    "start": "node --env-file-if-exists=.env.local scripts/dev.mjs",
     "lint": "eslint",
+    "test": "node --test scripts/*.test.mjs",
+    "dev:ui": "node scripts/prepare-media.mjs && next dev --webpack -p 3030",
+    "push": "git add . && git commit -m 'update' && git push",
     "prepare": "node scripts/security/install-hooks.mjs",
     "security:scan": "bash scripts/security/malware-scan.sh"
   },
   "dependencies": {
     "lucide-react": "^1.84.0",
-    "next": "16.4.6",
+    "next": "16.5.2",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "resend": "^6.43.1"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^20",
+    "@types/node": "^26.6.12",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.3",
-    "postcss": "^8.5.31",
-    "tailwindcss": "^4",
+    "eslint-config-next": "16.5.2",
+    "prettier": "^3.10.2",
     "typescript": "^5"
+  },
+  "engines": {
+    "node": "26.x"
   }
 }

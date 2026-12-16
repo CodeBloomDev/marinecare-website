@@ -1,0 +1,83 @@
+@import "./footer-bottom.css";
+@import "./footer-contact.css";
+.sectionHead {
+  justify-content: space-between;
+  gap: var(--gap);
+  margin-bottom: var(--wide);
+}
+.tint,
+.band {
+  background: var(--tint);
+}
+.band {
+  text-align: center;
+}
+.band p {
+  margin: var(--gap);
+}
+.band h2 {
+  max-width: var(--content-measure);
+  margin-inline: auto;
+  text-wrap: balance;
+}
+.band .button {
+  margin: var(--wide) auto 0;
+}
+footer {
+  background: var(--footer-bg);
+  color: white;
+  font-size: var(--small);
+}
+.footgrid {
+  display: grid;
+  grid-template-columns: 1fr 0.85fr 1.2fr;
+  gap: clamp(var(--wide), 5vw, 5rem);
+  padding-block: var(--section);
+}
+footer p,
+footer a {
+  color: var(--footText);
+}
+footer p {
+  margin-top: var(--gap);
+}
+footer nav a {
+  display: block;
+  width: fit-content;
+  padding-block: calc(var(--unit) / 2);
+}
+footer a {
+  text-decoration: none;
+}
+.footgrid strong {
+  display: block;
+  margin-bottom: var(--gap);
+}
+footer a:focus-visible {
+  outline-color: var(--footText);
+}
+.footerNav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  gap: calc(var(--unit) / 2) var(--gap);
+}
+.footerNav strong {
+  grid-column: 1 / -1;
+}
+.footerAddress {
+  display: flex;
+  align-items: center;
+  gap: var(--unit);
+  margin-block-start: var(--gap);
+  font-style: normal;
+  color: var(--footText);
+}
+.footerAddress svg {
+  width: var(--medium);
+  flex: none;
+}
+.footerAddress span {
+  border-inline-start: var(--footer-rule);
+  padding-inline-start: var(--unit);
+}

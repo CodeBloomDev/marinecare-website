@@ -1,0 +1,18 @@
+{
+  "title": "Payment policy",
+  "clauses": [
+    [
+      "Payment and late interest",
+      "Payment is due before receipt of the report unless agreed otherwise in writing. Late payments incur interest at 2% per month."
+    ],
+    [
+      "Fees and expenses",
+      "Fees exclude VAT and AIT. Travel, hotel and visa expenses are charged at cost plus 10%. Other expenses are charged at cost."
+    ],
+    ["Copyright", "Copyright transfers only on full payment."],
+    [
+      "Currency, advances and refunds",
+      "[CONFIRM: payment currency] [CONFIRM: advance payment terms] [CONFIRM: refund eligibility, timing and method]"
+    ]
+  ]
+}

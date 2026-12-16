@@ -1,0 +1,90 @@
+@import "./enquiry-type.css";
+.stickyHead {
+  position: sticky;
+  top: 0;
+  z-index: 8;
+}
+.stickyHead .utility {
+  position: static;
+}
+.stickyHead .utility a,
+.stickyHead .utility span {
+  font-size: 0.875rem;
+}
+.mast {
+  min-height: 4.25rem;
+}
+html {
+  scroll-padding-top: 7rem;
+}
+.contactBar {
+  display: none;
+}
+@media screen {
+  .placeholder {
+    color: #28240e;
+    background: #fff1ad;
+    border-radius: 0.15em;
+    padding-inline: 0.1em;
+  }
+}
+@media print {
+  .placeholder {
+    color: inherit;
+    background: transparent;
+  }
+  .stickyHead {
+    display: none;
+  }
+}
+@media screen and (max-width: 767px) {
+  :root {
+    --contact-height: calc(3rem + env(safe-area-inset-bottom, 0px));
+  }
+  .stickyHead .utility {
+    display: none;
+  }
+  .contactBar {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 8;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: var(--blue);
+    height: var(--contact-height);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .contactBar a {
+    color: white;
+    display: flex;
+    gap: var(--unit);
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: var(--small);
+  }
+  .contactBar a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: -3px;
+  }
+  body {
+    padding-bottom: var(--contact-height);
+  }
+  html {
+    scroll-padding-bottom: calc(var(--contact-height) + var(--gap));
+    scroll-padding-top: 5rem;
+  }
+  .status {
+    scroll-margin-bottom: var(--gap);
+  }
+}
+@media (min-width: 768px) and (max-width: 58rem) {
+  .stickyHead .utility .wrap > span {
+    display: none;
+  }
+  .stickyHead .utility .wrap {
+    justify-content: space-between;
+    gap: var(--unit);
+  }
+}

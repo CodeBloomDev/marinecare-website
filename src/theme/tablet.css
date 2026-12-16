@@ -1,0 +1,36 @@
+@media (max-width: 58rem) {
+  .desktop {
+    display: none;
+  }
+  .mobile {
+    display: block;
+  }
+  .mast {
+    position: relative;
+    gap: var(--gap);
+  }
+  .mobile summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 0.6rem;
+  }
+  .mobile summary::-webkit-details-marker {
+    display: none;
+  }
+  .mobile nav {
+    position: absolute;
+    z-index: 5;
+    inset: 100% 0 auto;
+    background: white;
+    padding: var(--gap) var(--edge);
+    border-bottom: var(--rule);
+  }
+  .mobile nav a {
+    display: block;
+    padding: 0.5rem;
+  }
+  .serviceGrid,
+  .firmGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

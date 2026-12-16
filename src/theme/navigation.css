@@ -1,0 +1,96 @@
+.utility {
+  position: sticky;
+  top: 0;
+  z-index: 8;
+  background: var(--header-utility);
+  color: white;
+  font-size: var(--tiny);
+}
+.utility .wrap,
+.utility a,
+.utility span,
+.mast,
+.desktop,
+.actions,
+.button,
+.textLink,
+.sectionHead,
+.eyebrow,
+.proof .wrap {
+  display: flex;
+  align-items: center;
+}
+.utility .wrap {
+  min-height: var(--bar);
+  gap: var(--wide);
+}
+.utility span {
+  margin-right: auto;
+}
+.utility a,
+.utility span {
+  gap: var(--unit);
+}
+.utility a,
+.mast a,
+.button,
+.textLink {
+  text-decoration: none;
+}
+.utility a:hover,
+footer a:hover {
+  color: white;
+  text-decoration: underline;
+}
+header {
+  border-bottom: var(--rule);
+  background: var(--paper);
+}
+.mast {
+  gap: var(--wide);
+  min-height: 5rem;
+}
+.mast > a:first-child {
+  margin-right: auto;
+}
+.mast img,
+footer img {
+  display: block;
+}
+.desktop {
+  gap: clamp(0.8rem, 1.8vw, 2rem);
+  font-size: var(--small);
+}
+
+.mobile {
+  display: none;
+}
+.button,
+.textLink {
+  gap: 0.7rem;
+  font: 600 var(--small)/1.2 var(--sans);
+  width: fit-content;
+}
+.button {
+  background: var(--blue);
+  color: white;
+  border: 0;
+  border-radius: var(--radius);
+  padding: 0.9rem 1.12rem;
+  min-height: var(--tap);
+  cursor: pointer;
+}
+.button:hover {
+  color: white;
+  background: var(--deep);
+}
+.textLink {
+  color: var(--deep);
+  padding-block: var(--unit);
+}
+
+.contactButton,
+.contactButton:hover {
+  background: var(--header-utility);
+  color: var(--paper);
+}

@@ -1,6 +1,22 @@
-export const people = [
-  { name: "Capt. Zillur R. Bhuiyan", role: "Managing Director & Principal Consultant", credentials: "Master Mariner (UK), DipMS (IIMS, UK), Certified Marine Surveyor (NAMS, USA)", detail: "Nautical survey and consultancy experience since 1989, including P&I and hull and machinery casualty matters." },
-  { name: "Capt. M.A. Fasihur Rahman", role: "Director & Principal Surveyor", credentials: "Master Mariner, DipMS with Merit (IIMS, UK)", detail: "Ocean-going command experience and marine survey and consultancy experience since 2006." },
-  { name: "Engr. Mohammad Elias", role: "Principal Engineer Surveyor", credentials: "Certified Marine Surveyor, former Chief Engineer", detail: "Marine engineering and survey experience, including machinery breakdown and technical diagnostics." },
+export { default as people } from "./principals.json";
+export const equipment = [
+  ["Cygnus Hatchsure", "Ultrasonic testing of hatch cover weather-tightness."],
+  [
+    "Hydrometers",
+    "Water density readings for draft surveys and liquid cargo measurements.",
+  ],
+  [
+    "Digital and analogue thermometers",
+    "Temperature readings during cargo inspections.",
+  ],
+  ["Portable weighing scales", "On-site weight checks."],
+  [
+    "Camera, video and audio equipment",
+    "A visual and spoken record of conditions at attendance.",
+  ],
 ];
-export const equipment = ["Cygnus Hatchsure ultrasonic leak detector for hatch cover weather-tightness", "Hydrometers for draft surveys and liquid cargo measurement", "Digital and analogue thermometers", "Portable weighing scales", "Digital photography, video and audio documentation tools"];
+export const gallery = [
+  ["lift", "A shipboard crane lifts a blue-wrapped piece of cargo."],
+  ["hull", "View from the water of damage to a vessel’s hull."],
+  ["hold", "Standing water inside a cargo hold."],
+];

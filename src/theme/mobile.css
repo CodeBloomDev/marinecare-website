@@ -1,0 +1,74 @@
+@media (max-width: 46rem) {
+  .cards,
+  .policyGrid,
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+  .utility span {
+    display: none;
+  }
+  .utility .wrap {
+    justify-content: space-between;
+    gap: 0.4rem;
+  }
+  .utility a {
+    font-size: 0.72rem;
+  }
+  .mast {
+    min-height: 4.1rem;
+    gap: 0.4rem;
+  }
+  .mast img {
+    width: clamp(6.3rem, 26vw, 10rem);
+    height: auto;
+  }
+  .mast .button {
+    font-size: 0.78rem;
+    padding: 0.6rem;
+  }
+  .proof .wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .proof .eyebrow {
+    grid-column: 1/-1;
+    max-width: none;
+  }
+  .sectionHead {
+    align-items: start;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  .profileCard {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--gap);
+  }
+  .profileCard img {
+    margin: 0;
+    width: 4.4rem;
+    height: 5.4rem;
+  }
+  .person {
+    grid-template-columns: 1fr;
+  }
+  .serviceGrid,
+  .firmGrid,
+  .footgrid,
+  .formFields {
+    grid-template-columns: 1fr;
+  }
+  .policy h1,
+  .inside h1 {
+    overflow-wrap: anywhere;
+  }
+}
+@media (max-width: 23rem) {
+  .profileCard {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .hero h1 {
+    font-size: clamp(2.5rem, 13vw, 3rem);
+  }
+}

@@ -1,0 +1,38 @@
+@media print {
+  header,
+  footer,
+  .utility,
+  .skip,
+  .policyGrid nav,
+  .crumb {
+    display: none !important;
+  }
+  .wrap,
+  .section {
+    padding: 0;
+    max-width: none;
+  }
+  .policyGrid {
+    display: block;
+  }
+  .policyGrid section {
+    break-inside: avoid;
+  }
+  .policy h1 {
+    font-size: 24pt;
+  }
+  .policyGrid h2 {
+    font-size: 15pt;
+  }
+  body,
+  .policy p {
+    color: black;
+    font-size: 11pt;
+  }
+  .policyGrid section {
+    margin-bottom: 12pt;
+  }
+  @page {
+    margin: 18mm;
+  }
+}

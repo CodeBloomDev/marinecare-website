@@ -1,0 +1,28 @@
+.policyGrid {
+  grid-template-columns: minmax(13rem, 1fr) 2.5fr;
+  margin-top: var(--wide);
+}
+.policyGrid nav {
+  background: var(--tint);
+  padding: 1.5rem;
+}
+.policyGrid ol {
+  padding-left: 1.2rem;
+}
+.policyGrid li + li {
+  margin-top: 0.45rem;
+}
+.policyGrid h2 {
+  font-size: 1.65rem;
+  margin-bottom: 0.65rem;
+}
+.policyGrid section {
+  margin-bottom: var(--wide);
+  max-width: 45rem;
+}
+button:disabled {
+  opacity: 0.6;
+}
+.status:empty {
+  display: none;
+}

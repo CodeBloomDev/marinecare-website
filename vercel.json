@@ -1,0 +1,109 @@
+{
+  "framework": null,
+  "buildCommand": "pnpm build",
+  "outputDirectory": "out",
+  "redirects": [
+    {
+      "source": "/instruct",
+      "destination": "/contact/",
+      "statusCode": 301
+    },
+    {
+      "source": "/surveyors/mohammad-elias",
+      "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/insurance-surveys",
+      "destination": "/services/risk-assessment/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/casualty-claims",
+      "destination": "/services/casualty-investigation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/cargo-loss-control",
+      "destination": "/services/cargo-damage-loss-control/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/flag-registry-class",
+      "destination": "/services/regulatory-compliance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/refund",
+      "destination": "/payment-refund/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/welcome",
+      "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/services",
+      "destination": "/services/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/principal-surveyors",
+      "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/equipment",
+      "destination": "/equipment/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/contact-us",
+      "destination": "/contact/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/clientele",
+      "destination": "/clients/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/standard-terms-conditions",
+      "destination": "/terms/",
+      "statusCode": 301
+    },
+    {
+      "source": "/what_we_do",
+      "destination": "/assignments/",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/:id(\\d+(?:-\\d+)?)",
+      "destination": "/assignments/",
+      "statusCode": 301
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+      ]
+    },
+    {
+      "source": "/media/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}
