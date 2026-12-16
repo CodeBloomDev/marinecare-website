@@ -7,7 +7,9 @@
     "dev": "next dev --webpack -p 3030",
     "build": "next build --webpack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "prepare": "node scripts/security/install-hooks.mjs",
+    "security:scan": "bash scripts/security/malware-scan.sh"
   },
   "dependencies": {
     "lucide-react": "^1.84.0",

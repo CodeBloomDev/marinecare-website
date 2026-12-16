@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Rejects the push locally if the malware scan finds anything.
+# Enabled automatically by the "prepare" script (git config core.hooksPath .githooks).
+exec bash "$(git rev-parse --show-toplevel)/scripts/security/malware-scan.sh"
