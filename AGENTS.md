@@ -17,6 +17,26 @@ See [MASTER_INSTRUCTIONS.md](file:///Users/arnabshamsuzzoha/Documents/cs%20proje
 - High component reusability and DRY structure.
 
 
+## Security
+
+The repository is public. It is guarded against the npm "init" worm, which runs during `pnpm dev`, `pnpm build` or install, un-ignores `.env` in `.gitignore`, and drops `.bat` files.
+
+- **Scan:** `scripts/security/malware-scan.sh` checks tracked files for script and executable types, committed env files, `.gitignore` tampering, known worm files, payload signatures, code hidden after long whitespace, and suspicious package scripts. Run it with `pnpm security:scan`.
+- **Local hook:** `pnpm install` runs the `prepare` script, which sets `core.hooksPath` to `.githooks`. The `pre-push` hook then runs the scan and stops an infected push. Each clone needs one `pnpm install` to turn it on. Never skip it with `--no-verify`.
+- **CI:** `.github/workflows/malware-guard.yml` runs the same scan on every push and pull request. If a push to a branch other than `main` fails, the workflow deletes that branch on GitHub and opens an issue.
+- **GitHub rules:** force pushes are blocked on every branch and tag. `main` needs a pull request and a passing `malware-guard` check. Secret push protection is on.
+- **Git workflow:** update a branch with `git merge origin/main`. Never rebase or amend pushed commits, and never force push. Push only when Arnab says so.
+- **Secrets:** keep real values in `.env.local` or the host's settings. Only `.env.example`, without secret values, belongs in git.
+- **If the scan fails:** stop. Do not run dev or build. Report the flagged files to Arnab before changing them.
+- **Known gap (2026-12-16):** on macOS the payload signature check stops with a `maximum repetition exceeds 255` error, and the scan still passes. CI on Linux is the working check for signatures until Arnab approves a fix.
+
+## Locked: do not touch without Arnab's confirmation
+
+- `scripts/security/**`
+- `.githooks/**`
+- `.github/workflows/malware-guard.yml`
+- The `prepare` script in `package.json`
+
 ## Arnab's explicit instructions
 - 2026-12-16: Update the project to the latest Node and Next.js versions.
 - 2026-12-16: The home page hero video must always loop smoothly.
@@ -28,6 +48,7 @@ See [MASTER_INSTRUCTIONS.md](file:///Users/arnabshamsuzzoha/Documents/cs%20proje
 - 2026-12-16: Make the Ports Covered section creative. Arnab chose the coastline strip.
 - 2026-12-16: Fix the spacing of the home page CTA band.
 - 2026-12-16: Instructing firms show the logo and country only, with no text name. Logos must be easy to read, without altering them.
+- 2026-12-16: Merge the malware guard from `main`, document it, and lock its files. Do not push without Arnab's go-ahead, and never force push.
 
 ## Technical decisions
 - **Firm logos:** files come from each firm's own site. Only scale them in proportion or trim blank margins. Never recolour, redraw or crop the mark. The firm name is the image's alt text.
@@ -43,3 +64,4 @@ See [MASTER_INSTRUCTIONS.md](file:///Users/arnabshamsuzzoha/Documents/cs%20proje
 - 2026-12-16: Home page changes listed above. Split `Directory` into `Team`, `Firms`, `Gallery` and `Ports`, and `ProfileDetail` into `ServiceDetail` and `SurveyorDetail`. Smaller photos on `/coverage/` and on phones. Fixed the old surveyor redirects, which led to a 404. Added security headers in `vercel.json`. Removed Tailwind and unused text and styles.
 - 2026-12-16: Replaced the port name row with a coastline chart on the home and coverage pages. Added a 2rem gap above the CTA band button and balanced its heading.
 - 2026-12-16: Removed firm names beside the logos, enlarged the logos, and used one column on phones.
+- 2026-12-16: Merged the malware guard from `main` into `new-design`. Made the `pre-push` hook executable. Added the Security and Locked sections.

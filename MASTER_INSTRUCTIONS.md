@@ -38,3 +38,6 @@
 - Build modular, highly reusable UI primitives (`Button`, `Card`, `Container`, `Badge`, `Heading`).
 - Minimize code duplication across views by sharing foundational components and master utilities.
 
+## 7. Security & Locked Files
+- Read the Security and Locked sections in `AGENTS.md` before changing scripts, git hooks, workflows or `package.json` scripts.
+- Never change a locked file without Arnab's confirmation.
