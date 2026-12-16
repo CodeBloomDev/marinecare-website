@@ -10,7 +10,9 @@
     "lint": "eslint",
     "test": "node --test scripts/*.test.mjs",
     "dev:ui": "node scripts/prepare-media.mjs && next dev --webpack -p 3030",
-    "push": "git add . && git commit -m 'update' && git push"
+    "push": "git add . && git commit -m 'update' && git push",
+    "prepare": "node scripts/security/install-hooks.mjs",
+    "security:scan": "bash scripts/security/malware-scan.sh"
   },
   "dependencies": {
     "lucide-react": "^1.84.0",
