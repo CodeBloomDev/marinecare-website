@@ -1,6 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
 import {
-  ArrowUpRight,
   ShieldCheck,
   Ship,
   Boxes,
@@ -8,6 +8,7 @@ import {
   ClipboardCheck,
   LockKeyhole,
 } from "lucide-react";
+import { href } from "@/data/pages";
 import { services } from "@/data/services";
 import { servicePhoto } from "@/data/media";
 const icons = [ShieldCheck, Ship, Boxes, Waves, ClipboardCheck, LockKeyhole];
@@ -18,7 +19,7 @@ export function Services() {
         const Icon = icons[i];
         const image = servicePhoto(s.photo.key, true);
         return (
-          <a key={s.slug} href={"/services/" + s.slug + "/"}>
+          <Link key={s.slug} href={href("services/" + s.slug)}>
             {image && (
               <Image
                 className="servicePhoto"
@@ -32,8 +33,7 @@ export function Services() {
             <Icon className="serviceIcon" />
             <h3>{s.title}</h3>
             <p>{s.description}</p>
-            <ArrowUpRight className="corner" />
-          </a>
+          </Link>
         );
       })}
     </div>

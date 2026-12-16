@@ -1,8 +1,10 @@
 import Image from "next/image";
+import { heroMedia } from "@/data/hero";
 import { servicePhoto } from "@/data/media";
 import terminalPhotos from "@/data/terminal-photos.json";
 
 const detailSize = { width: 1600, height: 1067 };
+const compactSize = { width: 800, height: 533 };
 
 type Photo = { key: string; alt: string };
 
@@ -10,20 +12,26 @@ export function ServicePhoto({ photo }: { photo: Photo }) {
   const src = servicePhoto(photo.key);
   return (
     src && (
-      <Image
-        className="servicePhoto detailPhoto"
-        src={src}
-        alt={photo.alt}
-        {...detailSize}
-        loading="eager"
-      />
+      <picture>
+        <source
+          media={heroMedia.mobileQuery}
+          srcSet={servicePhoto(photo.key, true)}
+        />
+        <Image
+          className="servicePhoto detailPhoto"
+          src={src}
+          alt={photo.alt}
+          {...detailSize}
+          loading="eager"
+        />
+      </picture>
     )
   );
 }
 
 export function TerminalPhotos() {
   const photos = terminalPhotos.flatMap((photo) => {
-    const src = servicePhoto(photo.key);
+    const src = servicePhoto(photo.key, true);
     return src ? [{ ...photo, src }] : [];
   });
   return (
@@ -35,7 +43,7 @@ export function TerminalPhotos() {
             className="servicePhoto"
             src={src}
             alt={alt}
-            {...detailSize}
+            {...compactSize}
             loading="lazy"
           />
         ))}

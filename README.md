@@ -2,11 +2,13 @@
 
 ## Run and build
 
-Use Node 24 and pnpm 10. Run `pnpm install --frozen-lockfile` and `pnpm dev`. The local site and the email endpoint share http://127.0.0.1:3030. Use `PORT` to select another port. Run `pnpm lint`, `pnpm test` and `pnpm build`. The production build type-checks the app and writes static pages to `out/`. Run `pnpm start` to serve the export and email endpoint after building. Rebuild after edits, or use `pnpm dev:ui` for front-end hot reload.
+Use Node 26 and pnpm 10. Run `pnpm install --frozen-lockfile` and `pnpm dev`. The local site and the email endpoint share http://127.0.0.1:3030. Use `PORT` to select another port. Run `pnpm lint`, `pnpm test` and `pnpm build`. The production build type-checks the app and writes static pages to `out/`. Run `pnpm start` to serve the export and email endpoint after building. Rebuild after edits, or use `pnpm dev:ui` for front-end hot reload.
 
 ## Deploy
 
-Vercel is the default target. Import the repository, use Node 24 and the settings in `vercel.json`. The static build is served from `out/`. Vercel discovers the Node function at `api/contact.mjs`. The same URL serves general enquiries and survey requests and issues a short-lived security cookie, including when JavaScript is disabled.
+Vercel is the default target. Import the repository, use Node 26 and the settings in `vercel.json`. The static build is served from `out/`. Vercel discovers the Node function at `api/contact.mjs`. The same URL serves general enquiries and survey requests and issues a short-lived security cookie, including when JavaScript is disabled.
+
+**File uploads.** The contact form has no upload field at present. The endpoint still accepts and validates attachments on survey requests, so the notes below apply only if the field returns.
 
 **Full 5 MB uploads on Vercel.** The default function request limit is 4.5 MB including multipart overhead. Enable Fluid Compute, Performance (4 GB) memory on an eligible Pro or Enterprise project, and set `VERCEL_SUPPORT_LARGE_REQUEST_BODY=1`, then redeploy. The application enforces a 5,000,000-byte file total on every host. [Vercel function limits](https://vercel.com/docs/functions/limitations#request-body-size)
 
@@ -19,7 +21,7 @@ Vercel is the default target. Import the repository, use Node 24 and the setting
 1. Create a Resend account. Add `marinecare-bd.com` as a sending domain and publish the SPF and DKIM DNS records shown by Resend. Wait for verification.
 2. Create a sending API key scoped to that domain. Copy `.env.example` to `.env.local` for local development. Set the same variables in each hosting environment.
 3. Set `CONTACT_FROM` to the verified-domain sender and `CONTACT_TO` to the office mailbox. Optional `CONTACT_CC` accepts comma-separated recipients. Visitor acknowledgement is off unless `SEND_ACKNOWLEDGEMENT=true`.
-4. Restart the local server or redeploy. During testing, direct recipients to authorised test mailboxes. Check inbox delivery, attachment readability and the visitor reply-to address. [Resend sending API](https://resend.com/docs/api-reference/emails/send-email)
+4. Restart the local server or redeploy. During testing, direct recipients to authorised test mailboxes. Check inbox delivery and the visitor reply-to address. [Resend sending API](https://resend.com/docs/api-reference/emails/send-email)
 
 The endpoint retains basic IP counters in memory per running instance for 15 minutes. Cold starts clear counters. Use host-level throttling if a shared limit is required. Submission text, addresses, attachments and keys stay out of application logs. The privacy draft describes the form security cookie.
 
@@ -29,7 +31,6 @@ The endpoint retains basic IP counters in memory per running instance for 15 min
 - Disable JavaScript and repeat. Check the HTML result and email fallback link. Cookies must be enabled.
 - Omit a required field, submit an invalid email or enter a six-digit IMO. Confirm rejection.
 - Fill the hidden website field, submit immediately, or exceed eight POST attempts per IP in 15 minutes. Confirm rejection.
-- Submit two permitted files totalling 5 MB, then exceed the limit, add a third file, or rename a disallowed file. Check the result on the intended host.
 - Use an invalid test key to exercise delivery failure. Restore the test key and check acknowledgements both off and on. The local automated suite uses an injected mail sender.
 
 ## Content and approval

@@ -1,7 +1,7 @@
 /instruct /contact/ 301
 /instruct/ /contact/ 301
-/surveyors/mohammad-elias /surveyors/ 301
-/surveyors/mohammad-elias/ /surveyors/ 301
+/surveyors/mohammad-elias /about/ 301
+/surveyors/mohammad-elias/ /about/ 301
 /services/insurance-surveys /services/risk-assessment/ 301
 /services/insurance-surveys/ /services/risk-assessment/ 301
 /services/casualty-claims /services/casualty-investigation/ 301
@@ -14,7 +14,7 @@
 /refund/ /payment-refund/ 301
 /content/welcome /about/ 301
 /content/services /services/ 301
-/content/principal-surveyors /surveyors/ 301
+/content/principal-surveyors /about/ 301
 /content/equipment /equipment/ 301
 /content/contact-us /contact/ 301
 /content/clientele /clients/ 301

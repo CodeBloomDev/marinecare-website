@@ -4,7 +4,12 @@ import payment from "./policies/payment-refund.json";
 import procedures from "./policies/standard-operating-procedures.json";
 import { people } from "./company";
 import { services } from "./services";
-export const policies = { terms, privacy, "payment-refund": payment, "standard-operating-procedures": procedures };
+export const policies = {
+  terms,
+  privacy,
+  "payment-refund": payment,
+  "standard-operating-procedures": procedures,
+};
 export const pages: Record<string, [string, string]> = {
   home: [
     "Marine Surveyors & Consultants in Bangladesh",

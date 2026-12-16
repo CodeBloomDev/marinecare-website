@@ -9,10 +9,7 @@
       "Fees and expenses",
       "Fees exclude VAT and AIT. Travel, hotel and visa expenses are charged at cost plus 10%. Other expenses are charged at cost."
     ],
-    [
-      "Copyright",
-      "Copyright transfers only on full payment."
-    ],
+    ["Copyright", "Copyright transfers only on full payment."],
     [
       "Currency, advances and refunds",
       "[CONFIRM: payment currency] [CONFIRM: advance payment terms] [CONFIRM: refund eligibility, timing and method]"

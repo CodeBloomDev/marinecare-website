@@ -1,4 +1,3 @@
-@import "./footer-registration.css";
 @import "./footer-bottom.css";
 @import "./footer-contact.css";
 .sectionHead {
@@ -7,8 +6,7 @@
   margin-bottom: var(--wide);
 }
 .tint,
-.band,
-.panel {
+.band {
   background: var(--tint);
 }
 .band {
@@ -17,8 +15,13 @@
 .band p {
   margin: var(--gap);
 }
+.band h2 {
+  max-width: var(--content-measure);
+  margin-inline: auto;
+  text-wrap: balance;
+}
 .band .button {
-  margin: auto;
+  margin: var(--wide) auto 0;
 }
 footer {
   background: var(--footer-bg);

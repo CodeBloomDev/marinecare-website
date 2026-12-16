@@ -1,10 +1,6 @@
 .formGrid {
   grid-template-columns: 1.4fr 1fr;
 }
-.panel {
-  padding: var(--wide);
-  overflow-wrap: anywhere;
-}
 .formFields {
   display: grid;
   grid-template-columns: 1fr 1fr;

@@ -1,7 +1,6 @@
 .serviceGrid,
 .cards,
-.firmGrid,
-.portGrid {
+.firmGrid {
   display: grid;
   gap: var(--gap);
 }
@@ -35,15 +34,22 @@
 .serviceGrid p {
   font-size: var(--small);
 }
-.corner {
-  position: absolute;
-  top: var(--gap);
-  right: var(--gap);
-  color: var(--blue);
-}
 .cards,
 .firmGrid {
   grid-template-columns: repeat(3, 1fr);
+}
+.profileCard {
+  display: flex;
+  flex-direction: column;
+}
+.profileCard > div {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+.profileCard .textLink {
+  margin-top: auto;
+  padding-top: var(--gap);
 }
 .profileCard img {
   object-fit: cover;
@@ -59,17 +65,9 @@
   color: var(--deep);
   font-size: 0.7rem;
 }
-.firmGrid {
-  gap: 0;
-}
-.firmGrid > div,
-.portGrid div {
+.firmGrid > div {
   padding: 1.4rem 0.5rem;
   border-top: var(--rule);
-}
-.firmGrid small {
-  display: block;
-  margin-top: 0.55rem;
 }
 .cards figure img {
   display: block;
@@ -82,14 +80,4 @@
   margin-top: 0.65rem;
   color: var(--muted);
   font-size: var(--small);
-}
-.portGrid {
-  grid-template-columns: repeat(4, 1fr);
-}
-.portGrid div {
-  gap: 0.6rem;
-  font: 1.4rem var(--serif);
-}
-.portGrid svg {
-  color: var(--blue);
 }

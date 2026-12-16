@@ -39,11 +39,8 @@
     flex-direction: column;
     gap: 0.2rem;
   }
-  .portGrid {
-    grid-template-columns: 1fr 1fr;
-  }
   .profileCard {
-    display: flex;
+    flex-direction: row;
     align-items: center;
     gap: var(--gap);
   }
@@ -56,15 +53,10 @@
     grid-template-columns: 1fr;
   }
   .serviceGrid,
+  .firmGrid,
   .footgrid,
   .formFields {
     grid-template-columns: 1fr;
-  }
-  .firmGrid h3 {
-    font-size: 1.2rem;
-  }
-  .panel {
-    padding: var(--gap);
   }
   .policy h1,
   .inside h1 {
@@ -78,9 +70,5 @@
   }
   .hero h1 {
     font-size: clamp(2.5rem, 13vw, 3rem);
-  }
-  .firmGrid,
-  .portGrid {
-    grid-template-columns: minmax(0, 1fr);
   }
 }

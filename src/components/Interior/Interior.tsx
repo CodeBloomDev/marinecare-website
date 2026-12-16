@@ -2,16 +2,24 @@ import { TerminalPhotos } from "../ServicePhotos/ServicePhotos";
 import { Placeholder } from "../Placeholder/Placeholder";
 import Link from "next/link";
 import { pages } from "@/data/pages";
-import { equipment } from "@/data/company";
+import { equipment, people } from "@/data/company";
+import { services } from "@/data/services";
 import { copy as c } from "@/data/copy";
 import { Action } from "../Links/Links";
-import { Firms, Gallery, Ports, Services } from "../Directory/Directory";
+import { Firms } from "../Firms/Firms";
+import { Gallery } from "../Gallery/Gallery";
+import { Ports } from "../Ports/Ports";
+import { Services } from "../ServiceCards/ServiceCards";
 import { EnquiryForm } from "../EnquiryForm/EnquiryForm";
 import { Contacts } from "../OfficeContacts/OfficeContacts";
-import { ProfileDetail } from "../ProfileDetail/ProfileDetail";
+import { ServiceDetail } from "../ServiceDetail/ServiceDetail";
+import { SurveyorDetail } from "../SurveyorDetail/SurveyorDetail";
 import { Practice } from "../Practice/Practice";
 function Content({ page }: { page: string }) {
-  if (page.includes("/")) return <ProfileDetail page={page} />;
+  const service = services.find((s) => page === "services/" + s.slug);
+  if (service) return <ServiceDetail service={service} />;
+  const person = people.find((p) => page === "surveyors/" + p.slug);
+  if (person) return <SurveyorDetail person={person} />;
   switch (page) {
     case "services":
       return <Services />;

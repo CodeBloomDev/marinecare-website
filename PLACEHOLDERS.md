@@ -21,5 +21,5 @@
 | [CONFIRM: whether this service is offered] | /services/marine-operations/ · On / Off Hire Condition Surveys |
 | [CONFIRM: assignment case summary] | /assignments/ |
 | [CONFIRM: equipment and assignment content] | /equipment/, /assignments/ |
-| [CONFIRM: client confidentiality and IP approval] | /clients/ · logo permissions |
+| [CONFIRM: client confidentiality and IP approval] | /clients/ · names and logos of future clients. Instructing firm logos were approved on 2026-12-16. |
 | [CONFIRM: approved testimonials and case studies] | Awaiting client content |

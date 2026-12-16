@@ -18,7 +18,7 @@
   margin-block: var(--wide) var(--gap);
 }
 .inside p + .button,
-.inside .portGrid + p,
+.inside .portChart + p,
 .inside p + p,
 .inside .lines + .button {
   margin-top: var(--gap);
@@ -41,7 +41,6 @@
   margin: 0;
   color: var(--muted);
 }
-.measure,
 .person {
   max-width: 52rem;
 }
@@ -58,12 +57,10 @@
 .person img {
   object-fit: cover;
 }
-.person h2,
-.panel h2 {
+.person h2 {
   margin-top: 0;
 }
-.person h3,
-.panel h3 {
+.person h3 {
   margin-top: var(--wide);
 }
 

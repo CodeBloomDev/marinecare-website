@@ -16,3 +16,30 @@ See [MASTER_INSTRUCTIONS.md](file:///Users/arnabshamsuzzoha/Documents/cs%20proje
 - Centralized customizable theme system in `src/theme/`.
 - High component reusability and DRY structure.
 
+
+## Arnab's explicit instructions
+- 2026-12-16: Update the project to the latest Node and Next.js versions.
+- 2026-12-16: The home page hero video must always loop smoothly.
+- 2026-12-16: The home page services heading reads "Our Services". Service cards have no arrow.
+- 2026-12-16: Surveyor cards end with "See Details" and a right arrow. They have no corner arrow.
+- 2026-12-16: Show the logos of the six international instructing firms. Arnab confirmed the client may use them.
+- 2026-12-16: Instructing firms are not clients. Keep `/clients/`, but do not link to it beside the instructing firms heading until real clients are added.
+- 2026-12-16: Survey the whole application for structure and optimisation, and apply the approved plan.
+- 2026-12-16: Make the Ports Covered section creative. Arnab chose the coastline strip.
+- 2026-12-16: Fix the spacing of the home page CTA band.
+- 2026-12-16: Instructing firms show the logo and country only, with no text name. Logos must be easy to read, without altering them.
+
+## Technical decisions
+- **Firm logos:** files come from each firm's own site. Only scale them in proportion or trim blank margins. Never recolour, redraw or crop the mark. The firm name is the image's alt text.
+- **Ports chart:** the coastline in `Ports.constants.ts` comes from Natural Earth 1:10m data (public domain). If `bounds` change, regenerate the path with the same bounds, or the pins will no longer match the shore.
+- **Hero clips:** the last second of each clip crossfades into its first, so the loop has no visible cut. Files under `/media/` are cached for a year, so give a replacement a new name.
+- **Local server:** `scripts/static.mjs` supports byte ranges. Without them, Safari's engine does not play the MP4 hero clip.
+- **Links:** cards and section links use Next `Link`. Header menus use plain links because a page load closes them. `Action` uses plain links because the contact form reads `?type=survey` when the page loads.
+- **Styling:** plain CSS in `src/theme/`, built on the tokens in `tokens.css`. Tailwind was installed but unused, and was removed.
+- **Search data:** schema.org output lives in `src/lib/structuredData.ts`. The office address is stored once, in `src/data/office.ts`.
+
+## Change log
+- 2026-12-16: Next.js 16.4.6 to 16.5.2, `eslint-config-next` 16.4.3 to 16.5.2, `@types/node` 20 to 26. `engines.node` pins Node to 26.x, the latest LTS line, which also selects the version on Vercel.
+- 2026-12-16: Home page changes listed above. Split `Directory` into `Team`, `Firms`, `Gallery` and `Ports`, and `ProfileDetail` into `ServiceDetail` and `SurveyorDetail`. Smaller photos on `/coverage/` and on phones. Fixed the old surveyor redirects, which led to a 404. Added security headers in `vercel.json`. Removed Tailwind and unused text and styles.
+- 2026-12-16: Replaced the port name row with a coastline chart on the home and coverage pages. Added a 2rem gap above the CTA band button and balanced its heading.
+- 2026-12-16: Removed firm names beside the logos, enlarged the logos, and used one column on phones.

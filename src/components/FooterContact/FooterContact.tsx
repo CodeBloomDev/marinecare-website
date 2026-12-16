@@ -1,9 +1,4 @@
-import {
-  Mail,
-  MessageCircle,
-  Phone,
-  type LucideIcon,
-} from "lucide-react";
+import { Mail, MessageCircle, Phone, type LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import { office, chatUrl, phoneUrl } from "@/data/office";
 import { copy as c } from "@/data/copy";

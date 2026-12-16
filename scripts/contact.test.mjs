@@ -1,7 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { allow } from "../server/security.mjs";
-import { pdf } from "./contact-fixture.mjs";
 import {
   handle,
   issue,

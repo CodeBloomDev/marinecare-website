@@ -16,8 +16,7 @@
 .textLink,
 .sectionHead,
 .eyebrow,
-.proof .wrap,
-.portGrid div {
+.proof .wrap {
   display: flex;
   align-items: center;
 }

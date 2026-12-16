@@ -34,8 +34,7 @@
   text-decoration: none;
 }
 
-.officeCard a:hover,
-.officeCard a:focus-visible {
+.officeCard a:is(:hover, :focus-visible) {
   text-decoration: underline;
 }
 
@@ -95,8 +94,7 @@
 }
 
 @media (max-width: 46rem) {
-  .officeCardHeader,
-  .officeCardBody {
+  :is(.officeCardHeader, .officeCardBody) {
     padding-inline: var(--gap);
   }
 }

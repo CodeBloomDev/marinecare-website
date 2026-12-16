@@ -27,7 +27,8 @@ export function HoverDropdown({
 
   function open() {
     cancelClose();
-    const details = ref.current?.querySelector<HTMLDetailsElement>("details.aboutMenu");
+    const details =
+      ref.current?.querySelector<HTMLDetailsElement>("details.aboutMenu");
     const popover = ref.current?.querySelector<HTMLElement>("[popover]");
     if (details) details.open = true;
     if (popover && !popover.matches(":popover-open")) popover.showPopover();
@@ -38,7 +39,8 @@ export function HoverDropdown({
     timer.current = setTimeout(() => {
       const container = ref.current;
       if (!container || container.contains(document.activeElement)) return;
-      const details = container.querySelector<HTMLDetailsElement>("details.aboutMenu");
+      const details =
+        container.querySelector<HTMLDetailsElement>("details.aboutMenu");
       const popover = container.querySelector<HTMLElement>("[popover]");
       if (details) details.open = false;
       if (popover?.matches(":popover-open")) popover.hidePopover();

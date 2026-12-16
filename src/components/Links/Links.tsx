@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowUpRight, ArrowRight, Phone } from "lucide-react";
 import { copy, navLabels } from "@/data/copy";
 import { href, pages } from "@/data/pages";
@@ -44,10 +45,10 @@ export function SectionHead({
     <div className="sectionHead">
       <h2>{title}</h2>
       {to && (
-        <a className="textLink" href={href(to)}>
+        <Link className="textLink" href={href(to)}>
           {label}
           <ArrowRight aria-hidden />
-        </a>
+        </Link>
       )}
     </div>
   );

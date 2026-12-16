@@ -1,0 +1,72 @@
+.portChart {
+  --coast: 1.4;
+  position: relative;
+}
+.portChart > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  mask:
+    linear-gradient(90deg, transparent, #000 8% 92%, transparent),
+    linear-gradient(#000 75%, transparent);
+  mask-composite: intersect;
+}
+.portChart .sea {
+  fill: var(--pale);
+}
+/* A wide stroke with a narrower sea-coloured one on top leaves a thin line offshore. */
+.shoreline use {
+  fill: none;
+  stroke-linejoin: round;
+}
+.shoreline use:first-child {
+  stroke: color-mix(in srgb, var(--blue) 30%, var(--pale));
+}
+.shoreline use:last-child {
+  stroke: var(--pale);
+}
+.outer use:first-child {
+  stroke-width: 30;
+}
+.outer use:last-child {
+  stroke-width: 28.6;
+}
+.inner use:first-child {
+  stroke-width: 14;
+}
+.inner use:last-child {
+  stroke-width: 12.4;
+}
+.portChart .land {
+  fill: var(--paper);
+  stroke: var(--blue);
+  stroke-width: var(--coast);
+  stroke-linejoin: round;
+}
+.bay {
+  position: absolute;
+  left: 48%;
+  top: 80%;
+  color: var(--deep);
+  font: italic clamp(0.8rem, 1.7vw, 1.4rem) var(--serif);
+  letter-spacing: 0.12em;
+}
+.portChart ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.portChart li {
+  position: absolute;
+  width: 0;
+  height: 0;
+  font: clamp(0.95rem, 2vw, 1.5rem) / 1.1 var(--serif);
+}
+.portChart li::before {
+  content: "";
+  position: absolute;
+  inset: -0.35rem;
+  border: 2px solid var(--paper);
+  border-radius: 50%;
+  background: var(--blue);
+}

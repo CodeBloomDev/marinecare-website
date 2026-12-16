@@ -4,7 +4,11 @@ import { HeroBackdrop } from "../HeroBackdrop/HeroBackdrop";
 import { ArrowDownRight, ShieldCheck } from "lucide-react";
 import { copy as c, navLabels } from "@/data/copy";
 import { Action, SectionHead } from "../Links/Links";
-import { Firms, Gallery, Ports, Services, Team } from "../Directory/Directory";
+import { Firms } from "../Firms/Firms";
+import { Gallery } from "../Gallery/Gallery";
+import { Ports } from "../Ports/Ports";
+import { Services } from "../ServiceCards/ServiceCards";
+import { Team } from "../Team/Team";
 export function Home() {
   const archive =
     !publishedMedia(heroMedia.posterWebp) &&
@@ -61,7 +65,7 @@ export function Home() {
         </div>
       </section>
       <section className="wrap section">
-        <SectionHead title={c.firms} to="clients" label={navLabels.clients} />
+        <SectionHead title={c.firms} />
         <Firms />
       </section>
       <section className="tint">

@@ -3,7 +3,8 @@ import { people } from "@/data/company";
 import { Placeholder } from "../Placeholder/Placeholder";
 import { office } from "@/data/office";
 import { copy as c } from "@/data/copy";
-import { Team } from "../Directory/Directory";
+import { href } from "@/data/pages";
+import { Team } from "../Team/Team";
 export function Practice({ page }: { page: string }) {
   switch (page) {
     case "about":
@@ -33,7 +34,7 @@ export function Practice({ page }: { page: string }) {
           <ul className="lines">
             {people.map((p) => (
               <li key={p.slug}>
-                <Link href={"/surveyors/" + p.slug + "/"}>{p.name}</Link>
+                <Link href={href("surveyors/" + p.slug)}>{p.name}</Link>
                 <ul>
                   {p.memberships.map((m) => (
                     <li key={m}>
