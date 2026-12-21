@@ -3,25 +3,14 @@ import { Anchor, ChevronDown, MapPin } from "lucide-react";
 import { copy } from "@/data/copy";
 import { office } from "@/data/office";
 import { portDetails, portMaps } from "@/data/ports";
-import { bounds, chart, coastline, portPositions } from "./Ports.constants";
+import { Coast } from "./Coast";
+import { bounds, portPositions } from "./Ports.constants";
 import { chartPosition } from "./Ports.utils";
 
 export function Ports() {
   return (
     <div className="portChart">
-      <svg viewBox={`0 0 ${chart.width} ${chart.height}`} aria-hidden>
-        <defs>
-          <path id="coastline" d={coastline} />
-        </defs>
-        <rect className="sea" width="100%" height="100%" />
-        {["outer", "inner"].map((line) => (
-          <g key={line} className={"shoreline " + line}>
-            <use href="#coastline" />
-            <use href="#coastline" />
-          </g>
-        ))}
-        <use className="land" href="#coastline" />
-      </svg>
+      <Coast />
       <span className="bay" aria-hidden>
         {copy.bay}
       </span>

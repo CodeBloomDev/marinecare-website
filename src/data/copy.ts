@@ -66,6 +66,11 @@ export const copy = {
   equipment: "Survey equipment",
   equipmentIntro: "Field equipment used to record vessel and cargo condition.",
   equipmentPhotos: "Photographs are illustrative.",
+  notFound: {
+    title: "This page is off the chart",
+    text: "The address may be mistyped, or the page may have moved.",
+    home: "Back to home",
+  },
   // Placeholder figures from the surveyor bios, pending client confirmation.
   strengths: [
     ["Since 2007", "Independent marine surveyors in Chattogram"],

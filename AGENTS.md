@@ -91,10 +91,12 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-21: The hero cards are translucent, and turn white with a blue heading and black text on hover.
 - 2026-12-21: Home page sections alternate, starting with white for the TMN band, then grey, white and so on. Keep the alternation when sections are moved.
 - 2026-12-21: All headings and titles use the brand blue, except in the hero.
+- 2026-12-21: A branded 404 page. Keep the before and after screenshots in `deliverables/screenshots/` up to date with it.
 - 2026-12-21: No dark mode and no dynamic colours. All colours are fixed, whatever light or dark setting the visitor's device uses.
 
 ## Technical decisions
 - **Scroll animation:** `Reveal` (in the layout) makes sections and cards rise and fade in once. The list of animated items and the timing are in `Reveal.constants.ts`. It uses paused Web Animations, so no CSS hides content and the page is complete without JavaScript, in print and with reduced motion. The ports map is excluded because Arnab wants it fully drawn. `scroll-motion.css` holds the hero depth effect and smooth in-page links.
+- **404 page:** `src/app/not-found.tsx` shows `NotFound`, exported as `out/404.html`. It reuses the ports coastline (`Coast`, shared with `Ports`) with "404" in the bay and a lifebuoy as the zero. It replaces the Next.js default, which followed the device's dark mode.
 - **Calls to action:** `CtaBand` closes every page except the policies and the individual service pages, which show the same content (`CtaContent`) as a card in their grid (`src/theme/service-page.css`). Its text per page is in `src/data/cta.ts`. Survey buttons open the contact form on "Request a Survey". Surveyor pages call the number in `principals.json`. Only surveyor pages have a call button. The contact page offers WhatsApp, since the form is already there.
 - **Port cards:** native `<details name="ports">`, so one card is open at a time without JavaScript. Descriptions and Google Maps links are in `src/data/ports.ts`; the map link sits in the opened card because clicking the name opens the card; a test enforces the 200-character limit.
 - **Equipment photos:** `src/data/equipment.json`, shown by `Equipment` on `/services/#equipment`. Hatchsure: two photos from Cygnus's product page, side by side. Hydrometers: Wikimedia Commons `Araeometer2-og.jpg` by Oguenther, public domain (515×351), upscaled 2× on macOS. Marinecare's own photo from the old site was only 200×186 and looked too soft. Thermometer: toolboxbd.com product photo. Scale: Daraz product photo. Arnab supplied these links; permission from Cygnus, toolboxbd and the Daraz seller is not recorded. Tanker deck: Pexels 30475021. Camera: StockSnap 51TXVPXNGK, CC0.
@@ -152,3 +154,4 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-21: Set `color-scheme: only light` in `src/theme/base.css`, so browsers cannot apply the device's dark mode to the site.
 - 2026-12-21: Restored the alternating home page backgrounds: TMN band white, services grey, ports white, surveyors grey, assignments white, call to action grey.
 - 2026-12-21: Headings are brand blue, set once in `src/theme/base.css`. The hero heading and the contact card's header stay white because they sit on dark backgrounds.
+- 2026-12-21: Added the branded 404 page (`src/components/NotFound/`, `src/theme/not-found.css`) and moved the coastline drawing into `src/components/Ports/Coast.tsx`. Recaptured all "after" screenshots and added the 404 page.

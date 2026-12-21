@@ -21,6 +21,7 @@ import "@/theme/service-page.css";
 import "@/theme/tmn.css";
 import "@/theme/tablet.css";
 import "@/theme/mobile.css";
+import "@/theme/not-found.css";
 import "@/theme/scroll-motion.css";
 import "@/theme/print.css";
 import { ContactBar } from "@/components/ContactBar/ContactBar";
