@@ -82,6 +82,7 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-21: Individual service pages are a 2x2 grid: photo top left, title and subtitle top right, description bottom left, call to action bottom right.
 - 2026-12-21: Each surveyor's call to action calls that surveyor's own number, or "Send mail" opens the contact page.
 - 2026-12-21: Calls to action have no call button, except on the individual surveyor pages.
+- 2026-12-21: The services page heading reads "Our services".
 
 ## Technical decisions
 - **Calls to action:** `CtaBand` closes every page except the policies and the individual service pages, which show the same content (`CtaContent`) as a card in their grid (`src/theme/service-page.css`). Its text per page is in `src/data/cta.ts`. Survey buttons open the contact form on "Request a Survey". Surveyor pages call the number in `principals.json`. Only surveyor pages have a call button. The contact page offers WhatsApp, since the form is already there.
@@ -131,3 +132,4 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-21: Rebuilt the individual service pages as a 2x2 grid. The call to action moved from the closing band into the grid. Phones stack title, photo, description, call to action.
 - 2026-12-21: Surveyor pages now end with a direct call to that surveyor and a "Send mail" link to the contact page.
 - 2026-12-21: Removed the call links from every call to action except those on surveyor pages.
+- 2026-12-21: Services page heading changed from "Survey services" to "Our services".
