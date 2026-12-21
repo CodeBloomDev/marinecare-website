@@ -1,5 +1,4 @@
 .tmnBand {
-  background: var(--pale);
   border-block: var(--rule);
 }
 .tmnBand .wrap {
@@ -42,12 +41,6 @@
 }
 .tmnAbout h2 {
   margin-top: 0;
-}
-.footerBadge {
-  display: block;
-  margin-top: var(--gap);
-  font-size: var(--small);
-  color: var(--footText);
 }
 @media (max-width: 46rem) {
   .tmnBand .wrap,

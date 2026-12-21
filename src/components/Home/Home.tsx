@@ -1,7 +1,7 @@
 import { heroMedia } from "@/data/hero";
 import { publishedMedia } from "@/data/media";
 import { HeroBackdrop } from "../HeroBackdrop/HeroBackdrop";
-import { ArrowDownRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { CtaBand } from "../CtaBand/CtaBand";
 import { TmnBand } from "../TmnBand/TmnBand";
 import { Strengths } from "../Strengths/Strengths";
@@ -31,7 +31,7 @@ export function Home() {
               <Action />
               <a className="textLink" href="#services">
                 {c.explore}
-                <ArrowDownRight />
+                <ArrowRight />
               </a>
             </div>
           </div>
@@ -44,9 +44,11 @@ export function Home() {
         </div>
       </section>
       <TmnBand />
-      <section className="wrap section" id="services">
-        <SectionHead title={c.services} to="services" label={c.allServices} />
-        <Services />
+      <section className="tint" id="services">
+        <div className="wrap section">
+          <SectionHead title={c.services} to="services" label={c.allServices} />
+          <Services />
+        </div>
       </section>
       <section className="wrap section">
         <SectionHead
@@ -62,16 +64,14 @@ export function Home() {
           <Team />
         </div>
       </section>
-      <section className="tint">
-        <div className="wrap section">
-          <SectionHead
-            title={c.work}
-            to="coverage"
-            hash="#assignments"
-            label={c.allWork}
-          />
-          <Gallery />
-        </div>
+      <section className="wrap section">
+        <SectionHead
+          title={c.work}
+          to="coverage"
+          hash="#assignments"
+          label={c.allWork}
+        />
+        <Gallery />
       </section>
       <CtaBand page="home" />
     </>

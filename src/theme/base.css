@@ -3,6 +3,8 @@
   box-sizing: border-box;
 }
 html {
+  /* Always light: stops browsers and form controls following the device's dark mode. */
+  color-scheme: only light;
   scroll-padding-top: 4rem;
 }
 body {
@@ -29,6 +31,7 @@ figure {
 h1,
 h2,
 h3 {
+  color: var(--blue);
   font-family: var(--serif);
   font-weight: 400;
   letter-spacing: -0.04em;

@@ -11,7 +11,7 @@ export function Ports() {
     <div className="portChart">
       <svg viewBox={`0 0 ${chart.width} ${chart.height}`} aria-hidden>
         <defs>
-          <path id="coastline" d={coastline} pathLength={1} />
+          <path id="coastline" d={coastline} />
         </defs>
         <rect className="sea" width="100%" height="100%" />
         {["outer", "inner"].map((line) => (

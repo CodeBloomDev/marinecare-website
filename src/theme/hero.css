@@ -22,6 +22,7 @@ small {
   color: var(--paper);
 }
 .hero h1 {
+  color: inherit;
   font-size: clamp(3.3rem, 5vw, 4.5rem);
   line-height: 0.99;
   text-wrap: balance;
@@ -40,9 +41,20 @@ small {
 }
 .strengths > div {
   padding: var(--gap);
-  background: rgba(11, 24, 30, 0.6);
-  border: var(--hair) solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.14);
+  border: var(--hair) solid rgba(255, 255, 255, 0.42);
   border-radius: var(--radius);
+  box-shadow: 0 0.75rem 1.75rem rgba(0, 0, 0, 0.45);
+  transition:
+    background-color 0.25s,
+    color 0.25s;
+}
+.strengths > div:hover {
+  background: var(--paper);
+  color: var(--ink);
+}
+.strengths > div:hover dt {
+  color: var(--blue);
 }
 .strengths dt {
   font: 1.2rem var(--serif);

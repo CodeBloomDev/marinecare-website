@@ -4,7 +4,7 @@ export const tmn = {
   url: "https://www.tmn-surveys.com/",
   listing: "https://www.tmn-surveys.com/imprint/bangladesh.php",
   member: "Bangladesh member of TMN Survey Group",
-  badge: "TMN Member, Bangladesh",
+  badge: "Member, Bangladesh",
   eyebrow: "International Strategic Association",
   band: "Marinecare is the Bangladesh member of TMN Survey Group, a professional network of leading surveying companies with agents across Europe and most parts of the world. Insurers, brokers and survey firms abroad can instruct us through any TMN member for attendance in Bangladesh, and we can arrange surveys elsewhere through the network.",
   link: "View our TMN listing",

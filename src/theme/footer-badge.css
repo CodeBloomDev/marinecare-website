@@ -1,0 +1,34 @@
+/* The logo file has a blue margin. Pull it back so the lettering lines up. */
+.footerBrand > img {
+  margin-left: -0.6rem;
+}
+/* TMN membership, set straight on the footer blue. */
+.footerBadge {
+  display: flex;
+  align-items: center;
+  gap: var(--gap);
+  margin-top: calc(var(--gap) * 1.5);
+  padding-top: calc(var(--gap) * 1.5);
+  border-top: var(--footer-rule);
+  font-size: var(--small);
+  line-height: 1.3;
+  text-decoration: none;
+}
+.footerBadge img {
+  width: auto;
+  height: 4.25rem;
+}
+.footerBadge span strong {
+  margin-bottom: 0;
+  color: var(--tmn-red);
+  font: 1.55rem/1.1 var(--serif);
+  letter-spacing: -0.02em;
+}
+.footerBadge:hover {
+  text-decoration: none;
+}
+.footerBadge:is(:hover, :focus-visible) strong {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}

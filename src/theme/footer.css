@@ -1,5 +1,6 @@
 @import "./footer-bottom.css";
 @import "./footer-contact.css";
+@import "./footer-badge.css";
 .sectionHead {
   justify-content: space-between;
   gap: var(--gap);

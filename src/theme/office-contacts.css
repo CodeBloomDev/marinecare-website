@@ -21,6 +21,7 @@
 
 .inside .officeCardHeader h2 {
   margin: 0;
+  color: inherit;
   font-size: var(--wide);
 }
 
@@ -80,7 +81,6 @@
 
 .officeCardSection h3 {
   margin: 0 0 var(--unit);
-  color: var(--ink);
   font: 650 var(--normal) var(--sans);
 }
 

@@ -83,8 +83,18 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-21: Each surveyor's call to action calls that surveyor's own number, or "Send mail" opens the contact page.
 - 2026-12-21: Calls to action have no call button, except on the individual surveyor pages.
 - 2026-12-21: The services page heading reads "Our services".
+- 2026-12-21: The footer shows the TMN membership with the TMN logo and "Member, Bangladesh". Arnab rejected both card versions (light blue, then white) as cheap, so it now has no card.
+- 2026-12-21: The ports map coastline is fully drawn from the start. No drawing effect on scroll.
+- 2026-12-21: The TMN name in the footer keeps TMN's original red (`--tmn-red`), with a tight gap to the line below.
+- 2026-12-21: A site-wide scrolling animation.
+- 2026-12-21: The four hero cards must stand out more. The hero's "Explore services" link has a right arrow, not a downward one.
+- 2026-12-21: The hero cards are translucent, and turn white with a blue heading and black text on hover.
+- 2026-12-21: Home page sections alternate, starting with white for the TMN band, then grey, white and so on. Keep the alternation when sections are moved.
+- 2026-12-21: All headings and titles use the brand blue, except in the hero.
+- 2026-12-21: No dark mode and no dynamic colours. All colours are fixed, whatever light or dark setting the visitor's device uses.
 
 ## Technical decisions
+- **Scroll animation:** `Reveal` (in the layout) makes sections and cards rise and fade in once. The list of animated items and the timing are in `Reveal.constants.ts`. It uses paused Web Animations, so no CSS hides content and the page is complete without JavaScript, in print and with reduced motion. The ports map is excluded because Arnab wants it fully drawn. `scroll-motion.css` holds the hero depth effect and smooth in-page links.
 - **Calls to action:** `CtaBand` closes every page except the policies and the individual service pages, which show the same content (`CtaContent`) as a card in their grid (`src/theme/service-page.css`). Its text per page is in `src/data/cta.ts`. Survey buttons open the contact form on "Request a Survey". Surveyor pages call the number in `principals.json`. Only surveyor pages have a call button. The contact page offers WhatsApp, since the form is already there.
 - **Port cards:** native `<details name="ports">`, so one card is open at a time without JavaScript. Descriptions and Google Maps links are in `src/data/ports.ts`; the map link sits in the opened card because clicking the name opens the card; a test enforces the 200-character limit.
 - **Equipment photos:** `src/data/equipment.json`, shown by `Equipment` on `/services/#equipment`. Hatchsure: two photos from Cygnus's product page, side by side. Hydrometers: Wikimedia Commons `Araeometer2-og.jpg` by Oguenther, public domain (515×351), upscaled 2× on macOS. Marinecare's own photo from the old site was only 200×186 and looked too soft. Thermometer: toolboxbd.com product photo. Scale: Daraz product photo. Arnab supplied these links; permission from Cygnus, toolboxbd and the Daraz seller is not recorded. Tanker deck: Pexels 30475021. Camera: StockSnap 51TXVPXNGK, CC0.
@@ -133,3 +143,12 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-21: Surveyor pages now end with a direct call to that surveyor and a "Send mail" link to the contact page.
 - 2026-12-21: Removed the call links from every call to action except those on surveyor pages.
 - 2026-12-21: Services page heading changed from "Survey services" to "Our services".
+- 2026-12-21: Footer TMN badge changed from plain text to a light blue card with the TMN logo.
+- 2026-12-21: Footer TMN membership: no card. TMN's compass (`src/assets/tmn-compass.svg`, cut from the full logo, colours unchanged) sits on the footer blue beside the name in the site's serif type. The footer logo now lines up with the address.
+- 2026-12-21: Removed the scroll-driven coastline drawing animation from the ports map.
+- 2026-12-21: Footer TMN name set in TMN's red, with a smaller line gap and one thin underline on hover.
+- 2026-12-21: Added the scroll animation: `src/components/Reveal/` and `src/theme/scroll-motion.css`.
+- 2026-12-21: Hero cards are a lighter translucent white with a stronger border and a shadow, and turn solid white with a brand-blue heading on hover. "Explore services" uses a right arrow.
+- 2026-12-21: Set `color-scheme: only light` in `src/theme/base.css`, so browsers cannot apply the device's dark mode to the site.
+- 2026-12-21: Restored the alternating home page backgrounds: TMN band white, services grey, ports white, surveyors grey, assignments white, call to action grey.
+- 2026-12-21: Headings are brand blue, set once in `src/theme/base.css`. The hero heading and the contact card's header stay white because they sit on dark backgrounds.

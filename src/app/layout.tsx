@@ -21,8 +21,10 @@ import "@/theme/service-page.css";
 import "@/theme/tmn.css";
 import "@/theme/tablet.css";
 import "@/theme/mobile.css";
+import "@/theme/scroll-motion.css";
 import "@/theme/print.css";
 import { ContactBar } from "@/components/ContactBar/ContactBar";
+import { Reveal } from "@/components/Reveal/Reveal";
 import { social } from "@/data/social";
 import { pages } from "@/data/pages";
 import "@/theme/contact-controls.css";
@@ -43,12 +45,13 @@ export const metadata: Metadata = {
 };
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-GB">
+    <html lang="en-GB" data-scroll-behavior="smooth">
       <body>
         <Header />
         <main id="main">{children}</main>
         <Footer />
         <ContactBar />
+        <Reveal />
       </body>
     </html>
   );
