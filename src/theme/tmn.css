@@ -29,7 +29,6 @@
   width: 15rem;
   height: auto;
 }
-/* The logo file is 387px wide, so it must not grow past 24rem. */
 .tmnBand .tmnLogo {
   width: clamp(15rem, 28vw, 24rem);
 }

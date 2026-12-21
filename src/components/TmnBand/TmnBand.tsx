@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
-import logo from "@/assets/tmn-survey-group.png";
+import logo from "@/assets/tmn-survey-group.svg";
 import { tmn } from "@/data/tmn";
 
 export function TmnLogo() {

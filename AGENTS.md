@@ -69,9 +69,11 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-21: The four hero points are four separate cards. No "Bangladesh member of TMN Survey Group" link in the hero.
 - 2026-12-21: Make the home page TMN band more prominent, with the TMN logo shown without a background card.
 - 2026-12-21: Keep the home page hero text compact in height.
+- 2026-12-21: Render the TMN logo as a high-resolution vector without losing its brand look.
+- 2026-12-21: Show the TMN logo stacked, with the compass on top and the text below.
 
 ## Technical decisions
-- **TMN logo:** `src/assets/tmn-survey-group.png`, downloaded from tmn-surveys.com and unaltered. It is 387 px wide with a transparent background and dark text, so it sits directly on a light background, without a card, and never shows wider than 384 px. The TMN wording in `src/data/tmn.ts` uses only facts from TMN's own About page.
+- **TMN logo:** `src/assets/tmn-survey-group.svg` is our vector redraw, because TMN publishes only a 387 px PNG (kept unaltered in `resources/TMN/tmn-logo.png`). Shapes, positions and colours were fitted to that PNG; the lettering is Bookman Old Style (Bold and Regular) and Helvetica, converted to outlines. It uses TMN's stacked layout, compass above the text, as in the sample Arnab supplied. Do not restyle it. Replace it if TMN supplies an official vector file. It has a transparent background and dark text, so it sits directly on a light background. The TMN wording in `src/data/tmn.ts` uses only facts from TMN's own About page.
 - **Client documents:** sources live in `resources/Client-provided-document/` (Bio Draft 1 holds Zillur and Ansarul, Draft 2 holds Fasihur). Plain-text extraction drops strikethrough, so check `w:strike` in the document XML before using a file.
 - **Headshots:** sources in `resources/Headshots/`. The published WebP files in `src/assets/media/` are 4:5 crops with the eyes at the same height, at 72, 240 and 480 px wide.
 - **Logo wave gap:** in `public/logo.svg` the cut edges of the A and R next to the wave are exact offsets of the wave outline, 4.5 units away (viewBox units). If the wave changes, regenerate those edges at the same offset.
@@ -102,3 +104,5 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-21: Turned the four hero points into cards and removed the TMN link below them.
 - 2026-12-21: Home TMN band: larger logo, heading and text, a stronger background and a button for the TMN listing. The TMN logo has no card on the home and About pages.
 - 2026-12-21: Hero text is shorter: smaller heading, wider text column and tighter spacing, so the heading takes three lines on desktop and four on phones.
+- 2026-12-21: Replaced the TMN logo PNG with a vector redraw. Copies (SVG and 3000 px PNG) are in `deliverables/logo/`.
+- 2026-12-21: Switched the TMN logo to the stacked layout on the home and About pages. The horizontal version stays in `deliverables/logo/`.
