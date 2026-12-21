@@ -10,16 +10,9 @@ export const office = {
   url: "https://marinecare-bd.com",
   address: `${location.street}, ${location.city} ${location.postcode}, Bangladesh.`,
   phones: ["+880 1922 666111", "+880 1714 136110"],
+  landlines: ["+880 23333 11984", "+880 23333 16992"],
   emails: ["mail@marinecare-bd.com", "mail.marinecare@gmail.com"],
   ports: ["Chattogram", "Matarbari", "Mongla", "Payra"],
-  firms: [
-    ["Battermann & Tillery", "Germany"],
-    ["JLB Expertises", "France"],
-    ["W K Webster", "London & Singapore"],
-    ["Aeghiscorp Maritime Ventures", "India & Singapore"],
-    ["KORHI Average Adjusters & Surveyors", "South Korea"],
-    ["Offing Group", "India"],
-  ],
   registration: "CH-6440(146) of 2007 (RJSC, Chattogram)",
   // FY 2025-26 on file, FY 2026-27 renewal pending.
   licence:

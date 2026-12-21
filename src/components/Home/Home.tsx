@@ -1,10 +1,11 @@
 import { heroMedia } from "@/data/hero";
 import { publishedMedia } from "@/data/media";
 import { HeroBackdrop } from "../HeroBackdrop/HeroBackdrop";
-import { ArrowDownRight, ShieldCheck } from "lucide-react";
+import { ArrowDownRight } from "lucide-react";
+import { TmnBand } from "../TmnBand/TmnBand";
+import { Strengths } from "../Strengths/Strengths";
 import { copy as c, navLabels } from "@/data/copy";
 import { Action, SectionHead } from "../Links/Links";
-import { Firms } from "../Firms/Firms";
 import { Gallery } from "../Gallery/Gallery";
 import { Ports } from "../Ports/Ports";
 import { Services } from "../ServiceCards/ServiceCards";
@@ -19,16 +20,12 @@ export function Home() {
         <HeroBackdrop />
         <div className="wrap heroInner">
           <div className="heroCopy">
-            <p className="eyebrow">
-              <i />
-              {c.eyebrow}
-            </p>
             <h1>
               {c.hero}
               <br />
               <em>{c.region}</em>
             </h1>
-            <p className="lead">{c.lead}</p>
+            <Strengths />
             <div className="actions">
               <Action />
               <a className="textLink" href="#services">
@@ -45,34 +42,10 @@ export function Home() {
           )}
         </div>
       </section>
+      <TmnBand />
       <section className="wrap section" id="services">
         <SectionHead title={c.services} to="services" label={c.allServices} />
         <Services />
-      </section>
-      <div className="proof">
-        <div className="wrap">
-          <span className="eyebrow">
-            <ShieldCheck />
-            {c.details}
-          </span>
-          {c.proof} · {c.rjsc}
-        </div>
-      </div>
-      <section className="tint">
-        <div className="wrap section">
-          <SectionHead title={c.team} to="about" label={c.allTeam} />
-          <Team />
-        </div>
-      </section>
-      <section className="wrap section">
-        <SectionHead title={c.firms} />
-        <Firms />
-      </section>
-      <section className="tint">
-        <div className="wrap section">
-          <SectionHead title={c.work} to="assignments" label={c.allWork} />
-          <Gallery />
-        </div>
       </section>
       <section className="wrap section">
         <SectionHead
@@ -81,6 +54,18 @@ export function Home() {
           label={navLabels.coverage}
         />
         <Ports />
+      </section>
+      <section className="tint">
+        <div className="wrap section">
+          <SectionHead title={c.team} to="about" label={c.allTeam} />
+          <Team />
+        </div>
+      </section>
+      <section className="tint">
+        <div className="wrap section">
+          <SectionHead title={c.work} to="assignments" label={c.allWork} />
+          <Gallery />
+        </div>
       </section>
       <div className="band">
         <div className="wrap section">

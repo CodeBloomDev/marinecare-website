@@ -9,40 +9,47 @@ small {
   color: var(--deep);
   gap: 0.65rem;
 }
-.eyebrow i {
-  width: 2.25rem;
-  height: 2px;
-  background: var(--blue);
-}
 .lead {
   font-size: clamp(1.05rem, 1.6vw, 1.32rem);
   line-height: 1.55;
   max-width: 43rem;
 }
 .heroCopy {
-  max-width: 40rem;
+  max-width: 46rem;
 }
-.hero .eyebrow,
-.hero .lead,
 .hero .textLink,
 .heroCredit {
   color: var(--paper);
 }
-.hero .eyebrow i {
-  background: currentColor;
-}
 .hero h1 {
-  font-size: clamp(3.3rem, 5.5vw, 5.6rem);
+  font-size: clamp(3.3rem, 5vw, 4.5rem);
   line-height: 0.99;
-  margin-block: 1.1rem;
+  text-wrap: balance;
+  margin-block: var(--unit) var(--gap);
 }
 .hero h1 em {
   font-weight: 400;
   color: #ceeafb;
 }
-.hero .lead {
-  max-width: 33rem;
-  font-size: var(--medium);
+.strengths {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--unit);
+  margin: calc(var(--gap) * 1.5) 0 0;
+}
+.strengths > div {
+  padding: var(--gap);
+  background: rgba(11, 24, 30, 0.6);
+  border: var(--hair) solid rgba(255, 255, 255, 0.24);
+  border-radius: var(--radius);
+}
+.strengths dt {
+  font: 1.2rem var(--serif);
+}
+.strengths dd {
+  margin: calc(var(--unit) / 2) 0 0;
+  font-size: var(--small);
+  line-height: 1.4;
 }
 .actions {
   flex-wrap: wrap;
@@ -60,21 +67,6 @@ small {
   font: 600 var(--tiny) var(--sans);
   letter-spacing: 0.09em;
   text-transform: uppercase;
-}
-.proof {
-  background: var(--tint);
-  border-block: var(--rule);
-}
-.proof .wrap {
-  justify-content: space-between;
-  gap: var(--gap);
-  padding-block: 1.6rem;
-}
-.proof strong {
-  font: 1.2rem var(--serif);
-}
-.proof .eyebrow {
-  max-width: 12rem;
 }
 
 .lead.aboutLead {

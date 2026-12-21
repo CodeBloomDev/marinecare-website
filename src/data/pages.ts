@@ -1,15 +1,8 @@
 import terms from "./policies/terms.json";
 import privacy from "./policies/privacy.json";
-import payment from "./policies/payment-refund.json";
-import procedures from "./policies/standard-operating-procedures.json";
 import { people } from "./company";
 import { services } from "./services";
-export const policies = {
-  terms,
-  privacy,
-  "payment-refund": payment,
-  "standard-operating-procedures": procedures,
-};
+export const policies = { terms, privacy };
 export const pages: Record<string, [string, string]> = {
   home: [
     "Marine Surveyors & Consultants in Bangladesh",
@@ -22,14 +15,6 @@ export const pages: Record<string, [string, string]> = {
   services: [
     "Survey services",
     "Choose the survey or investigation that fits your instruction.",
-  ],
-  credentials: [
-    "Credentials register",
-    "Individual professional memberships and the TMN Survey Group network affiliation.",
-  ],
-  clients: [
-    "Clients and instructing firms",
-    "Marinecare provides local attendance for international survey firms, correspondents and claims consultants.",
   ],
   assignments: [
     "Selected assignments",
@@ -50,11 +35,11 @@ export const pages: Record<string, [string, string]> = {
   ...Object.fromEntries(
     Object.entries(policies).map(([k, v]) => [
       k,
-      [v.title, v.title + " for Marinecare clients. Draft for approval."],
+      [v.title, v.title + " for Marinecare clients."],
     ]),
   ),
   ...Object.fromEntries(
-    services.map((s) => ["services/" + s.slug, [s.title, s.description]]),
+    services.map((s) => ["services/" + s.slug, [s.title, s.meta]]),
   ),
   ...Object.fromEntries(
     people.map((p) => [

@@ -14,9 +14,8 @@ export const equipment = [
     "Camera, video and audio equipment",
     "A visual and spoken record of conditions at attendance.",
   ],
-];
-export const gallery = [
-  ["lift", "A shipboard crane lifts a blue-wrapped piece of cargo."],
-  ["hull", "View from the water of damage to a vessel’s hull."],
-  ["hold", "Standing water inside a cargo hold."],
+  [
+    "Intrinsically safe camera",
+    "Photographs in hazardous areas, such as tanker decks and cargo spaces.",
+  ],
 ];

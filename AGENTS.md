@@ -36,23 +36,46 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - `.githooks/**`
 - `.github/workflows/malware-guard.yml`
 - The `prepare` script in `package.json`
+- Client-supplied wording, kept exactly as written: Terms (`src/data/policies/terms.json`), Privacy (`src/data/policies/privacy.json`), surveyor bios (`src/data/principals.json`) and service lines (`scope`, `attend`, `report`, `receive` in `src/data/services.json`). Do not edit, correct or reword them. Change only the presentation.
+- The TMN Survey Group highlight: "TMN member" hero card, home band, `/about/#tmn` section and footer badge.
+- Brand colour `#0B3C5D` (`--blue` in `src/theme/tokens.css`), the brand-blue header bar, and the logo rule: white logo on a `#0B3C5D` tile everywhere (`public/logo.svg`, favicons, app icons).
 
 ## Arnab's explicit instructions
 - 2026-12-16: Update the project to the latest Node and Next.js versions.
 - 2026-12-16: The home page hero video must always loop smoothly.
 - 2026-12-16: The home page services heading reads "Our Services". Service cards have no arrow.
 - 2026-12-16: Surveyor cards end with "See Details" and a right arrow. They have no corner arrow.
-- 2026-12-16: Show the logos of the six international instructing firms. Arnab confirmed the client may use them.
-- 2026-12-16: Instructing firms are not clients. Keep `/clients/`, but do not link to it beside the instructing firms heading until real clients are added.
+- 2026-12-16: Show the logos of the six international instructing firms. Arnab confirmed the client may use them. (Replaced on 2026-12-20.)
+- 2026-12-16: Instructing firms are not clients. Keep `/clients/`, but do not link to it beside the instructing firms heading until real clients are added. (Replaced on 2026-12-20.)
 - 2026-12-16: Survey the whole application for structure and optimisation, and apply the approved plan.
 - 2026-12-16: Make the Ports Covered section creative. Arnab chose the coastline strip.
 - 2026-12-16: Fix the spacing of the home page CTA band.
 - 2026-12-16: Instructing firms show the logo and country only, with no text name. Logos must be easy to read, without altering them.
 - 2026-12-16: Merge the malware guard from `main`, document it, and lock its files. Only Arnab pushes. Never force push.
 - 2026-12-16: Agents must never run any `git` or `gh` command, including read-only ones, unless Arnab explicitly authorizes it.
+- 2026-12-20: Remove the six instructing firms. The only association shown is TMN Survey Group, an international strategic association that must be highlighted on the home and About pages. The client has given permission to use the TMN logo.
+- 2026-12-20: Remove the clients page and the Credentials page. Credentials merge into About (company items) and the surveyor profiles (personal items).
+- 2026-12-20: Use the client's wording exactly as written in their documents. Do not change any wording; only present it well.
+- 2026-12-20: The struck-through text in the client's Word documents means delete.
+- 2026-12-20: Remove the On/Off Hire, Maritime Registrar and IRS classification services. Ignore the client's "Clause 11" note on the privacy policy. Date both policies 20 December 2026.
+- 2026-12-20: The logo is white on a `#0B3C5D` blue background everywhere. The brand accent `#0B3C5D` replaces the old accent everywhere.
+- 2026-12-20: Crop the headshots to one 4:5 frame. Infer the TMN wording.
+- 2026-12-20: The whole header bar (top strip and main bar) uses the brand colour `#0B3C5D`.
+- 2026-12-20: The gap between the logo's wave and the letters it cuts through must be equal. Keep before and after screenshots of the work in `deliverables/`.
+- 2026-12-21: Do not show Ansarul Hoque's "Marine survey and consultancy: One year" line.
+- 2026-12-21: The four strength points replace the home page hero subtitle. Do not show them as a separate strip.
+- 2026-12-21: On the home page, Ports Covered sits directly below Our Services.
+- 2026-12-21: No eyebrow line in the home page hero. The header top strip reads "Chattogram · Matarbari · Mongla · Payra Ports" in place of "Chattogram, Bangladesh".
+- 2026-12-21: The four hero points are four separate cards. No "Bangladesh member of TMN Survey Group" link in the hero.
+- 2026-12-21: Make the home page TMN band more prominent, with the TMN logo shown without a background card.
+- 2026-12-21: Keep the home page hero text compact in height.
 
 ## Technical decisions
-- **Firm logos:** files come from each firm's own site. Only scale them in proportion or trim blank margins. Never recolour, redraw or crop the mark. The firm name is the image's alt text.
+- **TMN logo:** `src/assets/tmn-survey-group.png`, downloaded from tmn-surveys.com and unaltered. It is 387 px wide with a transparent background and dark text, so it sits directly on a light background, without a card, and never shows wider than 384 px. The TMN wording in `src/data/tmn.ts` uses only facts from TMN's own About page.
+- **Client documents:** sources live in `resources/Client-provided-document/` (Bio Draft 1 holds Zillur and Ansarul, Draft 2 holds Fasihur). Plain-text extraction drops strikethrough, so check `w:strike` in the document XML before using a file.
+- **Headshots:** sources in `resources/Headshots/`. The published WebP files in `src/assets/media/` are 4:5 crops with the eyes at the same height, at 72, 240 and 480 px wide.
+- **Logo wave gap:** in `public/logo.svg` the cut edges of the A and R next to the wave are exact offsets of the wave outline, 4.5 units away (viewBox units). If the wave changes, regenerate those edges at the same offset.
+- **Assignments:** photos and their headline, service slug and port live in `src/data/assignments.json`. Clicking a photo opens the full image.
 - **Ports chart:** the coastline in `Ports.constants.ts` comes from Natural Earth 1:10m data (public domain). If `bounds` change, regenerate the path with the same bounds, or the pins will no longer match the shore.
 - **Hero clips:** the last second of each clip crossfades into its first, so the loop has no visible cut. Files under `/media/` are cached for a year, so give a replacement a new name.
 - **Local server:** `scripts/static.mjs` supports byte ranges. Without them, Safari's engine does not play the MP4 hero clip.
@@ -67,3 +90,15 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-16: Removed firm names beside the logos, enlarged the logos, and used one column on phones.
 - 2026-12-16: Merged the malware guard from `main` into `new-design`. Made the `pre-push` hook executable. Added the Security and Locked sections.
 - 2026-12-16: With Arnab's approval, fixed the payload signature check on macOS, made scan errors fail, and limited branch deletion to real findings.
+- 2026-12-20: Applied the client's documents. New Standard Terms & Conditions of Business and Privacy Policy, both dated 20 December 2026. Removed the Payment & Refund and SOP pages and the old `scripts/policies.py` approval generator. Services follow Draft 3, with attendance, report and deliverable details. Surveyor profiles use the bio documents and new headshots.
+- 2026-12-20: Removed the instructing firms, `/clients/` and `/credentials/`, with redirects to `/about/`. Added the TMN Survey Group highlight (hero line, home band, About section, footer badge, `memberOf` in the structured data). Home strength figures replace the proof strip. Assignments became a data-driven gallery. Added the office landlines and the intrinsically safe camera. The header nav now shows Coverage where Credentials was.
+- 2026-12-20: Brand accent changed to `#0B3C5D`. One logo (`public/logo.svg`, white on brand blue) replaces `logo-blue.svg` and `logo-white.svg`. Favicons and app icons regenerated.
+- 2026-12-20: Main header bar now brand blue (`src/theme/header-brand.css`): white nav text, white Contact button. Exported the logo as PNG and JPEG (3000×675) to `deliverables/logo/`.
+- 2026-12-20: Equalised the gap around the logo's wave (it ranged from 2.7 to 11 units; it is now 4.5 throughout) and re-exported the logo files. Added labelled before/after full-page screenshots to `deliverables/screenshots/`.
+- 2026-12-21: Removed the "One year" survey experience line from Ansarul Hoque's card and profile. An empty `surveying` value in `src/data/principals.json` hides the line.
+- 2026-12-21: Moved the four strength points into the home page hero, in place of the subtitle. Removed the strip below the services, the old subtitle text and the `.proof` styles.
+- 2026-12-21: Moved Ports Covered on the home page from above the CTA band to directly below Our Services.
+- 2026-12-21: Removed the hero eyebrow and moved its port names into the header top strip.
+- 2026-12-21: Turned the four hero points into cards and removed the TMN link below them.
+- 2026-12-21: Home TMN band: larger logo, heading and text, a stronger background and a button for the TMN listing. The TMN logo has no card on the home and About pages.
+- 2026-12-21: Hero text is shorter: smaller heading, wider text column and tighter spacing, so the heading takes three lines on desktop and four on phones.

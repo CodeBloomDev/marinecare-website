@@ -49,10 +49,10 @@ export function Header() {
           <div className="wrap mast">
             <Link href="/">
               <Image
-                src="/logo-blue.svg"
+                src="/logo.svg"
                 alt={c.brand}
-                width={184}
-                height={34}
+                width={200}
+                height={45}
                 priority
               />
             </Link>

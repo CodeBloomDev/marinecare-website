@@ -1,0 +1,53 @@
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap) var(--wide);
+  margin: var(--gap) 0;
+}
+.facts dt {
+  color: var(--muted);
+  font-size: var(--tiny);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.facts dd {
+  margin: 0;
+  font-weight: 650;
+  color: var(--blue);
+}
+.profileCard .facts {
+  margin-bottom: 0;
+  font-size: var(--small);
+}
+.languages {
+  border-collapse: collapse;
+}
+.languages th,
+.languages td {
+  text-align: left;
+  padding: var(--unit) var(--wide) var(--unit) 0;
+  border-bottom: var(--rule);
+}
+.languages th {
+  font-weight: 600;
+}
+.person .button,
+.register + .button,
+.lines + .register {
+  margin-top: var(--wide);
+}
+.lines ul {
+  margin: var(--unit) 0 0;
+  color: var(--muted);
+}
+.photoLink {
+  display: block;
+}
+.cards figcaption strong {
+  display: block;
+  color: var(--ink);
+}
+.lines ul li {
+  border: 0;
+  padding: calc(var(--unit) / 2) 0;
+}

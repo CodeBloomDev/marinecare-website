@@ -20,19 +20,7 @@ html {
 .contactBar {
   display: none;
 }
-@media screen {
-  .placeholder {
-    color: #28240e;
-    background: #fff1ad;
-    border-radius: 0.15em;
-    padding-inline: 0.1em;
-  }
-}
 @media print {
-  .placeholder {
-    color: inherit;
-    background: transparent;
-  }
   .stickyHead {
     display: none;
   }

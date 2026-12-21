@@ -3,13 +3,17 @@
     "slug": "casualty-investigation",
     "title": "Casualty Investigation",
     "description": "Investigation of marine casualties, damage and repair costs.",
+    "meta": "Casualty investigation in Bangladesh: collision, grounding, pollution and machinery breakdown surveys with damage and repair cost assessment.",
     "scope": [
-      "Collision and contact damage, including speed and angle of blow, hull damage and repair cost assessment.",
-      "Groundings, including damage and repair cost.",
-      "Pollution, including control measures, clean-up and liaison with local authorities.",
-      "Damage to fixed and floating objects, including pre-existing damage, contributory negligence, delay, consequential losses, extent of damage and repair cost.",
-      "Full investigation of machinery breakdown."
+      "Collision and contact damage matters (speed, angle of blow, hull damage & repair cost assessment)",
+      "Groundings (damage & repair cost assessment)",
+      "Pollution incident investigation, control measures, clean-up & authority liaison",
+      "Damage to fixed and floating objects (pre-existing damage, contributory negligence, consequential loss)",
+      "Machinery breakdown investigation & root-cause analysis"
     ],
+    "attend": "Within 2 hours at berth and in 4 hours at Anchorage (daylight hours)",
+    "report": "Preliminary in 24h and final report in 72h after completion of survey.",
+    "receive": "Survey report, photographs and relevant documents/evidence/records.",
     "photo": {
       "file": "01-casualty-investigation.jpg",
       "key": "casualty-investigation",
@@ -20,13 +24,21 @@
     "slug": "risk-assessment",
     "title": "Risk Assessment — H&M, P&I & Transport Liability",
     "description": "Vessel condition surveys and risk assessments for marine insurers and charterers.",
+    "meta": "P&I and H&M risk assessment in Bangladesh: condition, JH 2013/007, pre-entry, pre-charter, pre-purchase and marine warranty surveys.",
     "scope": [
       "Loss Prevention & Risk Assessment for P&I Clubs and H&M Underwriters (vessel condition survey)",
+      "Joint Hull Committee JH 2013-007-A B & C Surveys",
       "Pre-Entry & Pre-Charter Condition Surveys",
       "Pre-Purchase Vessel Inspections",
-      "Marine Warranty Surveys",
-      "Joint Hull Committee surveys [CONFIRM: JH 2006/010 vs JH 2013/007]"
+      [
+        "Marine Warranty Surveys",
+        "Towage Approval",
+        "Barge Condition, Stowage & Lashing Surveys of Project Cargo"
+      ]
     ],
+    "attend": "Within 24 hours",
+    "report": "Preliminary in 24h and final report in 96h after completion of survey.",
+    "receive": "Survey report, photographs and relevant documents/evidence/records.",
     "photo": {
       "file": "02-risk-assessment.jpg",
       "key": "risk-assessment",
@@ -37,11 +49,15 @@
     "slug": "cargo-damage-loss-control",
     "title": "Cargo Damage Surveys & Loss Control",
     "description": "Cargo damage investigation, loss assessment and loss control.",
+    "meta": "Cargo damage surveyors in Bangladesh: dry bulk, bagged, liquid and container cargo claims, draft, ullage and tally surveys.",
     "scope": [
-      "Investigation into cargo damage for dry bulk, bagged, liquid and containerised cargo.",
-      "Cargo loss control by draft, ullage and tally surveys.",
-      "Mitigation of cargo loss."
+      "Dry bulk, bagged, liquid and containerized cargo damage investigation",
+      "Draft, ullage, and tally surveys for loss control",
+      "Mitigation of cargo loss and salvage coordination"
     ],
+    "attend": "Within 2 hours at berth and in 4 hours at Anchorage (daylight hours)",
+    "report": "Preliminary in 24h and final report in 72h after completion of survey.",
+    "receive": "Survey report, photographs and relevant documents/evidence/records.",
     "photo": {
       "file": "03-cargo-damage-loss-control.jpg",
       "key": "cargo-damage-loss-control",
@@ -52,15 +68,19 @@
     "slug": "marine-operations",
     "title": "Marine Operations Matters",
     "description": "Marine surveys and supervision for vessel and cargo operations.",
+    "meta": "Marine operations surveys in Bangladesh: bunker, outturn, hatch and hold, ultrasonic hatch cover testing, heavy lift, towage and pre-demolition.",
     "scope": [
-      "Bunker surveys and sampling.",
-      "Cargo outturn surveys.",
-      "Hatch and hold surveys for shippers and charterers.",
-      "Pre-loading, stowage and discharge supervision, including heavy lift operations.",
-      "Towage and lashing approvals.",
-      "Pre-demolition surveys.",
-      "On / Off Hire Condition Surveys [CONFIRM: whether this service is offered]"
+      "Bunker Surveys & Sampling (quantity and quality)",
+      "Cargo Outturn Surveys",
+      "Hatch/Hold Surveys for Shippers & Charterers",
+      "Ultrasonic testing of hatch covers",
+      "Pre-loading, stowage & discharge supervision including heavy lift operations",
+      "Towage & lashing approvals",
+      "Pre-demolition surveys (Chattogram ship-breaking yards)"
     ],
+    "attend": "Within 6 hours at berth and in 12 hours at Anchorage (daylight hours)",
+    "report": "Preliminary in 24h and final report in 72h after completion of survey.",
+    "receive": "Survey report, photographs and relevant documents/evidence/records.",
     "photo": {
       "file": "04-marine-operations.jpg",
       "key": "marine-operations",
@@ -71,10 +91,14 @@
     "slug": "regulatory-compliance",
     "title": "Regulatory Compliance",
     "description": "Liberia Flag State inspections and audits, and internal onboard audits.",
+    "meta": "Liberia Flag State (LISCR) safety inspections, ISM, ISPS and MLC audits, IHM surveys and internal onboard audits in Bangladesh.",
     "scope": [
-      "Liberia Flag State (LISCR) – Annual Safety Inspection (ASI), ISM, ISPS and MLC audits.",
+      "Liberia Flag State (LISCR) – Annual & Special Safety Inspection (ASI & SSI), ISM, ISPS and MLC Audits, IHM Surveys, Casualty Investigations",
       "Internal onboard audits for ship technical managers."
     ],
+    "attend": "Within 24 hours",
+    "report": "Within 96h after completion of survey.",
+    "receive": "Survey report, certificates issued, photographs and relevant documents/evidence/records.",
     "photo": {
       "file": "05-regulatory-compliance.jpg",
       "key": "regulatory-compliance",
@@ -85,6 +109,7 @@
     "slug": "isps-port-facility-compliance",
     "title": "ISPS Code Compliance for Port Facilities",
     "description": "Security assessments and plans for port facilities and coastal vessels in Bangladesh.",
+    "meta": "ISPS Code security assessments and security plans for Bangladesh coastal vessels, port facilities and ICDs.",
     "scope": [
       "Security assessment and preparation of a security plan for Bangladesh coastal vessels, all port facilities (terminals and installations) and port-related areas (ICD) of Bangladesh."
     ],

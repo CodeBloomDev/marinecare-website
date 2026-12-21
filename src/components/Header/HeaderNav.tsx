@@ -31,7 +31,7 @@ export function HeaderNav() {
           </DropdownPanel>
         </details>
       </HoverDropdown>
-      <NavLinks items={["services", "credentials"]} />
+      <NavLinks items={["services", "coverage"]} />
     </>
   );
 }

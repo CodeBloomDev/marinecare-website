@@ -1,12 +1,10 @@
 import { TerminalPhotos } from "../ServicePhotos/ServicePhotos";
-import { Placeholder } from "../Placeholder/Placeholder";
 import Link from "next/link";
 import { pages } from "@/data/pages";
 import { equipment, people } from "@/data/company";
 import { services } from "@/data/services";
 import { copy as c } from "@/data/copy";
 import { Action } from "../Links/Links";
-import { Firms } from "../Firms/Firms";
 import { Gallery } from "../Gallery/Gallery";
 import { Ports } from "../Ports/Ports";
 import { Services } from "../ServiceCards/ServiceCards";
@@ -23,8 +21,6 @@ function Content({ page }: { page: string }) {
   switch (page) {
     case "services":
       return <Services />;
-    case "clients":
-      return <Firms />;
     case "coverage":
       return (
         <>
@@ -37,8 +33,7 @@ function Content({ page }: { page: string }) {
         </>
       );
     case "about":
-    case "credentials":
-      return <Practice page={page} />;
+      return <Practice />;
     case "equipment":
       return (
         <dl className="register">
@@ -51,16 +46,7 @@ function Content({ page }: { page: string }) {
         </dl>
       );
     case "assignments":
-      return (
-        <>
-          <h2>{c.gallery}</h2>
-          <Gallery />
-          <h2>{c.caseTitle}</h2>
-          <p>
-            <Placeholder text={c.case} /> · {c.caseNote}
-          </p>
-        </>
-      );
+      return <Gallery />;
     default:
       return (
         <div className="formGrid">

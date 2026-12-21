@@ -43,6 +43,11 @@ export function Contacts() {
           <div>
             <h3>{c.office}</h3>
             <address>{office.address}</address>
+            {office.landlines.map((number) => (
+              <a key={number} href={phoneUrl(number)}>
+                {number}
+              </a>
+            ))}
           </div>
         </section>
       </div>

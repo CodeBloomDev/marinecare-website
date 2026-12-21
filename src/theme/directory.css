@@ -1,6 +1,5 @@
 .serviceGrid,
-.cards,
-.firmGrid {
+.cards {
   display: grid;
   gap: var(--gap);
 }
@@ -34,8 +33,7 @@
 .serviceGrid p {
   font-size: var(--small);
 }
-.cards,
-.firmGrid {
+.cards {
   grid-template-columns: repeat(3, 1fr);
 }
 .profileCard {
@@ -60,14 +58,9 @@
 .profileCard h3 {
   margin: 0.5rem 0;
 }
-.profileCard small,
-.firmGrid small {
+.profileCard small {
   color: var(--deep);
   font-size: 0.7rem;
-}
-.firmGrid > div {
-  padding: 1.4rem 0.5rem;
-  border-top: var(--rule);
 }
 .cards figure img {
   display: block;

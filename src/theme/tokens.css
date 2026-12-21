@@ -1,6 +1,7 @@
 :root {
-  --blue: #016aad;
-  --deep: #00578e;
+  /* Brand accent, confirmed by the client 2026-12-20. --deep is its darker hover shade. */
+  --blue: #0b3c5d;
+  --deep: #072a41;
   --ink: #212c30;
   --muted: #4e6068;
   --line: #cbd5d8;
@@ -8,12 +9,12 @@
   --paper: #fff;
   --dark: #222e32;
   --pale: #e5f0f4;
-  --header-utility: #082a55;
+  --header-utility: var(--blue);
   --reveal-height: 12rem;
   --contact-pill: #bee4fa;
   --contact-pill-hover: #e0f2fc;
   --header-highlight: #edf6fa;
-  --footer-bg: #082a55;
+  --footer-bg: var(--blue);
   --footer-rule: var(--hair) solid rgba(255, 255, 255, 0.24);
   --footText: #dbe5e8;
   --serif: Georgia, "Times New Roman", serif;
