@@ -12,7 +12,7 @@ export function Portrait({
   const srcSet = [
     [media[photo + "-72"], 72],
     [media[photo], 240],
-    [media[photo + "-600"], 600],
+    [media[photo + "-480"], 480],
   ]
     .map(([url, width]) => url + " " + width + "w")
     .join(", ");
@@ -20,14 +20,14 @@ export function Portrait({
     <picture>
       <source
         srcSet={srcSet}
-        sizes={compact ? "(max-width: 46rem) 70px, 100px" : "122px"}
+        sizes={compact ? "(max-width: 46rem) 70px, 96px" : "160px"}
       />
       {/* The static export supplies its own width candidates. */}
       <img
         src={media[photo]}
         alt={name}
-        width={compact ? 100 : 122}
-        height={compact ? 120 : 148}
+        width={compact ? 96 : 160}
+        height={compact ? 120 : 200}
         loading="lazy"
       />
     </picture>

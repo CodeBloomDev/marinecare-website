@@ -1,0 +1,50 @@
+.tmnBand {
+  border-block: var(--rule);
+}
+.tmnBand .wrap {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--wide) calc(var(--wide) * 2);
+  align-items: center;
+  padding-block: var(--section);
+}
+.tmnBand h2 {
+  font-size: var(--h2);
+  margin: var(--unit) 0 var(--gap);
+}
+.tmnBand p {
+  max-width: var(--content-measure);
+  margin: 0;
+  font-size: var(--medium);
+}
+.tmnBand .eyebrow {
+  font-size: var(--small);
+}
+.tmnBand .button {
+  margin-top: var(--wide);
+}
+.tmnLogo {
+  display: block;
+  width: 15rem;
+  height: auto;
+}
+.tmnBand .tmnLogo {
+  width: clamp(15rem, 28vw, 24rem);
+}
+.tmnAbout {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--wide);
+  align-items: start;
+  margin-top: var(--section);
+  scroll-margin-top: 8rem;
+}
+.tmnAbout h2 {
+  margin-top: 0;
+}
+@media (max-width: 46rem) {
+  .tmnBand .wrap,
+  .tmnAbout {
+    grid-template-columns: 1fr;
+  }
+}

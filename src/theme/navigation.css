@@ -15,8 +15,7 @@
 .button,
 .textLink,
 .sectionHead,
-.eyebrow,
-.proof .wrap {
+.eyebrow {
   display: flex;
   align-items: center;
 }

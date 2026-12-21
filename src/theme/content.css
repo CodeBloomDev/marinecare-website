@@ -35,6 +35,7 @@
   border-bottom: var(--rule);
 }
 .register dt {
+  color: var(--blue);
   font-weight: 650;
 }
 .register dd {

@@ -1,25 +1,16 @@
 # Items for Marinecare to confirm
 
+Updated 2026-12-20. Every `[CONFIRM: …]` note in the site has been answered and removed.
+
 | Item to confirm | Where it appears |
 | --- | --- |
-| [CONFIRM: policy date] | /terms/, /privacy/, /payment-refund/, /standard-operating-procedures/ |
-| [CONFIRM: MARINECARE Consultants Bangladesh Limited (MCB)] | /terms/ · clause 6 |
-| [CONFIRM: liability cap — Clause 5(b) says 5x fee max US$10,000 vs Clause 6(b) 1x fee] | /terms/ · clause 7 |
-| [CONFIRM: sub-contractor liability — Clause 5(b) disclaims when reporting directly vs Clause 8 MCB remains fully liable] | /terms/ · clause 7 |
-| [CONFIRM: 12-month time bar start — Clause 5(b) completion of Services vs Clause 9 Report submission date] | /terms/ · clause 7 |
-| [CONFIRM: hosting provider] | /privacy/ · clause 5 |
-| [CONFIRM: retention period] | /privacy/ · clause 7 |
-| [CONFIRM: analytics tool, if any] | /privacy/ · clause 9 |
-| [CONFIRM: payment currency] | /payment-refund/ · clause 4 |
-| [CONFIRM: advance payment terms] | /payment-refund/ · clause 4 |
-| [CONFIRM: refund eligibility, timing and method] | /payment-refund/ · clause 4 |
-| [CONFIRM: Standard Operating Procedures content] | /standard-operating-procedures/ · clause 1 |
-| [CONFIRM: policy approval] | /privacy/ |
-| [CONFIRM: active status] | /surveyors/zillur-r-bhuiyan/ · NAMS-Global |
-| [CONFIRM: exact body name] | /surveyors/mohammed-ansarul-hoque/ · professional membership |
-| [CONFIRM: JH 2006/010 vs JH 2013/007] | /services/risk-assessment/ |
-| [CONFIRM: whether this service is offered] | /services/marine-operations/ · On / Off Hire Condition Surveys |
-| [CONFIRM: assignment case summary] | /assignments/ |
-| [CONFIRM: equipment and assignment content] | /equipment/, /assignments/ |
-| [CONFIRM: client confidentiality and IP approval] | /clients/ · names and logos of future clients. Instructing firm logos were approved on 2026-12-16. |
-| [CONFIRM: approved testimonials and case studies] | Awaiting client content |
+| Assignment photos, each with headline, service and port (no vessel names, IMO numbers or client marks) | `/coverage/#assignments`, home "From the field" · data in `src/data/assignments.json` |
+| Headlines and services for the three existing assignment photos, written by us from their captions | `src/data/assignments.json` |
+| Home page strength figures: since 2007, 37 years, Master Mariners, TMN member | Home page hero · `strengths` in `src/data/copy.ts` |
+| TMN logo, redrawn by us as a vector: TMN's approval, or their official vector file | `src/assets/tmn-survey-group.svg` |
+| TMN wording, written by us from TMN's About page | Home TMN band, `/about/#tmn` · `src/data/tmn.ts` |
+| Equipment use line for "Intrinsically safe camera", written by us | `/services/#equipment` · `src/data/equipment.json` |
+| Equipment photos: get permission for the Cygnus, toolboxbd and Daraz product photos, or replace them with photos of Marinecare's own equipment. The hydrometer and two camera photos are free images | `/services/#equipment` · `src/data/equipment.json` |
+| Port descriptions, written by us from public facts | Home and `/coverage/` maps · `src/data/ports.ts` |
+| TMN approval to show its compass with the name in our own type, in place of the full logo | Footer · `src/assets/tmn-compass.svg` |
+| Closing call-to-action wording, written by us | All pages except the policies · `src/data/cta.ts` |

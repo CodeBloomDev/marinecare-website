@@ -1,15 +1,20 @@
-import { Placeholder } from "../Placeholder/Placeholder";
 import { copy as c } from "@/data/copy";
 import { policies } from "@/data/pages";
+// JSON imports widen tuples, so the clause shape is restated here.
+type Document = {
+  title: string;
+  intro: string[];
+  clauses: [string, string[]][];
+};
 export function Policy({ page }: { page: keyof typeof policies }) {
-  const p = policies[page];
+  const p = policies[page] as Document;
   return (
     <article className="wrap section policy">
-      <p className="eyebrow">{c.draft}</p>
       <h1>{p.title}</h1>
-      <p>
-        <Placeholder text={c.date} />
-      </p>
+      <p>{c.date}</p>
+      {p.intro.map((text) => (
+        <p key={text}>{text}</p>
+      ))}
       <div className="policyGrid">
         <nav aria-label={c.contents}>
           <h2>{c.contents}</h2>
@@ -27,9 +32,9 @@ export function Policy({ page }: { page: keyof typeof policies }) {
               <h2>
                 {i + 1}. {title}
               </h2>
-              <p>
-                <Placeholder text={body} />
-              </p>
+              {body.map((text) => (
+                <p key={text}>{text}</p>
+              ))}
             </section>
           ))}
         </div>

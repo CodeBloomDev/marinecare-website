@@ -1,0 +1,52 @@
+/* 404 page: the ports coastline with "404" afloat in the bay. The 0 is a lifebuoy. */
+.notFound h1 {
+  font-size: clamp(2.8rem, 5vw, 5rem);
+}
+.notFound .lead {
+  margin-top: var(--gap);
+}
+.notFound .portChart {
+  margin-top: var(--wide);
+}
+.lostMark {
+  position: absolute;
+  left: 57%;
+  top: 44%;
+  display: flex;
+  align-items: center;
+  color: var(--blue);
+  font: 12cqw/1 var(--serif);
+}
+.lostMark svg {
+  width: 0.72em;
+  height: 0.72em;
+  /* Georgia's 4 hangs below the line, so the ring drops to match. */
+  margin: 0.24em 0.06em 0;
+  stroke-width: 1.6;
+}
+/* Phones: zoom in on the bay. */
+@media (max-width: 46rem) {
+  .notFound .portChart {
+    overflow: hidden;
+    mask: linear-gradient(90deg, transparent, #000 12%);
+  }
+  .notFound .portChart > svg {
+    width: 200%;
+    margin-left: -98%;
+  }
+  .lostMark {
+    left: 20%;
+    font-size: 23cqw;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lostMark svg {
+    animation: bob 4s ease-in-out infinite;
+  }
+}
+@keyframes bob {
+  50% {
+    translate: 0 -6%;
+    rotate: 14deg;
+  }
+}

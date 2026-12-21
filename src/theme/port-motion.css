@@ -1,0 +1,37 @@
+/* Hover cue and card expansion. */
+@media (prefers-reduced-motion: no-preference) {
+  .portChart details:not([open]) summary:is(:hover, :focus-visible) {
+    .portIcon {
+      animation: portPulse 1.2s ease-out infinite;
+    }
+    .portMore {
+      animation: portNudge 0.8s ease-in-out infinite;
+    }
+  }
+  .portMore {
+    transition: rotate 0.25s;
+  }
+  .portChart details::details-content {
+    height: 0;
+    overflow: clip;
+    transition:
+      height 0.3s ease,
+      content-visibility 0.3s allow-discrete;
+  }
+  .portChart [open]::details-content {
+    height: auto;
+  }
+}
+@keyframes portPulse {
+  from {
+    box-shadow: 0 0 0 0 rgba(11, 60, 93, 0.5);
+  }
+  to {
+    box-shadow: 0 0 0 0.9rem rgba(11, 60, 93, 0);
+  }
+}
+@keyframes portNudge {
+  50% {
+    translate: 0 0.25rem;
+  }
+}

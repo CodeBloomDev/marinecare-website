@@ -35,7 +35,7 @@
     },
     {
       "source": "/refund",
-      "destination": "/payment-refund/",
+      "destination": "/terms/",
       "statusCode": 301
     },
     {
@@ -55,7 +55,7 @@
     },
     {
       "source": "/content/equipment",
-      "destination": "/equipment/",
+      "destination": "/services/#equipment",
       "statusCode": 301
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "source": "/content/clientele",
-      "destination": "/clients/",
+      "destination": "/about/#tmn",
       "statusCode": 301
     },
     {
@@ -75,12 +75,42 @@
     },
     {
       "source": "/what_we_do",
-      "destination": "/assignments/",
+      "destination": "/coverage/#assignments",
       "statusCode": 301
     },
     {
       "source": "/content/:id(\\d+(?:-\\d+)?)",
-      "destination": "/assignments/",
+      "destination": "/coverage/#assignments",
+      "statusCode": 301
+    },
+    {
+      "source": "/payment-refund",
+      "destination": "/terms/",
+      "statusCode": 301
+    },
+    {
+      "source": "/standard-operating-procedures",
+      "destination": "/terms/",
+      "statusCode": 301
+    },
+    {
+      "source": "/credentials",
+      "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/equipment",
+      "destination": "/services/#equipment",
+      "statusCode": 301
+    },
+    {
+      "source": "/assignments",
+      "destination": "/coverage/#assignments",
+      "statusCode": 301
+    },
+    {
+      "source": "/clients",
+      "destination": "/about/#tmn",
       "statusCode": 301
     }
   ],
@@ -88,12 +118,18 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
         {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
         },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
       ]
     },
     {

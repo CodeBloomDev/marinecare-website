@@ -36,16 +36,18 @@ export function SectionHead({
   title,
   to,
   label,
+  hash = "",
 }: {
   title: string;
   to?: string;
+  hash?: string;
   label?: string;
 }) {
   return (
     <div className="sectionHead">
       <h2>{title}</h2>
       {to && (
-        <Link className="textLink" href={href(to)}>
+        <Link className="textLink" href={href(to) + hash}>
           {label}
           <ArrowRight aria-hidden />
         </Link>

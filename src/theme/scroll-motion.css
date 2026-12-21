@@ -1,0 +1,35 @@
+/* Scrolling: smooth in-page links, and depth in the home page hero.
+   Items rising into view are handled by components/Reveal. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+  @supports (animation-timeline: view()) {
+    .hero {
+      overflow: clip;
+      view-timeline: --hero;
+    }
+    .heroBackdrop,
+    .heroClip,
+    .heroCopy {
+      animation: heroDrift linear both;
+      animation-timeline: --hero;
+      animation-range: exit 0% exit 100%;
+    }
+    .heroCopy {
+      animation-name: heroFade;
+      animation-range: exit 35% exit 100%;
+    }
+  }
+}
+@keyframes heroDrift {
+  to {
+    translate: 0 22%;
+  }
+}
+@keyframes heroFade {
+  to {
+    opacity: 0;
+    translate: 0 4rem;
+  }
+}

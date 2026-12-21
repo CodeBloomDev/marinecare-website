@@ -7,23 +7,31 @@ import "@/theme/navigation.css";
 import "@/theme/hero.css";
 import "@/theme/footer.css";
 import "@/theme/directory.css";
-import "@/theme/firms.css";
 import "@/theme/ports.css";
 import "@/theme/port-labels.css";
+import "@/theme/port-motion.css";
+import "@/theme/port-small.css";
 import "@/theme/service-photos.css";
 import "@/theme/content.css";
 import "@/theme/forms.css";
 import "@/theme/office-contacts.css";
 import "@/theme/policy.css";
+import "@/theme/profile.css";
+import "@/theme/service-page.css";
+import "@/theme/tmn.css";
 import "@/theme/tablet.css";
 import "@/theme/mobile.css";
+import "@/theme/not-found.css";
+import "@/theme/scroll-motion.css";
 import "@/theme/print.css";
 import { ContactBar } from "@/components/ContactBar/ContactBar";
+import { Reveal } from "@/components/Reveal/Reveal";
 import { social } from "@/data/social";
 import { pages } from "@/data/pages";
 import "@/theme/contact-controls.css";
 import "@/theme/header-refinement.css";
-export const viewport = { themeColor: "#016aad" };
+import "@/theme/header-brand.css";
+export const viewport = { themeColor: "#0b3c5d" };
 export const metadata: Metadata = {
   metadataBase: new URL(office.url),
   ...social(pages.home[0] + " | MARINECARE", pages.home[1], "/"),
@@ -38,12 +46,13 @@ export const metadata: Metadata = {
 };
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-GB">
+    <html lang="en-GB" data-scroll-behavior="smooth">
       <body>
         <Header />
         <main id="main">{children}</main>
         <Footer />
         <ContactBar />
+        <Reveal />
       </body>
     </html>
   );

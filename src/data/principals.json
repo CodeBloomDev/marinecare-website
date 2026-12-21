@@ -1,86 +1,116 @@
 [
   {
     "slug": "zillur-r-bhuiyan",
-    "photo": "bhuiyan",
+    "photo": "zillur",
     "name": "Capt. Zillur Rahman Bhuiyan",
     "role": "Managing Director & Principal Consultant",
     "phone": "+880 1922 666111",
     "qualification": "Master Mariner (UK)",
-    "bio": "13 years at sea, including 3 in command. 37 years in marine surveying since 1989, including 7+ in Dubai, 2+ in Singapore and 28 in Bangladesh.",
+    "atSea": "13 years at sea with 3 years' command",
+    "surveying": "37 years",
+    "bio": [
+      "A Master Mariner with 3 years of command experience, bringing over 37 years of international marine surveying and consultancy expertise across Dubai, Singapore, and Bangladesh since 1989. He holds a Postgraduate Diploma in Maritime Safety and Security (World Maritime University, Sweden) and a Diploma in Marine Surveying (IIMS/North West Kent College, UK). A NAMS-Global Certified Marine Surveyor, Liberia Flag State Inspector, RSO consultant, and ISM/ISPS/MLC Lead Auditor, he specializes in P&I and H&M casualty and claim investigations, JH 2013/007 A, B & C risk assessments, H&M and cargo claim investigation and loss assessment, port facility security assessment, and maritime and regulatory compliance."
+    ],
     "credentials": [
-      "DipMS (IIMS & North West Kent College, UK)",
+      "Master Mariner (UK)",
+      "Diploma in Marine Surveying [IIMS & North West Kent College (UK)]",
       "Postgraduate Diploma in Maritime Safety and Security (World Maritime University, Sweden)",
       "ISM, ISPS & MLC Lead Auditor",
-      "QMS ISO 9001-2015 Internal Auditor (individual credential)",
+      "QMS ISO 9001-2015 Internal Auditor",
       "Liberia Flag State Inspector",
-      "Certified Marine Surveyor, NAMS-Global, USA [CONFIRM: active status]",
-      "RSO consultant (Department of Shipping, Bangladesh)"
+      "Certified Marine Surveyor, NAMS-Global, USA.",
+      "Recognized Security Organization (RSO) consultant (Department of Shipping, Bangladesh)"
     ],
-    "scope": [
-      "P&I and H&M casualty investigation",
-      "JH 2013/007 A, B & C risk assessment",
-      "H&M and cargo claim investigation and loss assessment",
-      "Port facility security assessment and compliance",
-      "Maritime and regulatory compliance"
+    "experience": [
+      "Command experience – 3 years",
+      "Marine surveying & consultancy since 1989- 7+ years in Dubai, 2+ years in Singapore and 28 years in Bangladesh",
+      "Specializes in – P&I and H&M casualty investigation, JH 2013/007 A B & C risk assessment, H&M and cargo claim investigation and loss assessment, port facility security assessment and compliance and maritime and regulatory compliance."
     ],
     "memberships": [
-      "Fellow – The Nautical Institute (UK)",
-      "Fellow – IIMS (UK)",
-      "Chartered Master Mariner (HCMM, UK)"
+      "Fellow – The Nautical Institute, UK",
+      "Fellow – IIMS, UK",
+      "Chartered Master Mariner - Honourable Company of Master Mariners, U.K."
     ],
-    "countries": "UAE (Dubai) and Singapore (resident). Bahrain, Iran, Yemen, Sudan, Eritrea, Turkey, Myanmar, Thailand, Indonesia, Hong Kong and China (job basis).",
-    "languages": "Bengali, English, Hindi, Urdu"
+    "countries": [
+      "In U.A.E. (Dubai) & Singapore as a resident.",
+      "In Bahrain, Iran, Yemen, Sudan, Eritrea, Turkey, Myanmar, Thailand, Indonesia, Hong Kong & China on a job basis."
+    ],
+    "languages": [
+      ["Bengali", "Excellent"],
+      ["English", "Excellent"],
+      ["Hindi", "Good"],
+      ["Urdu", "Good"]
+    ]
   },
   {
     "slug": "fasihur-rahman",
-    "photo": "rahman",
+    "photo": "fasihur",
     "name": "Capt. M.A. Fasihur Rahman",
     "role": "Chairman and Principal Surveyor",
-    "phone": "+880 1714 136110",
+    "phone": "+88 01714 136 110",
     "qualification": "Master Mariner (Class-I)",
-    "bio": "19 years at sea, including 4 in command. 19 years in surveying since 2007.",
+    "atSea": "19 years at sea with 4 years' command",
+    "surveying": "19 years",
+    "bio": [
+      "Fasihur Rahman is a Master Mariner and has over nineteen years’ experience of working on-board ocean-going ships including four years command experience.",
+      "He has been actively engaged in marine surveying and consultancy and currently serves as the Director and Chairman of Marinecare Consultants Bangladesh Limited.",
+      "He is widely respected as one of Bangladesh's leading marine surveyors and holds a Diploma with Honours in Marine Surveying from the International Institute of Marine Surveying (IIMS), United Kingdom.",
+      "Captain Fasihur is an Associate Fellow of The Nautical Institute (AFNI), UK, and has previously served as Chairman of both The Nautical Institute Bangladesh and its Chattogram Branch."
+    ],
     "credentials": [
-      "DipMS with Honours (IIMS, UK)",
+      "Master Mariner (Class-I)",
+      "Diploma in Marine Surveying [IIMS (UK)]",
       "ISM, ISPS & MLC Lead Auditor",
       "Liberia Flag State Auditor",
-      "Certified Marine Surveyor (Department of Shipping, Bangladesh)"
+      "Certified Marine Surveyor, (Department of Shipping, Bangladesh)"
     ],
-    "scope": [
-      "P&I and H&M loss prevention and risk assessment surveys",
-      "Pre-purchase condition surveys",
-      "Collision damage",
-      "Hull and cargo damage",
-      "Investigation into cargo and hull claims and disputes",
-      "Warranty surveys"
+    "experience": [
+      "Command experience – 4 years",
+      "Marine surveying & consultancy since 2007",
+      "Specializes in –P&I and H&M Loss Prevention & Risk Assessment Surveys, vessel Pre-Purchase Condition Surveys, Collision Damage, Hull & Cargo Damage, Investigation into Cargo and Hull Claims/Disputes, and Warranty Surveys. Capt. Rahman is also Flag State Auditor of the prestigious Liberian Flag."
     ],
     "memberships": [
-      "Associate Fellow – The Nautical Institute (AFNI, former Chairman NI Bangladesh & Chattogram Branch)",
-      "Member – IIMS (UK)",
-      "Vice President – MSAB"
+      "Associated Fellow – The Nautical Institute, UK",
+      "Member – IIMS, UK",
+      "Vice President- Marine Surveyors Association, Bangladesh"
     ],
-    "countries": "Bangladesh. China and Thailand (job basis).",
-    "languages": "Bengali, English, Hindi, Urdu"
+    "countries": ["Bangladesh: and China & Thailand on job basis"],
+    "languages": [
+      ["Bengali", "Excellent"],
+      ["English", "Excellent"],
+      ["Hindi", "Good"],
+      ["Urdu", "Good"]
+    ]
   },
   {
     "slug": "mohammed-ansarul-hoque",
-    "photo": "hoque",
+    "photo": "ansarul",
     "name": "Engr. Mohammed Ansarul Hoque",
     "role": "Director and Engineering Surveyor",
     "phone": "+880 1717 587401",
-    "qualification": "Class Marine Engineer Officer (Motorship, MPA Singapore)",
-    "bio": "10 years at sea, including 2+ as Chief Engineer. 10 years as Head of Technical Management in ship-owning and ship management. 7+ years as Project Director and Director of Production in Bangladesh shipbuilding. 1 year in marine surveying.",
+    "qualification": "Class Marine Engineer Officer (Motorship) – MPA Singapore",
+    "atSea": "10 years at sea with 2+ years as Chief Engineer.",
+    "surveying": "",
+    "bio": [
+      "A Class Marine Engineer Officer (Motorship – MPA Singapore) and Chartered Marine Engineer (CEng, UK Engineering Council; CMarEng) holding an Executive MBA in Marine Management. With over 2 years of sea-going experience as Chief Engineer, he brings 10 years as Head of Technical Management in ship-owning and ship-management companies, alongside 7+ years as Project Director and Director of Production in Bangladesh’s shipbuilding industry. Certified as a Ship Surveyor (Department of Shipping, Bangladesh), Designated Person Ashore (DPA), and ISM Auditor, he offers comprehensive expertise across marine engineering, vessel technical operations, shipbuilding production, and statutory regulatory compliance."
+    ],
     "credentials": [
+      "Class Marine Engineer Officer (Motorship) – MPA Singapore",
       "Executive MBA (Marine Management)",
-      "Chartered Engineer (CEng, UK Engineering Council)",
-      "CMarEng",
-      "Certified DPA & ISM Auditor",
-      "Ship Surveyor (Department of Shipping, Bangladesh)"
+      "Chartered Engineer (CEng) – UK Engineering Council",
+      "Chartered Marine Engineer (CMarEng)",
+      "Certified Designated Person Ashore (DPA) & ISM Auditor",
+      "Certificate for Ship Surveyor issued by the Department of Shipping, Bangladesh"
     ],
-    "scope": [],
+    "experience": [
+      "Chief Engineer onboard experience 2+ years",
+      "Head of technical management in ship owning and ship management companies 10* years",
+      "Project Director and Director of Production in the shipbuilding industry of Bangladesh 7+ years"
+    ],
     "memberships": [
-      "Fellow of the Institute of Marine Engineering and Technology, UK [CONFIRM: exact body name]"
+      "Fellow of the Institute of Marine Engineering and Technology, UK."
     ],
-    "countries": "Bangladesh",
-    "languages": "English, Bengali, Hindi"
+    "countries": ["Bangladesh"],
+    "languages": [["English, Bengali and Hindi."]]
   }
 ]

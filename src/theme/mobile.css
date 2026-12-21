@@ -1,4 +1,7 @@
 @media (max-width: 46rem) {
+  .hero h1 {
+    font-size: clamp(2rem, 10vw, 3.3rem);
+  }
   .cards,
   .policyGrid,
   .formGrid {
@@ -26,14 +29,6 @@
     font-size: 0.78rem;
     padding: 0.6rem;
   }
-  .proof .wrap {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-  }
-  .proof .eyebrow {
-    grid-column: 1/-1;
-    max-width: none;
-  }
   .sectionHead {
     align-items: start;
     flex-direction: column;
@@ -47,13 +42,12 @@
   .profileCard img {
     margin: 0;
     width: 4.4rem;
-    height: 5.4rem;
+    height: 5.5rem;
   }
   .person {
     grid-template-columns: 1fr;
   }
   .serviceGrid,
-  .firmGrid,
   .footgrid,
   .formFields {
     grid-template-columns: 1fr;
@@ -67,8 +61,5 @@
   .profileCard {
     align-items: flex-start;
     flex-direction: column;
-  }
-  .hero h1 {
-    font-size: clamp(2.5rem, 13vw, 3rem);
   }
 }

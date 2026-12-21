@@ -1,0 +1,23 @@
+[
+  {
+    "photo": "lift",
+    "headline": "Heavy lift operation",
+    "alt": "A shipboard crane lifts a blue-wrapped piece of cargo.",
+    "service": "marine-operations",
+    "port": ""
+  },
+  {
+    "photo": "hull",
+    "headline": "Hull damage survey",
+    "alt": "View from the water of damage to a vessel’s hull.",
+    "service": "casualty-investigation",
+    "port": ""
+  },
+  {
+    "photo": "hold",
+    "headline": "Cargo hold inspection",
+    "alt": "Standing water inside a cargo hold.",
+    "service": "cargo-damage-loss-control",
+    "port": ""
+  }
+]
