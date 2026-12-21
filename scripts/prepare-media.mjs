@@ -3,7 +3,7 @@ import { access, copyFile, mkdir, stat } from "node:fs/promises";
 import { createRequire } from "node:module";
 import { join } from "node:path";
 import services from "../src/data/services.json" with { type: "json" };
-import secondary from "../src/data/terminal-photos.json" with { type: "json" };
+import equipment from "../src/data/equipment.json" with { type: "json" };
 
 const require = createRequire(import.meta.url);
 const heroFiles = [
@@ -46,7 +46,7 @@ async function prepareHero() {
 
 async function preparePhotos() {
   const destination = "public/media/services";
-  const photos = [...services.map(({ photo }) => photo), ...secondary];
+  const photos = [...services.map(({ photo }) => photo), ...equipment];
   const available = await Promise.all(
     photos.map(({ file }) => present(join("resources/Photos", file))),
   );

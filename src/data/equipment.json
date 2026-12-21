@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Cygnus Hatchsure",
+    "use": "Ultrasonic testing of hatch cover weather-tightness.",
+    "file": "07-equipment-hatchsure.jpg",
+    "key": "equipment-hatchsure",
+    "alt": "Cygnus Hatchsure receiver and transmitter, and the detector in use on a hatch cover"
+  },
+  {
+    "name": "Hydrometers",
+    "use": "Water density readings for draft surveys and liquid cargo measurements.",
+    "file": "07-equipment-hydrometer-case.jpg",
+    "key": "equipment-hydrometer-case",
+    "alt": "A cased set of glass hydrometers with printed scales"
+  },
+  {
+    "name": "Digital and analogue thermometers",
+    "use": "Temperature readings during cargo inspections.",
+    "file": "07-equipment-temperature-probe.jpg",
+    "key": "equipment-temperature-probe",
+    "alt": "A digital temperature and humidity meter with a wired probe"
+  },
+  {
+    "name": "Portable weighing scales",
+    "use": "On-site weight checks.",
+    "file": "07-equipment-scale-ts500.jpg",
+    "key": "equipment-scale-ts500",
+    "alt": "A portable digital weighing scale with a lit display"
+  },
+  {
+    "name": "Camera, video and audio equipment",
+    "use": "A visual and spoken record of conditions at attendance.",
+    "file": "07-equipment-camera.jpg",
+    "key": "equipment-camera",
+    "alt": "Hands holding a digital camera"
+  },
+  {
+    "name": "Intrinsically safe camera",
+    "use": "Photographs in hazardous areas, such as tanker decks and cargo spaces.",
+    "file": "07-equipment-tanker-deck.jpg",
+    "key": "equipment-tanker-deck",
+    "alt": "Pipelines along the deck of a tanker"
+  }
+]

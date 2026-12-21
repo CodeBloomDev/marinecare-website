@@ -2,7 +2,6 @@ import { Fragment } from "react";
 import type { people } from "@/data/company";
 import { copy as c } from "@/data/copy";
 import { phoneUrl } from "@/data/office";
-import { Action } from "../Links/Links";
 import { Portrait } from "../Portrait/Portrait";
 import { Facts } from "./Facts";
 
@@ -52,7 +51,6 @@ export function SurveyorDetail({ person }: { person: Person }) {
         ) : (
           <p>{person.languages.flat().join(" ")}</p>
         )}
-        <Action />
       </div>
     </div>
   );

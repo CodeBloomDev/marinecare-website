@@ -1,6 +1,7 @@
 .portChart {
   --coast: 1.4;
   position: relative;
+  container-type: inline-size;
 }
 .portChart > svg {
   display: block;
@@ -56,17 +57,11 @@
   padding: 0;
   list-style: none;
 }
+/* Each item is a zero-size point on its port. The icon centres on it. */
 .portChart li {
   position: absolute;
+  display: grid;
+  justify-content: end;
   width: 0;
   height: 0;
-  font: clamp(0.95rem, 2vw, 1.5rem) / 1.1 var(--serif);
-}
-.portChart li::before {
-  content: "";
-  position: absolute;
-  inset: -0.35rem;
-  border: 2px solid var(--paper);
-  border-radius: 50%;
-  background: var(--blue);
 }

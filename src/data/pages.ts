@@ -13,20 +13,12 @@ export const pages: Record<string, [string, string]> = {
     "Based in Chattogram since 2007, Marinecare provides independent marine surveys and consultancy. Led by two Master Mariners and a former Chief Engineer, we investigate casualties, survey vessel condition, assess cargo damage and conduct regulatory audits in Chattogram, Matarbari, Mongla and Payra. We serve marine insurers, P&I correspondents, brokers, shipowners, charterers, cargo interests and port authorities.",
   ],
   services: [
-    "Survey services",
+    "Our services",
     "Choose the survey or investigation that fits your instruction.",
-  ],
-  assignments: [
-    "Selected assignments",
-    "Photographs from Marinecare’s assignment archive.",
   ],
   coverage: [
     "Port coverage",
     "Our Chattogram office coordinates attendance at four ports in Bangladesh.",
-  ],
-  equipment: [
-    "Survey equipment",
-    "Field equipment used to record vessel and cargo condition.",
   ],
   contact: [
     "Contact us",

@@ -6,6 +6,7 @@ import {
 } from "../src/components/Ports/Ports.constants.ts";
 import { chartPosition } from "../src/components/Ports/Ports.utils.ts";
 import { office } from "../src/data/office.ts";
+import { portDetails, portMaps } from "../src/data/ports.ts";
 
 test("every port sits on the chart, in west-to-east order", () => {
   const left = (name) =>
@@ -19,4 +20,12 @@ test("every port sits on the chart, in west-to-east order", () => {
     office.ports.toSorted((a, b) => left(a) - left(b)),
     ["Mongla", "Payra", "Chattogram", "Matarbari"],
   );
+});
+
+test("every port has a map link and a description of 200 characters at most", () => {
+  for (const name of office.ports) {
+    const { length } = portDetails[name] ?? "";
+    assert.ok(length > 0 && length <= 200, name);
+    assert.match(portMaps[name] ?? "", /^https:\/\/maps\.app\.goo\.gl\//);
+  }
 });

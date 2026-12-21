@@ -55,7 +55,7 @@
     },
     {
       "source": "/content/equipment",
-      "destination": "/equipment/",
+      "destination": "/services/#equipment",
       "statusCode": 301
     },
     {
@@ -75,12 +75,12 @@
     },
     {
       "source": "/what_we_do",
-      "destination": "/assignments/",
+      "destination": "/coverage/#assignments",
       "statusCode": 301
     },
     {
       "source": "/content/:id(\\d+(?:-\\d+)?)",
-      "destination": "/assignments/",
+      "destination": "/coverage/#assignments",
       "statusCode": 301
     },
     {
@@ -96,6 +96,16 @@
     {
       "source": "/credentials",
       "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/equipment",
+      "destination": "/services/#equipment",
+      "statusCode": 301
+    },
+    {
+      "source": "/assignments",
+      "destination": "/coverage/#assignments",
       "statusCode": 301
     },
     {

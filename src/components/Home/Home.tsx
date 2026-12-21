@@ -2,6 +2,7 @@ import { heroMedia } from "@/data/hero";
 import { publishedMedia } from "@/data/media";
 import { HeroBackdrop } from "../HeroBackdrop/HeroBackdrop";
 import { ArrowDownRight } from "lucide-react";
+import { CtaBand } from "../CtaBand/CtaBand";
 import { TmnBand } from "../TmnBand/TmnBand";
 import { Strengths } from "../Strengths/Strengths";
 import { copy as c, navLabels } from "@/data/copy";
@@ -63,16 +64,16 @@ export function Home() {
       </section>
       <section className="tint">
         <div className="wrap section">
-          <SectionHead title={c.work} to="assignments" label={c.allWork} />
+          <SectionHead
+            title={c.work}
+            to="coverage"
+            hash="#assignments"
+            label={c.allWork}
+          />
           <Gallery />
         </div>
       </section>
-      <div className="band">
-        <div className="wrap section">
-          <h2>{c.networks}</h2>
-          <Action />
-        </div>
-      </div>
+      <CtaBand page="home" />
     </>
   );
 }

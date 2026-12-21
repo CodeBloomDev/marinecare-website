@@ -22,16 +22,7 @@ export function Footer() {
         </div>
         <nav className="footerNav" aria-label={c.quickLinks}>
           <strong>{c.quickLinks}</strong>
-          <NavLinks
-            items={[
-              "about",
-              "services",
-              "assignments",
-              "coverage",
-              "equipment",
-              "contact",
-            ]}
-          />
+          <NavLinks items={["about", "services", "coverage", "contact"]} />
         </nav>
         <section aria-labelledby="footer-contact">
           <strong id="footer-contact">{c.contactUs}</strong>

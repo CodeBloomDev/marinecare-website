@@ -25,6 +25,7 @@ small {
   font-size: clamp(3.3rem, 5vw, 4.5rem);
   line-height: 0.99;
   text-wrap: balance;
+  white-space: pre-line;
   margin-block: var(--unit) var(--gap);
 }
 .hero h1 em {

@@ -71,13 +71,27 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-21: Keep the home page hero text compact in height.
 - 2026-12-21: Render the TMN logo as a high-resolution vector without losing its brand look.
 - 2026-12-21: Show the TMN logo stacked, with the compass on top and the text below.
+- 2026-12-21: Merge the survey equipment page into the our services page. Present it well, with open source photos where useful.
+- 2026-12-21: Port markers on the map are anchor icons with a round outline. Port names sit on cards. Hovering a card or icon animates it to show there is more; clicking expands the card vertically with a description of the port, within 200 characters.
+- 2026-12-21: Use the photos Arnab linked for the Hatchsure, hydrometers, thermometer and weighing scale.
+- 2026-12-21: The hydrometer photo must be higher quality: use a similar, sharper photo.
+- 2026-12-21: Port cards read "<name> Port" and each has the Google Maps link Arnab supplied.
+- 2026-12-21: The home page hero heading breaks the line between "&" and "Consultants".
+- 2026-12-21: Merge the assignments page into the coverage page, below the map. Remove the note, terminal photos and "Before attendance" block that were there.
+- 2026-12-21: Every page except the legal pages ends with a call to action.
+- 2026-12-21: Individual service pages are a 2x2 grid: photo top left, title and subtitle top right, description bottom left, call to action bottom right.
+- 2026-12-21: Each surveyor's call to action calls that surveyor's own number, or "Send mail" opens the contact page.
+- 2026-12-21: Calls to action have no call button, except on the individual surveyor pages.
 
 ## Technical decisions
+- **Calls to action:** `CtaBand` closes every page except the policies and the individual service pages, which show the same content (`CtaContent`) as a card in their grid (`src/theme/service-page.css`). Its text per page is in `src/data/cta.ts`. Survey buttons open the contact form on "Request a Survey". Surveyor pages call the number in `principals.json`. Only surveyor pages have a call button. The contact page offers WhatsApp, since the form is already there.
+- **Port cards:** native `<details name="ports">`, so one card is open at a time without JavaScript. Descriptions and Google Maps links are in `src/data/ports.ts`; the map link sits in the opened card because clicking the name opens the card; a test enforces the 200-character limit.
+- **Equipment photos:** `src/data/equipment.json`, shown by `Equipment` on `/services/#equipment`. Hatchsure: two photos from Cygnus's product page, side by side. Hydrometers: Wikimedia Commons `Araeometer2-og.jpg` by Oguenther, public domain (515×351), upscaled 2× on macOS. Marinecare's own photo from the old site was only 200×186 and looked too soft. Thermometer: toolboxbd.com product photo. Scale: Daraz product photo. Arnab supplied these links; permission from Cygnus, toolboxbd and the Daraz seller is not recorded. Tanker deck: Pexels 30475021. Camera: StockSnap 51TXVPXNGK, CC0.
 - **TMN logo:** `src/assets/tmn-survey-group.svg` is our vector redraw, because TMN publishes only a 387 px PNG (kept unaltered in `resources/TMN/tmn-logo.png`). Shapes, positions and colours were fitted to that PNG; the lettering is Bookman Old Style (Bold and Regular) and Helvetica, converted to outlines. It uses TMN's stacked layout, compass above the text, as in the sample Arnab supplied. Do not restyle it. Replace it if TMN supplies an official vector file. It has a transparent background and dark text, so it sits directly on a light background. The TMN wording in `src/data/tmn.ts` uses only facts from TMN's own About page.
 - **Client documents:** sources live in `resources/Client-provided-document/` (Bio Draft 1 holds Zillur and Ansarul, Draft 2 holds Fasihur). Plain-text extraction drops strikethrough, so check `w:strike` in the document XML before using a file.
 - **Headshots:** sources in `resources/Headshots/`. The published WebP files in `src/assets/media/` are 4:5 crops with the eyes at the same height, at 72, 240 and 480 px wide.
 - **Logo wave gap:** in `public/logo.svg` the cut edges of the A and R next to the wave are exact offsets of the wave outline, 4.5 units away (viewBox units). If the wave changes, regenerate those edges at the same offset.
-- **Assignments:** photos and their headline, service slug and port live in `src/data/assignments.json`. Clicking a photo opens the full image.
+- **Assignments:** photos and their headline, service slug and port live in `src/data/assignments.json`, shown by `Gallery` on the home page and `/coverage/#assignments`. Clicking a photo opens the full image.
 - **Ports chart:** the coastline in `Ports.constants.ts` comes from Natural Earth 1:10m data (public domain). If `bounds` change, regenerate the path with the same bounds, or the pins will no longer match the shore.
 - **Hero clips:** the last second of each clip crossfades into its first, so the loop has no visible cut. Files under `/media/` are cached for a year, so give a replacement a new name.
 - **Local server:** `scripts/static.mjs` supports byte ranges. Without them, Safari's engine does not play the MP4 hero clip.
@@ -106,3 +120,14 @@ The repository is public. It is guarded against the npm "init" worm, which runs 
 - 2026-12-21: Hero text is shorter: smaller heading, wider text column and tighter spacing, so the heading takes three lines on desktop and four on phones.
 - 2026-12-21: Replaced the TMN logo PNG with a vector redraw. Copies (SVG and 3000 px PNG) are in `deliverables/logo/`.
 - 2026-12-21: Switched the TMN logo to the stacked layout on the home and About pages. The horizontal version stays in `deliverables/logo/`.
+- 2026-12-21: Removed `/equipment/`. Its six items are now photo cards below the services on `/services/`, with redirects from the old address. Removed the footer link.
+- 2026-12-21: Ports chart: anchor icons, name cards that expand with a description, and hover animations (`src/theme/port-motion.css`).
+- 2026-12-21: Replaced four equipment photos with the ones Arnab linked, and removed the Wikimedia credit line, which no longer applies.
+- 2026-12-21: Replaced the soft hydrometer photo with a public domain photo of a cased hydrometer set.
+- 2026-12-21: Added "Port" to the four port card names and a "View on Google Maps" link to each card.
+- 2026-12-21: Added a line break before "Consultants" in the hero heading. Moved the small-screen port card rules to `src/theme/port-small.css`.
+- 2026-12-21: Removed `/assignments/`. Its photos are now on `/coverage/` below the map, with redirects from the old address. Removed the footer link and the two terminal photos.
+- 2026-12-21: Added the closing `CtaBand` to every non-legal page. It replaces the home page band and the inline buttons on service and surveyor pages.
+- 2026-12-21: Rebuilt the individual service pages as a 2x2 grid. The call to action moved from the closing band into the grid. Phones stack title, photo, description, call to action.
+- 2026-12-21: Surveyor pages now end with a direct call to that surveyor and a "Send mail" link to the contact page.
+- 2026-12-21: Removed the call links from every call to action except those on surveyor pages.

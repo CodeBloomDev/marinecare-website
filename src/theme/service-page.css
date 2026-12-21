@@ -1,0 +1,50 @@
+/* Service page, two by two: photo | title, description | call to action.
+   The title comes first in the markup, so phones show it above the photo. */
+.servicePage {
+  display: grid;
+  gap: var(--wide);
+}
+.servicePage .intro {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.servicePage h1 {
+  font-size: clamp(2.2rem, 3.6vw, 3.4rem);
+}
+.servicePage h2 {
+  margin-top: 0;
+}
+.servicePage .servicePhoto {
+  margin: 0;
+}
+.serviceCta {
+  padding: var(--wide);
+  background: var(--tint);
+  border-radius: var(--radius);
+}
+.serviceCta .bandActions {
+  justify-content: flex-start;
+}
+@media (min-width: 46.01rem) {
+  .servicePage {
+    grid-template: "photo intro" "text cta" / 1fr 1fr;
+    gap: var(--wide) clamp(var(--wide), 4vw, 4rem);
+  }
+  .servicePage .intro {
+    grid-area: intro;
+    align-self: center;
+  }
+  .servicePage picture {
+    grid-area: photo;
+  }
+  .serviceText {
+    grid-area: text;
+  }
+  .serviceCta {
+    grid-area: cta;
+    position: sticky;
+    top: 8rem;
+    align-self: start;
+  }
+}

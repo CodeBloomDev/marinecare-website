@@ -1,0 +1,52 @@
+/* Small charts: compact cards that widen when opened. */
+@media (max-width: 58rem) {
+  .portChart {
+    --card: 13rem;
+  }
+  .portChart details:not([open]) {
+    width: max-content;
+  }
+  .portChart .bay {
+    left: 42%;
+  }
+}
+@media (max-width: 46rem) {
+  .portChart {
+    --coast: 1.9;
+    --pin: 1.6rem;
+  }
+  .portChart details {
+    margin-top: -0.85rem;
+  }
+  .portChart details:not([open]) {
+    margin-right: calc(var(--pin) / 2 + 0.1rem);
+  }
+  .portChart summary {
+    min-height: 1.7rem;
+    padding: 0.2rem 0.4rem;
+    gap: 0.1rem;
+    font-size: 0.78rem;
+  }
+  .portMore {
+    width: 0.8rem;
+  }
+  .portChart details p {
+    padding: 0 0.4rem;
+  }
+  .portChart details a {
+    padding: 0.4rem 0.4rem 0.6rem;
+  }
+  .portChart small {
+    display: none;
+  }
+  /* Mongla and Payra are too far west for an open card beside the icon. */
+  .portChart li:nth-child(n + 3) [open] {
+    margin-top: 1.1rem;
+  }
+  .portChart .bay {
+    left: 20%;
+    top: 86%;
+    font-size: 0.7rem;
+    letter-spacing: 0;
+  }
+}

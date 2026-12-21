@@ -20,8 +20,13 @@
   margin-inline: auto;
   text-wrap: balance;
 }
-.band .button {
-  margin: var(--wide) auto 0;
+.bandActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap) var(--wide);
+  margin-top: var(--wide);
 }
 footer {
   background: var(--footer-bg);

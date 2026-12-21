@@ -8,10 +8,21 @@
   margin-bottom: var(--gap);
 }
 
-.detailPhoto {
-  max-width: var(--content-measure);
+.equipment,
+.assignments {
+  margin-top: var(--section);
+  scroll-margin-top: 8rem;
 }
-
-.terminalPhotos {
-  margin-block: var(--gap);
+.equipment .cards,
+.assignments .cards {
+  gap: var(--wide) var(--gap);
+  margin-top: var(--wide);
+}
+.equipment img {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.inside .photoCredit {
+  margin-top: var(--wide);
+  font-size: var(--tiny);
 }
