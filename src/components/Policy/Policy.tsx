@@ -1,13 +1,9 @@
 import { copy as c } from "@/data/copy";
 import { policies } from "@/data/pages";
-// JSON imports widen tuples, so the clause shape is restated here.
-type Document = {
-  title: string;
-  intro: string[];
-  clauses: [string, string[]][];
-};
+import { Clause } from "./Clause";
+import type { PolicyDocument } from "./Policy.types";
 export function Policy({ page }: { page: keyof typeof policies }) {
-  const p = policies[page] as Document;
+  const p = policies[page] as PolicyDocument;
   return (
     <article className="wrap section policy">
       <h1>{p.title}</h1>
@@ -32,8 +28,8 @@ export function Policy({ page }: { page: keyof typeof policies }) {
               <h2>
                 {i + 1}. {title}
               </h2>
-              {body.map((text) => (
-                <p key={text}>{text}</p>
+              {body.map((item) => (
+                <Clause key={String(item)} item={item} />
               ))}
             </section>
           ))}

@@ -1,0 +1,78 @@
+/* Assignment albums: the full-screen popup, its title and its buttons. */
+html:has(.album[open]) {
+  overflow: hidden;
+}
+/* The popup fills the screen with no panel: photos sit on the backdrop itself. */
+.album {
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  color: white;
+  background: none;
+  border: 0;
+  overscroll-behavior: contain;
+}
+.album::backdrop {
+  background: rgba(7, 42, 65, 0.86);
+  backdrop-filter: blur(4px);
+}
+.album :focus-visible {
+  outline-color: white;
+}
+.albumPanel {
+  --inset: clamp(var(--gap), 2vw, var(--wide));
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  min-height: 100%;
+  padding: var(--inset);
+}
+.albumPanel:has(.albumViewer) {
+  height: 100%;
+}
+.albumHead {
+  min-height: var(--tap);
+  padding-right: 4rem;
+}
+.albumHead:has(.albumTool + .albumTool) {
+  padding-right: 11rem;
+}
+.album h3,
+.album p,
+.cards .album figcaption {
+  color: white;
+}
+.albumHead p {
+  margin-top: 0.3rem;
+  font-size: var(--small);
+}
+.albumTools {
+  position: fixed;
+  top: var(--inset);
+  right: var(--inset);
+  z-index: 1;
+  display: flex;
+  gap: var(--unit);
+}
+.albumTool {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--unit);
+  min-width: var(--tap);
+  min-height: var(--tap);
+  padding-inline: 0.8rem;
+  color: var(--blue);
+  background: var(--tint);
+  border: 0;
+  border-radius: var(--radius);
+  box-shadow: var(--photo-shadow);
+  font: 600 var(--small)/1.2 var(--sans);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.albumTool:hover {
+  background: var(--pale);
+}

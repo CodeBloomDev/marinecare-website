@@ -24,11 +24,6 @@
   inset-inline-end: anchor(end);
   margin: 0;
   z-index: 1;
-  opacity: 0;
-  transition:
-    opacity 180ms ease,
-    display 180ms allow-discrete,
-    overlay 180ms allow-discrete;
   width: max-content;
 }
 
@@ -57,17 +52,18 @@
 
 .utilityBubble:popover-open {
   display: grid;
-  opacity: 1;
 }
 
-@starting-style {
-  .utilityBubble:popover-open {
-    opacity: 0;
-  }
+.utilityContact button svg:last-child {
+  transition: transform var(--menu-motion);
+}
+
+.utilityContact:has(:popover-open) button svg:last-child {
+  transform: rotate(180deg);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .utilityBubble {
+  .utilityContact button svg:last-child {
     transition: none;
   }
 }

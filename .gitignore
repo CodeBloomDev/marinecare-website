@@ -47,5 +47,8 @@ next-env.d.ts
 !.env.example
 graphify-out/
 
+# Client's original photos: vessel names and GPS positions. Cropped copies are in resources/Photos.
+/resources/PHOTOS FOR WEBSITE/
+
 # Local research and source references
 /.local-reference/

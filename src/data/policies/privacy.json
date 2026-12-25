@@ -11,55 +11,99 @@
     [
       "Information we receive",
       [
-        "The only information we collect is what you type into our contact form: your name, company, email address, phone number and message, and, for survey requests, details such as vessel name, IMO number, survey type, survey location and contact details, preferred date and instructing party role. We do not collect any other data through this website."
+        "The information we collect is what you type into our contact form: your name, company, email address, phone number and message, and, for survey requests, details such as vessel name, IMO number, survey type, survey location and contact details, preferred date and instructing party role. We also process limited technical information for website security and spam prevention, as described in Clause 9.",
+        [
+          "2.1 Optional tracking",
+          "With your consent, we also collect usage and device data as described in Clause 9."
+        ]
       ]
     ],
     [
       "Why we use it",
       [
-        "We use the information you submit only to reply to your enquiry. We do not use it for marketing, profiling, analytics or any other purpose."
+        "We use the information you submit to reply to your enquiry and, if appointed, to conduct surveys, report findings and handle claims. We do not use your enquiry details for marketing, profiling or analytics. Optional tracking is separate (Clause 9)."
       ]
     ],
     [
       "Legal basis",
       [
-        "We process the information you submit only to take the step you request, which is replying to your enquiry, or where applicable on the basis of our legitimate interest in responding to business enquiries. We balance that interest against your rights. Where consent is required, you may withdraw it at any time."
+        "We process the information you submit to take steps you request before a contract or to perform our contract with you, or where applicable on the basis of our legitimate interest in responding to business enquiries. We balance that interest against your rights. Where consent is required, we ask separately for each purpose and you may withdraw it at any time."
       ]
     ],
     [
       "Who receives it",
       [
-        "Your form submission is delivered to MCB by email through Resend, Inc. (resend.com), an email delivery service. Resend only delivers the message to us; we do not use it to store your information, and our website hosting provider does not retain form submissions. Only MCB staff who need your information to reply to you can see it. We do not sell, rent or share it with anyone else, except where disclosure to authorities is required by law."
+        "Only staff who need your information can access it. We may share necessary details with the instructing party, advisers, insurers and subcontractors. TMN members may forward enquiries to us. We send them no personal information or survey files. We do not sell or rent your information. We disclose it to authorities when required by law. Vercel hosts our website. Clauses 7 and 9 identify other service providers."
       ]
     ],
     [
       "International transfers",
       [
-        "If you contact us from outside Bangladesh, your message is delivered to our office in Bangladesh. Our email delivery service may route the message through servers in other countries while delivering it. We do not otherwise transfer your information abroad."
+        "If you contact us from outside Bangladesh, your message is delivered to our office in Bangladesh. Resend stores web form emails and logs in the United States. Microsoft, WhatsApp, Google and Meta may process data abroad. We apply required safeguards. Contact us for details of destinations and safeguards."
       ]
     ],
     [
       "Retention and security",
       [
-        "Your information is stored only by MCB. We keep it only as long as needed to reply to your enquiry. We restrict access to those who need it and use appropriate technical and organizational safeguards. Please include only the information needed for your enquiry."
+        "Clause 12.4 of our Terms covers assignment and claim records, including related correspondence. We restrict access to those who need it and use appropriate technical and organizational safeguards. Please include only the information needed for your enquiry.",
+        [
+          "7.1 Web forms",
+          "Resend delivers form messages to MCB’s Microsoft 365 mailbox. Resend keeps emails and logs for 30 days. Mailbox copies remain until deleted manually or by mailbox rules."
+        ],
+        [
+          "7.2 Direct email",
+          "Emails sent directly to MCB bypass Resend and remain in Microsoft 365 until deleted manually or by mailbox rules. Emails sent to mail.marinecare@gmail.com also bypass Resend and remain in Google’s Gmail until deleted manually or by mailbox rules."
+        ],
+        [
+          "7.3 WhatsApp",
+          "We use WhatsApp messages to answer enquiries and handle assignments. We keep routine chats for necessary follow-up. Messages sent through WhatsApp are also subject to WhatsApp’s own terms and privacy policy."
+        ]
       ]
     ],
     [
       "Your rights",
       [
-        "Subject to applicable law, you may request access, correction, deletion, restriction or portability, and object to processing. Email: mail@marinecare-bd.com with enough information to locate the record. We may ask you to verify your identity. You may also complain to the relevant data protection authority."
+        "Subject to applicable law, you may request access, correction, deletion, restriction or portability, object to processing or withdraw consent. Withdrawal does not affect prior lawful processing. Email: mail@marinecare-bd.com with enough information to locate the record. We may ask you to verify your identity. You may also complain to us or the relevant data protection authority."
       ]
     ],
     [
-      "Cookies, analytics and WhatsApp",
+      "Cookies and tracking",
       [
-        "We do not use cookies, analytics, tracking or advertising tools on this website, and we collect no data other than what you type into the contact form. Messages sent through WhatsApp are also subject to WhatsApp’s own terms and privacy policy."
+        "The form requires a two-hour security cookie (mc_form). We use your IP address to limit submissions over 15 minutes. You may email us instead.",
+        [
+          "9.1 Your choices",
+          "Analytics and advertising are off by default. Accept or reject each separately and change your choices at any time in Cookie settings. Your browser stores them for six months. Google Tag Manager controls when tags run."
+        ],
+        [
+          "9.2 Analytics",
+          "With your consent, Google Analytics uses cookies and device identifiers to measure visits and actions such as contact clicks."
+        ],
+        [
+          "9.3 Advertising",
+          "With your consent, Meta Pixel uses cookies and sends page views, event details and device identifiers to Meta to measure and improve ads. Meta may link events to your account. Neither tool receives form contents."
+        ],
+        [
+          "9.4 Search visibility",
+          "We use Google Search Console to review aggregated search queries, impressions and clicks."
+        ]
       ]
     ],
     [
       "Review and updates",
       [
-        "We publish changes here and update the date above. Direct questions to mail@marinecare-bd.com."
+        "We publish changes here and update the date above. We notify you directly when required. Direct questions to mail@marinecare-bd.com."
+      ]
+    ],
+    [
+      "Other people’s information",
+      [
+        "Clients, agents and witnesses may provide crew details, statements or images for our surveys and reports. We notify those concerned when required. Contact us before sending identity documents, medical records or children’s information to arrange secure delivery and confirm permissions."
+      ]
+    ],
+    [
+      "Survey photographs",
+      [
+        "Before publication, we obscure unnecessary identifiers and location details and obtain permission where required. For review or removal, email mail@marinecare-bd.com with the page link and photo description."
       ]
     ]
   ]

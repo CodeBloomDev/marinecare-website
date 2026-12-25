@@ -5,7 +5,10 @@ import f from "@/data/form.json";
 import { Fields } from "./Fields";
 import { EnquiryType } from "../EnquiryType/EnquiryType";
 const subscribe = () => () => {};
-const client = () => window.location.search;
+// The address as first opened: tracking removes ?type=survey from the address bar.
+const client = () =>
+  new URL(performance.getEntriesByType("navigation")[0]?.name ?? location.href)
+    .search;
 const server = () => null;
 export function EnquiryForm() {
   const [busy, setBusy] = useState(false),
@@ -51,6 +54,7 @@ export function EnquiryForm() {
   }
   return (
     <form
+      id="contact-form"
       action="/api/contact"
       method="post"
       encType="multipart/form-data"

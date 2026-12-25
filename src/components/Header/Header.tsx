@@ -1,9 +1,11 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { Phone, MapPin, MessageCircle, Menu, ChevronDown } from "lucide-react";
 import Image from "next/image";
 import { office, chatUrl, phoneUrl } from "@/data/office";
 import { copy as c } from "@/data/copy";
-import { Action } from "../Links/Links";
+import { Action, NavLinks } from "../Links/Links";
+import { Separator } from "../ContactLinks/ContactLinks";
 import { DropdownPanel } from "../Dropdown/Dropdown";
 import { HoverDropdown } from "../Dropdown/HoverDropdown";
 import { HeaderNav } from "./HeaderNav";
@@ -32,10 +34,13 @@ export function Header() {
                 popover="auto"
               >
                 {office.phones.map((number) => (
-                  <a href={phoneUrl(number)} key={number}>
-                    <Phone aria-hidden />
-                    {number}
-                  </a>
+                  <Fragment key={number}>
+                    <a href={phoneUrl(number)}>
+                      <Phone aria-hidden />
+                      {number}
+                    </a>
+                    <Separator />
+                  </Fragment>
                 ))}
                 <a className="utilityChat" href={chatUrl(office.phones[0])}>
                   <MessageCircle aria-hidden />
@@ -65,7 +70,9 @@ export function Header() {
                 <Menu />
               </summary>
               <nav aria-label={c.quickLinks}>
-                <HeaderNav />
+                <NavLinks
+                  items={["home", "about", "services", "ports-and-assignments"]}
+                />
               </nav>
             </details>
           </div>

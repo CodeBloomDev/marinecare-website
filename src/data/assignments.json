@@ -1,23 +1,589 @@
 [
   {
-    "photo": "lift",
+    "file": "08-assignment-collision.jpg",
+    "key": "assignment-collision",
+    "headline": "Vessel collision and contact damage",
+    "alt": "The crushed and torn bow of a blue-hulled ship.",
+    "service": "casualty-investigation",
+    "port": "",
+    "photos": [
+      {
+        "file": "assignments/collision-01.jpg",
+        "key": "assignment-collision-01",
+        "alt": "Stern view of a loaded container ship at sea"
+      },
+      {
+        "file": "assignments/collision-02.jpg",
+        "key": "assignment-collision-02",
+        "alt": "Collapsed containers and a holed hull along a ship’s side"
+      },
+      {
+        "file": "assignments/collision-03.jpg",
+        "key": "assignment-collision-03",
+        "alt": "Containers knocked out of line, seen from above"
+      },
+      {
+        "file": "assignments/collision-04.jpg",
+        "key": "assignment-collision-04",
+        "alt": "Torn railings and wreckage along a ship’s side"
+      },
+      {
+        "file": "assignments/collision-05.jpg",
+        "key": "assignment-collision-05",
+        "alt": "Crushed containers above twisted steel"
+      },
+      {
+        "file": "assignments/collision-06.jpg",
+        "key": "assignment-collision-06",
+        "alt": "A ship’s bow with its upper plating crushed"
+      },
+      {
+        "file": "assignments/collision-07.jpg",
+        "key": "assignment-collision-07",
+        "alt": "Buckled deck plating on a ship’s forecastle"
+      },
+      {
+        "file": "assignments/collision-08.jpg",
+        "key": "assignment-collision-08",
+        "alt": "A surveyor marks bent frames inside a hull"
+      },
+      {
+        "file": "assignments/collision-09.jpg",
+        "key": "assignment-collision-09",
+        "alt": "A blue ship’s bow torn open below the rail"
+      }
+    ]
+  },
+  {
+    "file": "08-assignment-grounding.jpg",
+    "key": "assignment-grounding",
+    "headline": "Grounding & underwater damage",
+    "alt": "A tug aground on a beach with its hull and propeller exposed.",
+    "service": "casualty-investigation",
+    "port": "",
+    "photos": [
+      {
+        "file": "assignments/grounding-01.jpg",
+        "key": "assignment-grounding-01",
+        "alt": "A barge aground, seen from a tug’s foredeck"
+      },
+      {
+        "file": "assignments/grounding-02.jpg",
+        "key": "assignment-grounding-02",
+        "alt": "A tug aground on a beach with its propeller and rudder exposed"
+      },
+      {
+        "file": "assignments/grounding-03.jpg",
+        "key": "assignment-grounding-03",
+        "alt": "A small boat alongside, seen from a ship’s deck"
+      },
+      {
+        "file": "assignments/grounding-04.jpg",
+        "key": "assignment-grounding-04",
+        "alt": "A voyage data recorder copying its data to a USB drive"
+      },
+      {
+        "file": "assignments/grounding-05.jpg",
+        "key": "assignment-grounding-05",
+        "alt": "An echo sounder with a paper printout"
+      },
+      {
+        "file": "assignments/grounding-06.jpg",
+        "key": "assignment-grounding-06",
+        "alt": "A surveyor with a torch inside a ballast tank"
+      },
+      {
+        "file": "assignments/grounding-07.jpg",
+        "key": "assignment-grounding-07",
+        "alt": "Flaking paint and corrosion inside a tank"
+      },
+      {
+        "file": "assignments/grounding-08.jpg",
+        "key": "assignment-grounding-08",
+        "alt": "Corroded and distorted plating inside a tank"
+      },
+      {
+        "file": "assignments/grounding-09.jpg",
+        "key": "assignment-grounding-09",
+        "alt": "An electronic chart marked with the anchor and grounding positions"
+      },
+      {
+        "file": "assignments/grounding-10.jpg",
+        "key": "assignment-grounding-10",
+        "alt": "A chart with an arrow marking a position"
+      },
+      {
+        "file": "assignments/grounding-11.jpg",
+        "key": "assignment-grounding-11",
+        "alt": "A handwritten sketch of water depths around a grounded vessel"
+      }
+    ]
+  },
+  {
+    "file": "08-assignment-cargo-damage.jpg",
+    "key": "assignment-cargo-damage",
+    "headline": "Cargo damage & shortage claims",
+    "alt": "A worker digs into caked and discoloured bulk cargo with a shovel.",
+    "service": "cargo-damage-loss-control",
+    "port": "",
+    "photos": [
+      {
+        "file": "assignments/cargo-damage-01.jpg",
+        "key": "assignment-cargo-damage-01",
+        "alt": "Dark damaged patches in a hold full of bulk grain"
+      },
+      {
+        "file": "assignments/cargo-damage-02.jpg",
+        "key": "assignment-cargo-damage-02",
+        "alt": "Blackened, caked grain beside a sling bag"
+      },
+      {
+        "file": "assignments/cargo-damage-03.jpg",
+        "key": "assignment-cargo-damage-03",
+        "alt": "A cargo hold seen through its access hatch"
+      },
+      {
+        "file": "assignments/cargo-damage-04.jpg",
+        "key": "assignment-cargo-damage-04",
+        "alt": "A block of caked grain standing in a hold"
+      },
+      {
+        "file": "assignments/cargo-damage-05.jpg",
+        "key": "assignment-cargo-damage-05",
+        "alt": "Darkened bulk cargo in a hold"
+      },
+      {
+        "file": "assignments/cargo-damage-06.jpg",
+        "key": "assignment-cargo-damage-06",
+        "alt": "A hand holding a lump of caked grain"
+      },
+      {
+        "file": "assignments/cargo-damage-07.jpg",
+        "key": "assignment-cargo-damage-07",
+        "alt": "A caked mound of bulk cargo"
+      },
+      {
+        "file": "assignments/cargo-damage-08.jpg",
+        "key": "assignment-cargo-damage-08",
+        "alt": "A worker digs into caked and discoloured cargo with a shovel"
+      },
+      {
+        "file": "assignments/cargo-damage-09.jpg",
+        "key": "assignment-cargo-damage-09",
+        "alt": "A probe thermometer reading the temperature of bulk cargo"
+      },
+      {
+        "file": "assignments/cargo-damage-10.jpg",
+        "key": "assignment-cargo-damage-10",
+        "alt": "Steel cargo and standing water in a hold"
+      },
+      {
+        "file": "assignments/cargo-damage-11.jpg",
+        "key": "assignment-cargo-damage-11",
+        "alt": "Steel plates and beams stowed in a hold with loose debris"
+      },
+      {
+        "file": "assignments/cargo-damage-12.jpg",
+        "key": "assignment-cargo-damage-12",
+        "alt": "Water and debris on a hold floor beside steel cargo"
+      },
+      {
+        "file": "assignments/cargo-damage-13.jpg",
+        "key": "assignment-cargo-damage-13",
+        "alt": "Steel beams and plates in a hold"
+      },
+      {
+        "file": "assignments/cargo-damage-14.jpg",
+        "key": "assignment-cargo-damage-14",
+        "alt": "Damaged machinery and broken crates in a hold"
+      },
+      {
+        "file": "assignments/cargo-damage-15.jpg",
+        "key": "assignment-cargo-damage-15",
+        "alt": "A crushed crawler crane cab in a hold"
+      },
+      {
+        "file": "assignments/cargo-damage-16.jpg",
+        "key": "assignment-cargo-damage-16",
+        "alt": "Splintered crates and torn wrapping around machinery"
+      },
+      {
+        "file": "assignments/cargo-damage-17.jpg",
+        "key": "assignment-cargo-damage-17",
+        "alt": "A bent frame with torn foil wrapping"
+      },
+      {
+        "file": "assignments/cargo-damage-18.jpg",
+        "key": "assignment-cargo-damage-18",
+        "alt": "A large wooden crate on top of a broken one"
+      },
+      {
+        "file": "assignments/cargo-damage-19.jpg",
+        "key": "assignment-cargo-damage-19",
+        "alt": "A crate broken open to show its contents"
+      },
+      {
+        "file": "assignments/cargo-damage-20.jpg",
+        "key": "assignment-cargo-damage-20",
+        "alt": "Spilled bagged cargo on a hold floor"
+      },
+      {
+        "file": "assignments/cargo-damage-21.jpg",
+        "key": "assignment-cargo-damage-21",
+        "alt": "Torn bags of granular urea in a hold"
+      },
+      {
+        "file": "assignments/cargo-damage-22.jpg",
+        "key": "assignment-cargo-damage-22",
+        "alt": "A heap of damaged cartons and garments"
+      },
+      {
+        "file": "assignments/cargo-damage-23.jpg",
+        "key": "assignment-cargo-damage-23",
+        "alt": "Broken cartons and garments piled in a yard"
+      },
+      {
+        "file": "assignments/cargo-damage-24.jpg",
+        "key": "assignment-cargo-damage-24",
+        "alt": "A tray of apples with some removed"
+      },
+      {
+        "file": "assignments/cargo-damage-25.jpg",
+        "key": "assignment-cargo-damage-25",
+        "alt": "A tray of apples with bruised and split fruit"
+      }
+    ]
+  },
+  {
+    "file": "08-assignment-oil-pollution.jpg",
+    "key": "assignment-oil-pollution",
+    "headline": "Oil pollution investigation",
+    "alt": "Oil spreading on the water beside a ship’s stern.",
+    "service": "casualty-investigation",
+    "port": "",
+    "photos": [
+      {
+        "file": "assignments/oil-pollution-01.jpg",
+        "key": "assignment-oil-pollution-01",
+        "alt": "Oil on the water around a container ship’s bow",
+        "caption": "Chittagong pollution"
+      },
+      {
+        "file": "assignments/oil-pollution-02.jpg",
+        "key": "assignment-oil-pollution-02",
+        "alt": "Oil sheen on the water beside a ship’s stern",
+        "caption": "Aft part vessel"
+      },
+      {
+        "file": "assignments/oil-pollution-03.jpg",
+        "key": "assignment-oil-pollution-03",
+        "alt": "Oil and debris between a ship’s hull and the quay",
+        "caption": "Middle part vessel"
+      },
+      {
+        "file": "assignments/oil-pollution-04.jpg",
+        "key": "assignment-oil-pollution-04",
+        "alt": "A line of oil along a ship’s hull at the waterline",
+        "caption": "Hull condition after spillage"
+      }
+    ]
+  },
+  {
+    "file": "08-assignment-machinery.jpg",
+    "key": "assignment-machinery",
+    "headline": "Machinery damage survey",
+    "alt": "A ship’s engine streaked with leaked oil.",
+    "service": "casualty-investigation",
+    "port": "",
+    "photos": [
+      {
+        "file": "assignments/machinery-01.jpg",
+        "key": "assignment-machinery-01",
+        "alt": "A ship’s engine streaked with leaked oil"
+      },
+      {
+        "file": "assignments/machinery-02.jpg",
+        "key": "assignment-machinery-02",
+        "alt": "A walkway beside machinery in an engine room"
+      },
+      {
+        "file": "assignments/machinery-03.jpg",
+        "key": "assignment-machinery-03",
+        "alt": "Oil-covered parts below an engine"
+      },
+      {
+        "file": "assignments/machinery-04.jpg",
+        "key": "assignment-machinery-04",
+        "alt": "Oil inside a machinery space"
+      },
+      {
+        "file": "assignments/machinery-05.jpg",
+        "key": "assignment-machinery-05",
+        "alt": "A gyro compass unit with its cover on"
+      },
+      {
+        "file": "assignments/machinery-06.jpg",
+        "key": "assignment-machinery-06",
+        "alt": "A gyro compass opened to show its parts"
+      },
+      {
+        "file": "assignments/machinery-07.jpg",
+        "key": "assignment-machinery-07",
+        "alt": "Two gyro compass spheres, one held above its packing box"
+      }
+    ]
+  },
+  {
+    "file": "08-assignment-fire.jpg",
+    "key": "assignment-fire",
+    "headline": "Fire damage to cargo & investigation",
+    "alt": "Burnt equipment covered in ash.",
+    "service": "cargo-damage-loss-control",
+    "port": "",
+    "photos": [
+      {
+        "file": "assignments/fire-01.jpg",
+        "key": "assignment-fire-01",
+        "alt": "Burnt equipment covered in ash"
+      },
+      {
+        "file": "assignments/fire-02.jpg",
+        "key": "assignment-fire-02",
+        "alt": "A pump and walkway scattered with soot"
+      },
+      {
+        "file": "assignments/fire-03.jpg",
+        "key": "assignment-fire-03",
+        "alt": "Burnt equipment behind a scorched railing"
+      },
+      {
+        "file": "assignments/fire-04.jpg",
+        "key": "assignment-fire-04",
+        "alt": "Burnt hoses and pipework along a bulkhead"
+      },
+      {
+        "file": "assignments/fire-05.jpg",
+        "key": "assignment-fire-05",
+        "alt": "Burnt cylinders lying in ash"
+      },
+      {
+        "file": "assignments/fire-06.jpg",
+        "key": "assignment-fire-06",
+        "alt": "A burnt lamp and pipework covered in ash"
+      }
+    ]
+  },
+  {
+    "file": "08-assignment-port-facility.jpg",
+    "key": "assignment-port-facility",
+    "headline": "Damage to port facility – fender – gantry",
+    "alt": "A fendered port structure leaning on its piles.",
+    "service": "casualty-investigation",
+    "port": "",
+    "photos": [
+      {
+        "file": "assignments/port-facility-01.jpg",
+        "key": "assignment-port-facility-01",
+        "alt": "A tanker alongside a jetty, with an arrow marking a dolphin"
+      },
+      {
+        "file": "assignments/port-facility-02.jpg",
+        "key": "assignment-port-facility-02",
+        "alt": "A tanker’s deck and jetty from above, with an arrow marking the contact point"
+      },
+      {
+        "file": "assignments/port-facility-03.jpg",
+        "key": "assignment-port-facility-03",
+        "alt": "A split rubber fender between a ship and a jetty"
+      },
+      {
+        "file": "assignments/port-facility-04.jpg",
+        "key": "assignment-port-facility-04",
+        "alt": "Gantry cranes over a container ship at a terminal"
+      },
+      {
+        "file": "assignments/port-facility-05.jpg",
+        "key": "assignment-port-facility-05",
+        "alt": "Gantry cranes and an open container ship at a terminal"
+      },
+      {
+        "file": "assignments/port-facility-06.jpg",
+        "key": "assignment-port-facility-06",
+        "alt": "A ship’s bow close to a damaged jetty corner"
+      },
+      {
+        "file": "assignments/port-facility-07.jpg",
+        "key": "assignment-port-facility-07",
+        "alt": "Broken concrete on a jetty edge beside a ship"
+      },
+      {
+        "file": "assignments/port-facility-08.jpg",
+        "key": "assignment-port-facility-08",
+        "alt": "The broken corner of a concrete jetty"
+      },
+      {
+        "file": "assignments/port-facility-09.jpg",
+        "key": "assignment-port-facility-09",
+        "alt": "A cracked concrete edge along a quay"
+      },
+      {
+        "file": "assignments/port-facility-10.jpg",
+        "key": "assignment-port-facility-10",
+        "alt": "A broken quay edge with displaced timber fenders"
+      },
+      {
+        "file": "assignments/port-facility-11.jpg",
+        "key": "assignment-port-facility-11",
+        "alt": "A fendered dolphin leaning on its piles"
+      },
+      {
+        "file": "assignments/port-facility-12.jpg",
+        "key": "assignment-port-facility-12",
+        "alt": "Piles and hanging fenders below a dolphin"
+      },
+      {
+        "file": "assignments/port-facility-13.jpg",
+        "key": "assignment-port-facility-13",
+        "alt": "A damaged pile with its coating torn away"
+      }
+    ]
+  },
+  {
+    "file": "08-assignment-towage.jpg",
+    "key": "assignment-towage",
+    "headline": "Marine warranty survey – towage approval & lashing",
+    "alt": "Towing chain and a green shackle secured around mooring bitts.",
+    "service": "risk-assessment",
+    "port": "",
+    "photos": [
+      {
+        "file": "assignments/towage-01.jpg",
+        "key": "assignment-towage-01",
+        "alt": "Tug AHT",
+        "caption": "Tug AHT"
+      },
+      {
+        "file": "assignments/towage-02.jpg",
+        "key": "assignment-towage-02",
+        "alt": "Chafing chain of main towing gear on stbd side mooring bitts – forecastle deck",
+        "caption": "Chafing chain of main towing gear on stbd side mooring bitts – forecastle deck"
+      },
+      {
+        "file": "assignments/towage-03.jpg",
+        "key": "assignment-towage-03",
+        "alt": "Chafing chain of main towing gear on port side mooring bitts – completed rigging – forecastle deck",
+        "caption": "Chafing chain of main towing gear on port side mooring bitts – completed rigging – forecastle deck"
+      },
+      {
+        "file": "assignments/towage-04.jpg",
+        "key": "assignment-towage-04",
+        "alt": "Chafing chain of main towing gear through port side Panama Chock – forecastle deck",
+        "caption": "Chafing chain of main towing gear through port side Panama Chock – forecastle deck"
+      },
+      {
+        "file": "assignments/towage-05.jpg",
+        "key": "assignment-towage-05",
+        "alt": "Emergency towing arrangement rigged on forecastle deck",
+        "caption": "Emergency towing arrangement rigged on forecastle deck"
+      },
+      {
+        "file": "assignments/towage-06.jpg",
+        "key": "assignment-towage-06",
+        "alt": "Emergency towing arrangement ranged on port side",
+        "caption": "Emergency towing arrangement ranged on port side"
+      },
+      {
+        "file": "assignments/towage-07.jpg",
+        "key": "assignment-towage-07",
+        "alt": "Inspection of Delta Plate & Joining Shackles",
+        "caption": "Inspection of Delta Plate & Joining Shackles"
+      },
+      {
+        "file": "assignments/towage-08.jpg",
+        "key": "assignment-towage-08",
+        "alt": "Main tow wire drum viewed from aft",
+        "caption": "Main tow wire drum viewed from aft"
+      },
+      {
+        "file": "assignments/towage-09.jpg",
+        "key": "assignment-towage-09",
+        "alt": "Gog chains",
+        "caption": "Gog chains"
+      },
+      {
+        "file": "assignments/towage-10.jpg",
+        "key": "assignment-towage-10",
+        "alt": "Towing pins",
+        "caption": "Towing pins"
+      },
+      {
+        "file": "assignments/towage-11.jpg",
+        "key": "assignment-towage-11",
+        "alt": "Pipes and rollers secured on a barge deck"
+      },
+      {
+        "file": "assignments/towage-12.jpg",
+        "key": "assignment-towage-12",
+        "alt": "A crawler crane lashed to a barge deck"
+      },
+      {
+        "file": "assignments/towage-13.jpg",
+        "key": "assignment-towage-13",
+        "alt": "A tanker trailer lashed to a barge deck"
+      },
+      {
+        "file": "assignments/towage-14.jpg",
+        "key": "assignment-towage-14",
+        "alt": "Steel structures lashed to a barge deck"
+      },
+      {
+        "file": "assignments/towage-15.jpg",
+        "key": "assignment-towage-15",
+        "alt": "An excavator lashed to a barge deck"
+      },
+      {
+        "file": "assignments/towage-16.jpg",
+        "key": "assignment-towage-16",
+        "alt": "Large steel pipes stowed and lashed on a barge"
+      },
+      {
+        "file": "assignments/towage-17.jpg",
+        "key": "assignment-towage-17",
+        "alt": "A backhoe loader lashed with straps"
+      },
+      {
+        "file": "assignments/towage-18.jpg",
+        "key": "assignment-towage-18",
+        "alt": "A barge loaded with concrete piles beside a tug"
+      },
+      {
+        "file": "assignments/towage-19.jpg",
+        "key": "assignment-towage-19",
+        "alt": "A wire lashing securing a concrete pile"
+      },
+      {
+        "file": "assignments/towage-20.jpg",
+        "key": "assignment-towage-20",
+        "alt": "Wire lashings and wooden wedges on concrete piles"
+      },
+      {
+        "file": "assignments/towage-21.jpg",
+        "key": "assignment-towage-21",
+        "alt": "Concrete piles lashed on a barge deck"
+      },
+      {
+        "file": "assignments/towage-22.jpg",
+        "key": "assignment-towage-22",
+        "alt": "Rows of concrete piles lashed on a barge"
+      }
+    ]
+  },
+  {
+    "file": "08-assignment-heavy-lift.webp",
+    "key": "assignment-heavy-lift",
     "headline": "Heavy lift operation",
     "alt": "A shipboard crane lifts a blue-wrapped piece of cargo.",
     "service": "marine-operations",
-    "port": ""
-  },
-  {
-    "photo": "hull",
-    "headline": "Hull damage survey",
-    "alt": "View from the water of damage to a vessel’s hull.",
-    "service": "casualty-investigation",
-    "port": ""
-  },
-  {
-    "photo": "hold",
-    "headline": "Cargo hold inspection",
-    "alt": "Standing water inside a cargo hold.",
-    "service": "cargo-damage-loss-control",
     "port": ""
   }
 ]

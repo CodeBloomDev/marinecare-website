@@ -4,7 +4,8 @@
   .utility,
   .skip,
   .policyGrid nav,
-  .crumb {
+  .crumb,
+  .cookiePanel {
     display: none !important;
   }
   .wrap,

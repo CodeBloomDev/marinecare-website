@@ -27,7 +27,7 @@
 
 .aboutMenu summary svg {
   width: var(--normal);
-  transition: transform 180ms ease;
+  transition: transform var(--menu-motion);
 }
 
 .aboutMenu[open] summary svg {

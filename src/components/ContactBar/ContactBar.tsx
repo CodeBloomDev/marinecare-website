@@ -1,7 +1,7 @@
-import Link from "next/link";
-import { Phone, MessageCircle } from "lucide-react";
-import { office, chatUrl, phoneUrl } from "@/data/office";
+import { Mail, MessageCircle, Phone, SquarePen } from "lucide-react";
+import { office, chatUrl, mailUrl, phoneUrl } from "@/data/office";
 import { copy as c } from "@/data/copy";
+import { href } from "@/data/pages";
 export function ContactBar() {
   const phone = office.phones[0];
   return (
@@ -14,10 +14,15 @@ export function ContactBar() {
         <MessageCircle aria-hidden />
         {c.chat}
       </a>
-      <Link className="contactButton" href="/contact/">
-        <Phone aria-hidden />
-        {c.contactUs}
-      </Link>
+      <a href={mailUrl(office.emails[0])}>
+        <Mail aria-hidden />
+        {c.email}
+      </a>
+      {/* Plain link: Link ignores a tap when this address is already open. */}
+      <a href={href("contact") + "#contact-form"}>
+        <SquarePen aria-hidden />
+        {c.contactForm}
+      </a>
     </nav>
   );
 }

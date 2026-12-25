@@ -1,0 +1,35 @@
+/* Numbers and addresses in a list, with a line between each two. */
+.contactLinks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.contactLinks li {
+  padding-block: calc(var(--unit) / 2);
+}
+:is(.contactLinks, .officeCallList) li + li {
+  border-top: var(--rule);
+}
+/* The lines run the full width of the card. */
+.officeCardSection > div {
+  flex: 1;
+}
+/* Footer: side by side. The clipped edge hides the line of the first value in each row. */
+.contactValues .contactLinks {
+  --pad: calc(var(--unit) * 1.5);
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: var(--unit);
+  margin-inline-start: calc(var(--pad) * -1);
+  overflow-x: clip;
+}
+.contactValues .contactLinks li {
+  margin-inline-start: calc(var(--hair) * -2);
+  padding: 0 var(--pad);
+  border: 0;
+  border-inline-start: var(--hair) solid;
+  white-space: nowrap;
+}
+.contactValues .contactLinks li:last-child {
+  padding-inline-end: 0;
+}

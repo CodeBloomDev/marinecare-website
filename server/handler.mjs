@@ -1,7 +1,8 @@
 import f from "../src/data/form.json" with { type: "json" };
 import { issue, mature, allow, boundedForm, FormError } from "./security.mjs";
 import { validate } from "./validate.mjs";
-import { deliver, escapeHtml } from "./mail.mjs";
+import { escapeHtml } from "./html.mjs";
+import { deliver } from "./mail.mjs";
 export async function handle(request, env, ip, send) {
   const headers = {
     "Cache-Control": "no-store",

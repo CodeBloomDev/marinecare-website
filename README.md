@@ -2,7 +2,7 @@
 
 ## Run and build
 
-Use Node 26 and pnpm 10. Run `pnpm install --frozen-lockfile` and `pnpm dev`. The local site and the email endpoint share http://127.0.0.1:3030. Use `PORT` to select another port. Run `pnpm lint`, `pnpm test` and `pnpm build`. The production build type-checks the app and writes static pages to `out/`. Run `pnpm start` to serve the export and email endpoint after building. Rebuild after edits, or use `pnpm dev:ui` for front-end hot reload.
+Use Node 26 and pnpm 10. Run `pnpm install --frozen-lockfile` and `pnpm dev`. `pnpm dev` compiles pages as you open them and updates the browser when you save. The local site and the email endpoint share http://127.0.0.1:3030. Use `PORT` to select another port. Run `pnpm lint`, `pnpm test` and `pnpm build`. The production build type-checks the app and writes static pages to `out/`. Run `pnpm start` to serve the finished static export and email endpoint after building, exactly as they will be published.
 
 ## Deploy
 
@@ -20,10 +20,79 @@ Vercel is the default target. Import the repository, use Node 26 and the setting
 
 1. Create a Resend account. Add `marinecare-bd.com` as a sending domain and publish the SPF and DKIM DNS records shown by Resend. Wait for verification.
 2. Create a sending API key scoped to that domain. Copy `.env.example` to `.env.local` for local development. Set the same variables in each hosting environment.
-3. Set `CONTACT_FROM` to the verified-domain sender and `CONTACT_TO` to the office mailbox. Optional `CONTACT_CC` accepts comma-separated recipients. Visitor acknowledgement is off unless `SEND_ACKNOWLEDGEMENT=true`.
+3. Set `CONTACT_FROM` to the verified-domain sender and `CONTACT_TO` to the office mailbox. Optional `CONTACT_CC` accepts comma-separated recipients. With `SEND_ACKNOWLEDGEMENT=true`, the visitor also gets a branded confirmation email that repeats what they sent. Any other value turns it off. Resend's test sender, `onboarding@resend.dev`, delivers only to the address that owns the Resend account, so confirmations reach real visitors only after step 1. If one is refused, the enquiry still arrives and the log shows `acknowledgement failure` with Resend's reason code.
 4. Restart the local server or redeploy. During testing, direct recipients to authorised test mailboxes. Check inbox delivery and the visitor reply-to address. [Resend sending API](https://resend.com/docs/api-reference/emails/send-email)
 
 The endpoint retains basic IP counters in memory per running instance for 15 minutes. Cold starts clear counters. Use host-level throttling if a shared limit is required. Submission text, addresses, attachments and keys stay out of application logs. The privacy draft describes the form security cookie.
+
+## Analytics and advertising (Google Tag Manager)
+
+The site shows a cookie banner and sends nothing to Google or Meta until a visitor accepts. It then loads Tag Manager and pushes one event per action. The tags themselves are set up in Tag Manager, as below.
+
+**1. IDs.** Set these on the host, for the Production environment only, then redeploy. They are public IDs, not secrets. Without its ID, a purpose stays off, and without `NEXT_PUBLIC_GTM_ID` everything stays off.
+
+| Variable | Example |
+| --- | --- |
+| `NEXT_PUBLIC_GTM_ID` | `GTM-XXXXXXX` |
+| `NEXT_PUBLIC_GA4_ID` | `G-XXXXXXXXXX` |
+| `NEXT_PUBLIC_META_PIXEL_ID` | `1234567890` |
+
+Do not paste Google's or Meta's own install code into the site, including the `<noscript>` parts. They ignore the visitor's choice.
+
+**2. Variables.** In Tag Manager, create a Data Layer Variable (version 2) for each of these, with the same name: `ga4_id`, `meta_pixel_id`, `page_location`, `page_referrer`, `page_title`, `method`. `method` is `phone`, `whatsapp` or `email`.
+
+**3. Triggers.** Create four triggers of type Custom Event: `analytics_page_view`, `analytics_contact_click`, `advertising_page_view`, `advertising_contact_click`. Use only these. All Pages, Initialization, Click, Form and History triggers do not follow the visitor's choice for each purpose.
+
+**4. Tags.** Under Advanced settings, Consent settings, choose "Require additional consent" and add the type shown.
+
+| Tag | Type and settings | Trigger | Consent |
+| --- | --- | --- | --- |
+| Google tag | Google tag. Tag ID `{{ga4_id}}`. Parameters: `send_page_view` = `false`, `allow_google_signals` = `false`, `allow_ad_personalization_signals` = `false`, `page_location` = `{{page_location}}`, `page_referrer` = `{{page_referrer}}`. Fire once per page | None. It is the setup tag of the next two (Advanced settings, Tag sequencing) | `analytics_storage` |
+| GA4 page view | GA4 event `page_view`, measurement ID `{{ga4_id}}`. Parameters: `page_location`, `page_referrer`, `page_title` | `analytics_page_view` | `analytics_storage` |
+| GA4 contact click | GA4 event `contact_click`, measurement ID `{{ga4_id}}`. Parameters: `method`, `page_location`, `page_referrer`, `page_title` | `analytics_contact_click` | `analytics_storage` |
+| Meta page view | Custom HTML, code below | `advertising_page_view` | `ad_storage` |
+| Meta contact click | Custom HTML: `<script>fbq("track", "Contact", { method: {{method}} });</script>` | `advertising_contact_click` | `ad_storage` |
+
+```html
+<script>
+  if (!window.fbq) {
+    !(function (f, b, e, v, n, t, s) {
+      n = f.fbq = function () {
+        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+      };
+      if (!f._fbq) f._fbq = n;
+      n.push = n;
+      n.loaded = !0;
+      n.version = "2.0";
+      n.queue = [];
+      t = b.createElement(e);
+      t.async = !0;
+      t.src = v;
+      s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s);
+    })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+    fbq.disablePushState = true;
+    fbq.allowDuplicatePageViews = true;
+    fbq("set", "autoConfig", false, {{meta_pixel_id}});
+    fbq("init", {{meta_pixel_id}});
+  }
+  fbq("track", "PageView");
+</script>
+```
+
+Keep the two `fbq.` settings in the code. The first stops Meta counting pages by itself. The second lets it count the next page when a visitor follows a link, because the site changes pages without a full reload.
+
+**5. Settings to turn off.** The site cannot control these.
+
+- GA4, Data streams: Enhanced measurement, all of it. Otherwise GA4 records form use and counts pages twice.
+- GA4, Data collection: Google signals and ads personalisation.
+- Meta Events Manager, Settings: Automatic advanced matching, and "Track events automatically without code".
+
+**6. Check.** Use Tag Manager's Preview on the live site. Accept analytics only, then advertising only, and confirm that only the matching tags fire. Then turn both off in Cookie Settings and confirm that nothing more fires.
+
+**Search Console** needs no tag. Verify the domain with a DNS record.
+
+**What is sent.** The event name, page address and title, the previous site's domain and the contact method. Query strings and fragments are removed, so campaign parameters (`utm_…`, `gclid`, `fbclid`) are not recorded either. The allowed events are in `src/lib/trackingEvents.ts`.
 
 ## Form acceptance checklist
 

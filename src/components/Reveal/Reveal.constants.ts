@@ -6,6 +6,8 @@ export const targets = [
   ".serviceGrid > *",
   ".tmnBand .wrap > *",
   ".tmnAbout > *",
+  ".company",
+  ".homeCta",
   ".band .wrap > *",
   ".inside > h2",
   ".inside > p",

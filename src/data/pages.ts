@@ -16,8 +16,8 @@ export const pages: Record<string, [string, string]> = {
     "Our services",
     "Choose the survey or investigation that fits your instruction.",
   ],
-  coverage: [
-    "Port coverage",
+  "ports-and-assignments": [
+    "Ports & Assignments",
     "Our Chattogram office coordinates attendance at four ports in Bangladesh.",
   ],
   contact: [

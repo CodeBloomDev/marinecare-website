@@ -1,0 +1,71 @@
+/* The photos in an assignment album: the grid, the large photo and its growth from the thumbnail. */
+.albumGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(24rem, 100%), 1fr));
+  gap: var(--gap);
+  margin: auto 0;
+  padding: 0;
+  list-style: none;
+}
+.cards .albumGrid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--photo-shadow);
+}
+.albumGrid button:hover img {
+  filter: brightness(0.85);
+}
+.albumViewer {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+.cards .albumViewer img {
+  display: block;
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  aspect-ratio: auto;
+  object-fit: contain;
+  background: center / contain no-repeat;
+  filter: drop-shadow(var(--photo-shadow));
+}
+.albumActive {
+  view-transition-name: album-photo;
+}
+::view-transition-group(album-photo) {
+  animation-duration: 0.35s;
+}
+.albumArrow {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  translate: 0 -50%;
+  display: grid;
+  place-items: center;
+  width: var(--tap);
+  height: var(--tap);
+  padding: 0;
+  color: var(--blue);
+  background: var(--tint);
+  border: 0;
+  border-radius: 50%;
+  box-shadow: var(--photo-shadow);
+  cursor: pointer;
+}
+.albumArrow:hover {
+  background: var(--pale);
+}
+.albumArrow + .albumArrow {
+  right: 0;
+  left: auto;
+}
+.cards .albumViewer figcaption {
+  text-align: center;
+}

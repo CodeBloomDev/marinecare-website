@@ -1,6 +1,8 @@
 @import "./dropdown.css";
 @import "./utility-contact.css";
 @import "./about-menu.css";
+@import "./mobile-menu.css";
+@import "./menu-motion.css";
 .stickyHead {
   box-shadow: 0 var(--hair) var(--unit) rgba(8, 42, 85, 0.08);
 }

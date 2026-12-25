@@ -54,14 +54,6 @@
   visibility: var(--details-visibility);
   transition: opacity 220ms ease;
 }
-.contactValues:has(a + a) {
-  display: flex;
-  flex-wrap: wrap;
-  column-gap: var(--gap);
-}
-.contactValues:has(a + a) a {
-  white-space: nowrap;
-}
 .contactValues a {
   width: fit-content;
   color: inherit;

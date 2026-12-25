@@ -39,5 +39,8 @@
   --tap: 2.8rem;
   --icon: 1.12rem;
   --hair: 1px;
+  /* Every dropdown: header menus and port cards. */
+  --menu-motion: 350ms ease-in-out;
+  --photo-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.5);
   --rule: var(--hair) solid var(--line);
 }

@@ -2,10 +2,11 @@ import { heroMedia } from "@/data/hero";
 import { publishedMedia } from "@/data/media";
 import { HeroBackdrop } from "../HeroBackdrop/HeroBackdrop";
 import { ArrowRight } from "lucide-react";
-import { CtaBand } from "../CtaBand/CtaBand";
+import { HomeCta } from "../HomeCta/HomeCta";
 import { TmnBand } from "../TmnBand/TmnBand";
 import { Strengths } from "../Strengths/Strengths";
-import { copy as c, navLabels } from "@/data/copy";
+import { copy as c } from "@/data/copy";
+import { pages } from "@/data/pages";
 import { Action, SectionHead } from "../Links/Links";
 import { Gallery } from "../Gallery/Gallery";
 import { Ports } from "../Ports/Ports";
@@ -53,8 +54,8 @@ export function Home() {
       <section className="wrap section">
         <SectionHead
           title={c.coverage}
-          to="coverage"
-          label={navLabels.coverage}
+          to="ports-and-assignments"
+          label={pages["ports-and-assignments"][0]}
         />
         <Ports />
       </section>
@@ -67,13 +68,13 @@ export function Home() {
       <section className="wrap section">
         <SectionHead
           title={c.work}
-          to="coverage"
+          to="ports-and-assignments"
           hash="#assignments"
           label={c.allWork}
         />
-        <Gallery />
+        <Gallery preview />
       </section>
-      <CtaBand page="home" />
+      <HomeCta />
     </>
   );
 }

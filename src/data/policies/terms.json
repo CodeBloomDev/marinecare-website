@@ -57,7 +57,7 @@
       [
         "5.1 The Client shall, at its own cost and in sufficient time, arrange safe and lawful access to the vessel, premises, cargo, equipment, records and other relevant locations or materials required for the Services. The Client shall obtain all necessary permissions, passes, permits and consents.",
         "5.2 The Client shall ensure that the Surveyor is informed of relevant hazards, operational restrictions, security requirements and emergency procedures, and that suitable access, lighting, assistance and safe working conditions are provided. MCB may refuse, suspend or withdraw personnel from any location that MCB reasonably considers unsafe or unlawful.",
-        "5.3 The Client shall provide all documents, plans, certificates, cargo records, statements, photographs, data and other information reasonably requested by MCB. The Client is responsible for the accuracy, completeness and authenticity of information supplied by or on its behalf.",
+        "5.3 The Client shall provide all documents, plans, certificates, cargo records, statements, photographs, data and other information reasonably requested by MCB. The Client is responsible for the accuracy, completeness and authenticity of information supplied by or on its behalf. The Client shall share only necessary personal information it is authorised to provide.",
         "5.4 Unless expressly included in the Appointment, the Services do not include destructive testing, dismantling, opening-up, laboratory analysis, sampling, specialist engineering analysis or examination of inaccessible, concealed or submerged parts. MCB shall not be required to carry out any test or procedure that is unsafe, unlawful or outside the agreed scope.",
         "5.5 The Surveyor’s findings and opinions shall be limited to the condition, evidence, access and information available at the time of the inspection or investigation. A visual or non-invasive inspection cannot establish the condition of parts that are concealed, inaccessible or not specifically examined. MCB does not warrant that every defect, deficiency or latent condition will be discovered.",
         "5.6 Any preliminary report, verbal advice, interim finding or draft communication is provisional, may be incomplete and is subject to verification and amendment in the final Report. It shall not be treated as MCB’s final opinion unless expressly confirmed in writing as final.",
@@ -143,8 +143,16 @@
       [
         "12.1 Each party shall keep confidential all non-public information of a commercial, technical or operational nature received from the other party in connection with the Services and shall use it only for the purposes of the Appointment.",
         "12.2 Clause 12.1 does not apply to information that is or becomes public other than through breach of these Conditions, was lawfully known to the receiving party beforehand, is independently developed, or is lawfully received from a Third Party without restriction.",
-        "12.3 A party may disclose confidential information to its directors, employees, professional advisers, insurers and subcontractors who need to know it and are bound by equivalent obligations of confidence, or where disclosure is required by law, regulation, court order or competent authority, in which case the disclosing party shall, where legally permitted, give prior notice to the other party.",
-        "12.4 MCB may retain copies of Reports, working papers and records as required by law, professional standards or its quality and insurance requirements, and such records shall remain subject to this Clause."
+        "12.3 A party may disclose confidential information to its directors, employees, professional advisers, insurers and subcontractors who need to know it and are bound by equivalent obligations of confidence, or where disclosure is required by law, regulation, court order or competent authority, in which case the disclosing party shall, where legally permitted, give prior notice to the other party. Each party shall limit personal disclosures to what is necessary and safeguard overseas transfers.",
+        "12.4 MCB may retain copies of Reports, working papers and records to meet appropriate legal requirements, professional standards or its quality and insurance requirements, and such records shall remain subject to this Clause. The same retention criteria apply to survey photographs, videos and assignment correspondence, including email and WhatsApp messages. MCB shall preserve relevant records for pending or reasonably anticipated claims, review them on resolution and securely delete or anonymise personal information once no further retention is required.",
+        [
+          "12.5 Processing instructions",
+          "Before processing personal information for the other party, the parties shall agree in writing on purpose, duration, instructions, security, subcontractors, rights requests and return or deletion."
+        ],
+        [
+          "12.6 Security incidents",
+          "Each party shall notify the other without undue delay of any breach affecting shared personal information. Both shall cooperate to contain it, assess harm and meet notification duties."
+        ]
       ]
     ],
     [

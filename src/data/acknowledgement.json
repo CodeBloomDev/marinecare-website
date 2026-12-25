@@ -1,0 +1,17 @@
+{
+  "contact": "We have received your enquiry",
+  "instruction": "We have received your survey request",
+  "greeting": "Dear",
+  "intro": "Thank you for contacting Marinecare. We have received the information below and will get back to you shortly.",
+  "details": "Your information",
+  "linkRemoved": "[link removed]",
+  "correct": "To correct or add anything, reply to this email.",
+  "urgent": "Need urgent attendance?",
+  "urgentText": "Call or WhatsApp our duty surveyor, 24/7.",
+  "phones": ["+880 1922 666111", "+880 1714 136110"],
+  "chat": "WhatsApp",
+  "notYou": "If you did not contact us, please ignore this email.",
+  "company": "Marinecare Consultants Bangladesh Limited",
+  "address": "Faruk Chamber (7th Fl), 1403 Sk. Mujib Road, Chattogram 4100, Bangladesh.",
+  "site": "marinecare-bd.com"
+}

@@ -16,6 +16,11 @@
   font-size: 1.65rem;
   margin-bottom: 0.65rem;
 }
+.policyGrid h3 {
+  font-size: 1.18rem;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.4rem;
+}
 .policyGrid section {
   margin-bottom: var(--wide);
   max-width: 45rem;
