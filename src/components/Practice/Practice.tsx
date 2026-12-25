@@ -1,7 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
-import { office } from "@/data/office";
 import { copy as c } from "@/data/copy";
 import { tmn } from "@/data/tmn";
+import { CompanyDetails } from "../CompanyDetails/CompanyDetails";
 import { Team } from "../Team/Team";
 import { TmnLogo } from "../TmnBand/TmnBand";
 
@@ -26,18 +26,7 @@ export function Practice() {
       <h2>{c.meetPrincipalSurveyors}</h2>
       <Team />
       <h2>{c.details}</h2>
-      <p>
-        {office.name}
-        <br />
-        {c.office} · {office.address}
-        <br />
-        {c.founded} · {office.founded}
-      </p>
-      <p>
-        {c.registered} · {office.registration}
-        <br />
-        {c.licence} · {office.licence}
-      </p>
+      <CompanyDetails />
     </>
   );
 }

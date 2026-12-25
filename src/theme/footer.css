@@ -29,6 +29,11 @@
   gap: var(--gap) var(--wide);
   margin-top: var(--wide);
 }
+.buttonOutline {
+  background: none;
+  box-shadow: inset 0 0 0 var(--hair) var(--blue);
+  color: var(--blue);
+}
 footer {
   background: var(--footer-bg);
   color: white;
@@ -36,8 +41,8 @@ footer {
 }
 .footgrid {
   display: grid;
-  grid-template-columns: 1fr 0.85fr 1.2fr;
-  gap: clamp(var(--wide), 5vw, 5rem);
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(var(--wide), 5vw, 5rem) clamp(4rem, 10vw, 10rem);
   padding-block: var(--section);
 }
 footer p,
@@ -62,15 +67,6 @@ footer a {
 footer a:focus-visible {
   outline-color: var(--footText);
 }
-.footerNav {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-content: start;
-  gap: calc(var(--unit) / 2) var(--gap);
-}
-.footerNav strong {
-  grid-column: 1 / -1;
-}
 .footerAddress {
   display: flex;
   align-items: center;
@@ -86,4 +82,5 @@ footer a:focus-visible {
 .footerAddress span {
   border-inline-start: var(--footer-rule);
   padding-inline-start: var(--unit);
+  max-width: 22rem;
 }

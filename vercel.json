@@ -75,12 +75,12 @@
     },
     {
       "source": "/what_we_do",
-      "destination": "/coverage/#assignments",
+      "destination": "/ports-and-assignments/#assignments",
       "statusCode": 301
     },
     {
       "source": "/content/:id(\\d+(?:-\\d+)?)",
-      "destination": "/coverage/#assignments",
+      "destination": "/ports-and-assignments/#assignments",
       "statusCode": 301
     },
     {
@@ -105,7 +105,12 @@
     },
     {
       "source": "/assignments",
-      "destination": "/coverage/#assignments",
+      "destination": "/ports-and-assignments/#assignments",
+      "statusCode": 301
+    },
+    {
+      "source": "/coverage",
+      "destination": "/ports-and-assignments/",
       "statusCode": 301
     },
     {

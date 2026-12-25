@@ -2,7 +2,7 @@ import { createReadStream, readFileSync } from "node:fs";
 import { stat } from "node:fs/promises";
 import { resolve, extname, sep } from "node:path";
 import { parseRange } from "./range.mjs";
-const redirects = new Map(
+export const redirects = new Map(
   readFileSync(new URL("../public/_redirects", import.meta.url), "utf8")
     .trim()
     .split("\n")

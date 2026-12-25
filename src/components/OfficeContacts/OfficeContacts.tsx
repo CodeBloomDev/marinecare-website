@@ -1,6 +1,7 @@
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
-import { office, phoneUrl, chatUrl } from "@/data/office";
+import { office, chatUrl, mailUrl, phoneUrl } from "@/data/office";
 import { copy as c } from "@/data/copy";
+import { ContactLinks, Separator } from "../ContactLinks/ContactLinks";
 
 export function Contacts() {
   return (
@@ -16,6 +17,7 @@ export function Contacts() {
               <a className="officeNumber" href={phoneUrl(number)}>
                 {number}
               </a>
+              <Separator />
               <a
                 className="officeChat"
                 href={chatUrl(number)}
@@ -24,6 +26,7 @@ export function Contacts() {
                 <MessageCircle aria-hidden />
                 {c.chat}
               </a>
+              <Separator />
             </li>
           ))}
         </ul>
@@ -31,11 +34,7 @@ export function Contacts() {
           <Mail aria-hidden />
           <div>
             <h3>{c.email}</h3>
-            {office.emails.map((email) => (
-              <a key={email} href={"mailto:" + email}>
-                {email}
-              </a>
-            ))}
+            <ContactLinks values={office.emails} to={mailUrl} />
           </div>
         </section>
         <section className="officeCardSection">
@@ -43,11 +42,7 @@ export function Contacts() {
           <div>
             <h3>{c.office}</h3>
             <address>{office.address}</address>
-            {office.landlines.map((number) => (
-              <a key={number} href={phoneUrl(number)}>
-                {number}
-              </a>
-            ))}
+            <ContactLinks values={office.landlines} to={phoneUrl} />
           </div>
         </section>
       </div>

@@ -1,0 +1,48 @@
+/* Header menus scroll down into view, and back up when they close.
+   The clip hides the part still above the resting place; the other sides leave room for the shadow. */
+@supports selector(::details-content) {
+  :is(.mobile, .aboutMenu)::details-content,
+  .utilityBubble {
+    translate: 0 -100%;
+    clip-path: inset(100% -3rem -4rem);
+    transition:
+      translate var(--menu-motion),
+      clip-path var(--menu-motion),
+      content-visibility var(--menu-motion) allow-discrete,
+      display var(--menu-motion) allow-discrete,
+      overlay var(--menu-motion) allow-discrete;
+  }
+  :is(.mobile, .aboutMenu)[open]::details-content,
+  .utilityBubble:popover-open {
+    translate: 0 0;
+    clip-path: inset(0 -3rem -4rem);
+  }
+  @starting-style {
+    .utilityBubble:popover-open {
+      translate: 0 -100%;
+      clip-path: inset(100% -3rem -4rem);
+    }
+  }
+  :is(.mobile, .aboutMenu)::details-content {
+    position: absolute;
+  }
+  .mobile::details-content {
+    z-index: 5;
+    inset: 100% 0 auto;
+  }
+  .aboutMenu::details-content {
+    inset: calc(100% + var(--unit)) auto auto 0;
+  }
+  .mobile nav,
+  .desktop .aboutMenuPanel {
+    position: static;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.mobile, .aboutMenu)::details-content {
+    transition: none;
+  }
+  .utilityBubble {
+    transition: none;
+  }
+}

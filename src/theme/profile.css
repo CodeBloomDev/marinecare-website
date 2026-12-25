@@ -40,9 +40,6 @@
   margin: var(--unit) 0 0;
   color: var(--muted);
 }
-.photoLink {
-  display: block;
-}
 .cards figcaption strong {
   display: block;
   color: var(--ink);

@@ -1,0 +1,38 @@
+/* Numbered next steps on the home page closing card. */
+.homeCtaSteps ol {
+  margin: var(--wide) 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+/* A line runs from each number down to the next. */
+.homeCtaSteps li {
+  position: relative;
+  padding: 0 0 var(--wide) 4rem;
+  counter-increment: step;
+}
+.homeCtaSteps li:last-child {
+  padding-bottom: 0;
+}
+.homeCtaSteps li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset: 2.75rem auto 0 1.375rem;
+  border-left: var(--rule);
+}
+.homeCtaSteps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: var(--tint);
+  color: var(--blue);
+  font: 1.4rem/1 var(--serif);
+}
+.homeCtaSteps strong {
+  color: var(--blue);
+}

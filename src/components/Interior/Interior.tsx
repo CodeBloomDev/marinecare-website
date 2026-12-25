@@ -23,7 +23,7 @@ function Content({ page }: { page: string }) {
           <Equipment />
         </>
       );
-    case "coverage":
+    case "ports-and-assignments":
       return (
         <>
           <Ports />

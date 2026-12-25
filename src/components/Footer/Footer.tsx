@@ -4,6 +4,7 @@ import Image from "next/image";
 import compass from "@/assets/tmn-compass.svg";
 import { office } from "@/data/office";
 import { copy as c } from "@/data/copy";
+import { CookieSettings } from "../CookieConsent/CookieSettings";
 import { NavLinks } from "../Links/Links";
 import { policies } from "@/data/pages";
 import { tmn } from "@/data/tmn";
@@ -25,10 +26,6 @@ export function Footer() {
             </span>
           </a>
         </div>
-        <nav className="footerNav" aria-label={c.quickLinks}>
-          <strong>{c.quickLinks}</strong>
-          <NavLinks items={["about", "services", "coverage", "contact"]} />
-        </nav>
         <section aria-labelledby="footer-contact">
           <strong id="footer-contact">{c.contactUs}</strong>
           <FooterContact />
@@ -40,6 +37,7 @@ export function Footer() {
         </span>
         <nav aria-label={c.legal}>
           <NavLinks items={Object.keys(policies)} />
+          <CookieSettings />
         </nav>
       </div>
     </footer>

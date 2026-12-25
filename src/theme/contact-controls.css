@@ -27,7 +27,7 @@ html {
 }
 @media screen and (max-width: 767px) {
   :root {
-    --contact-height: calc(3rem + env(safe-area-inset-bottom, 0px));
+    --contact-height: calc(3.5rem + env(safe-area-inset-bottom, 0px));
   }
   .stickyHead .utility {
     display: none;
@@ -37,24 +37,34 @@ html {
     inset: auto 0 0;
     z-index: 8;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     background: var(--blue);
+    border-top: var(--footer-rule);
     height: var(--contact-height);
     padding-bottom: env(safe-area-inset-bottom, 0px);
   }
   .contactBar a {
     color: white;
-    display: flex;
-    gap: var(--unit);
-    align-items: center;
-    justify-content: center;
+    display: grid;
+    gap: 0.2rem;
+    place-content: center;
+    justify-items: center;
     text-decoration: none;
     font-weight: 600;
-    font-size: var(--small);
+    font-size: var(--tiny);
+    line-height: 1.2;
+    white-space: nowrap;
   }
   .contactBar a:focus-visible {
     outline: 2px solid white;
     outline-offset: -3px;
+  }
+  /* The bar replaces the footer's contact details. */
+  .footgrid {
+    grid-template-columns: 1fr;
+  }
+  .footgrid section {
+    display: none;
   }
   body {
     padding-bottom: var(--contact-height);

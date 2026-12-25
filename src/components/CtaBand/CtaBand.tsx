@@ -8,7 +8,7 @@ import { Action } from "../Links/Links";
 export function CtaContent({ page }: { page: string }) {
   const [section, slug] = page.split("/");
   const key = section === "services" && slug ? "service" : section;
-  const { title, text, survey } = ctas[key];
+  const { title, text, survey, explore } = ctas[key];
   const person = people.find((p) => page === "surveyors/" + p.slug);
   return (
     <>
@@ -31,10 +31,15 @@ export function CtaContent({ page }: { page: string }) {
             {c.chat}
           </a>
         ) : (
-          <Action
-            label={survey ? c.requestSurvey : c.contactUs}
-            query={survey ? "?type=survey" : ""}
-          />
+          <>
+            <Action
+              label={survey ? c.requestSurvey : c.contactUs}
+              query={survey ? "?type=survey" : ""}
+            />
+            {explore && (
+              <Action outline to="services" label={c.exploreServices} />
+            )}
+          </>
         )}
       </div>
     </>

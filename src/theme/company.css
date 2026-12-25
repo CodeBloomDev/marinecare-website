@@ -1,0 +1,77 @@
+/* Company details on the About page: name on brand blue, registrations beside it. */
+.inside h2:has(+ .company) {
+  margin-top: var(--section);
+}
+.company {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  overflow: hidden;
+  border: var(--rule);
+  border-radius: var(--unit);
+}
+.companyName {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--wide);
+  padding: var(--wide);
+  background: var(--blue);
+  color: var(--paper);
+}
+.companyName h3 {
+  color: inherit;
+  font-size: clamp(1.7rem, 2.6vw, 2.4rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.companyName p {
+  color: var(--footText);
+}
+.companyName strong {
+  display: block;
+  color: var(--paper);
+  font: 2.4rem/1.1 var(--serif);
+}
+.company dl {
+  margin: 0;
+  padding: var(--unit) var(--wide);
+}
+.company dl > div {
+  position: relative;
+  padding: 1.25rem 0 1.25rem 2.5rem;
+}
+.company dl > div + div {
+  border-top: var(--rule);
+}
+.company dt {
+  color: var(--muted);
+  font-size: var(--small);
+}
+.company dt svg {
+  position: absolute;
+  left: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--blue);
+}
+.company dd {
+  margin: 0;
+  color: var(--blue);
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.company dd span {
+  display: block;
+  color: var(--muted);
+  font-size: var(--small);
+  font-weight: 400;
+}
+@media (max-width: 46rem) {
+  .company {
+    grid-template-columns: 1fr;
+  }
+  .companyName,
+  .company dl {
+    padding-inline: var(--gap);
+  }
+}

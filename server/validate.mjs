@@ -7,7 +7,9 @@ export async function validate(form) {
   if (!instruction && kind !== "contact")
     throw new FormError("Choose an enquiry or instruction.");
   if (form.get("website") || form.get("consent") !== "yes")
-    throw new FormError("Check the consent box and submit the form again.");
+    throw new FormError(
+      "Tick the Terms and Privacy box and submit the form again.",
+    );
   const keys = [...f.common, ...(instruction ? f.instruction : []), "message"],
     values = {};
   for (const key of keys) {

@@ -1,0 +1,78 @@
+/* The preferences inside the cookie panel. */
+.cookieSwitches {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--gap);
+}
+.cookieSwitches > * {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: start;
+  align-items: center;
+  gap: 0.25rem var(--unit);
+  padding: var(--gap);
+  background: var(--tint);
+  border-radius: var(--radius);
+  color: var(--blue);
+  font-size: var(--small);
+}
+.cookieSwitches label {
+  cursor: pointer;
+}
+.cookieSwitches p {
+  grid-column: 1 / -1;
+  font-weight: 400;
+}
+.cookieSwitches input {
+  appearance: none;
+  position: relative;
+  width: 2.75rem;
+  height: 1.5rem;
+  padding: 0;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+.cookieSwitches input::before {
+  content: "";
+  position: absolute;
+  inset: 50% auto auto 0.2rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: #819398;
+  translate: 0 -50%;
+  transition: translate var(--menu-motion);
+}
+.cookieSwitches input:checked {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+.cookieSwitches input:checked::before {
+  background: var(--paper);
+  translate: 1.2rem -50%;
+}
+@media (min-width: 58.01rem) {
+  .cookieSwitches + .cookieActions {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(3, 12rem);
+    padding: 0;
+  }
+  .cookieSwitches + .cookieActions .buttonOutline {
+    grid-column: auto;
+  }
+}
+@media (max-width: 58rem) {
+  .cookieSwitches {
+    grid-template-columns: 1fr;
+    gap: var(--unit);
+  }
+  .cookieSwitches > * {
+    padding: var(--unit) var(--gap);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cookieSwitches input::before {
+    transition: none;
+  }
+}

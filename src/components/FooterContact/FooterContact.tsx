@@ -1,7 +1,8 @@
 import { Mail, MessageCircle, Phone, type LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
-import { office, chatUrl, phoneUrl } from "@/data/office";
+import { office, chatUrl, mailUrl, phoneUrl } from "@/data/office";
 import { copy as c } from "@/data/copy";
+import { ContactLinks } from "../ContactLinks/ContactLinks";
 
 function ContactRow({
   label,
@@ -27,21 +28,13 @@ export function FooterContact() {
   return (
     <address className="footerContact">
       <ContactRow label={c.call} icon={Phone}>
-        {office.phones.map((number) => (
-          <a key={number} href={phoneUrl(number)}>
-            {number}
-          </a>
-        ))}
+        <ContactLinks values={office.phones} to={phoneUrl} />
       </ContactRow>
       <ContactRow label={c.chat} icon={MessageCircle}>
-        {office.phones.map((number) => (
-          <a key={number} href={chatUrl(number)}>
-            {number}
-          </a>
-        ))}
+        <ContactLinks values={office.phones} to={chatUrl} />
       </ContactRow>
       <ContactRow label={c.email} icon={Mail}>
-        <a href={"mailto:" + office.emails[0]}>{office.emails[0]}</a>
+        <ContactLinks values={office.emails.slice(0, 1)} to={mailUrl} />
       </ContactRow>
     </address>
   );

@@ -13,11 +13,17 @@ export const office = {
   landlines: ["+880 23333 11984", "+880 23333 16992"],
   emails: ["mail@marinecare-bd.com", "mail.marinecare@gmail.com"],
   ports: ["Chattogram", "Matarbari", "Mongla", "Payra"],
-  registration: "CH-6440(146) of 2007 (RJSC, Chattogram)",
+  registration: {
+    value: "CH-6440(146) of 2007",
+    issuer: "RJSC, Chattogram",
+  },
   // FY 2025-26 on file, FY 2026-27 renewal pending.
-  licence:
-    "TRAD/CHTG/022415/2018 (Chattogram City Corporation e-Trade License)",
+  licence: {
+    value: "TRAD/CHTG/022415/2018",
+    issuer: "Chattogram City Corporation e-Trade License",
+  },
   founded: "2007",
 };
 export const phoneUrl = (n: string) => "tel:" + n.replaceAll(" ", "");
+export const mailUrl = (address: string) => "mailto:" + address;
 export const chatUrl = (n: string) => "https://wa.me/" + n.replace(/\D/g, "");

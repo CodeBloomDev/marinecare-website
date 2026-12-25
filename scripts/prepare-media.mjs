@@ -4,6 +4,7 @@ import { createRequire } from "node:module";
 import { join } from "node:path";
 import services from "../src/data/services.json" with { type: "json" };
 import equipment from "../src/data/equipment.json" with { type: "json" };
+import assignments from "../src/data/assignments.json" with { type: "json" };
 
 const require = createRequire(import.meta.url);
 const heroFiles = [
@@ -46,7 +47,11 @@ async function prepareHero() {
 
 async function preparePhotos() {
   const destination = "public/media/services";
-  const photos = [...services.map(({ photo }) => photo), ...equipment];
+  const photos = [
+    ...services.map(({ photo }) => photo),
+    ...equipment,
+    ...assignments.flatMap(({ photos = [], ...cover }) => [cover, ...photos]),
+  ];
   const available = await Promise.all(
     photos.map(({ file }) => present(join("resources/Photos", file))),
   );

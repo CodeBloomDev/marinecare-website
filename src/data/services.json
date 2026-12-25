@@ -15,9 +15,9 @@
     "report": "Preliminary in 24h and final report in 72h after completion of survey.",
     "receive": "Survey report, photographs and relevant documents/evidence/records.",
     "photo": {
-      "file": "01-casualty-investigation.jpg",
-      "key": "casualty-investigation",
-      "alt": "Marine casualty investigation"
+      "file": "01-casualty-collision.jpg",
+      "key": "casualty-collision",
+      "alt": "Crushed containers and torn railings along the side of a container ship after a collision"
     }
   },
   {
@@ -40,9 +40,9 @@
     "report": "Preliminary in 24h and final report in 96h after completion of survey.",
     "receive": "Survey report, photographs and relevant documents/evidence/records.",
     "photo": {
-      "file": "02-risk-assessment.jpg",
-      "key": "risk-assessment",
-      "alt": "Vessel condition and marine risk assessment"
+      "file": "02-risk-bulk-carrier-deck.jpg",
+      "key": "risk-bulk-carrier-deck",
+      "alt": "Deck and open hatch of a bulk carrier alongside a berth"
     }
   },
   {
@@ -59,9 +59,9 @@
     "report": "Preliminary in 24h and final report in 72h after completion of survey.",
     "receive": "Survey report, photographs and relevant documents/evidence/records.",
     "photo": {
-      "file": "03-cargo-damage-loss-control.jpg",
-      "key": "cargo-damage-loss-control",
-      "alt": "Cargo condition inspection for damage and loss control"
+      "file": "03-cargo-damaged-machinery.jpg",
+      "key": "cargo-damaged-machinery",
+      "alt": "Damaged machinery and broken crates in a cargo hold"
     }
   },
   {
@@ -100,9 +100,9 @@
     "report": "Within 96h after completion of survey.",
     "receive": "Survey report, certificates issued, photographs and relevant documents/evidence/records.",
     "photo": {
-      "file": "05-regulatory-compliance.jpg",
-      "key": "regulatory-compliance",
-      "alt": "Vessel inspection and marine regulatory compliance"
+      "file": "05-compliance-bridge.jpg",
+      "key": "compliance-bridge",
+      "alt": "Navigation consoles on a ship’s bridge"
     }
   },
   {

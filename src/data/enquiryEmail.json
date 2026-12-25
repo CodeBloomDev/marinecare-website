@@ -1,0 +1,15 @@
+{
+  "contact": "New general enquiry",
+  "instruction": "New survey request",
+  "intro": "Sent through the contact form on the website.",
+  "details": "Enquiry details",
+  "reply": "Reply to this email to answer the sender directly.",
+  "none": "—",
+  "attachments": "Attachments",
+  "terms": ["Terms of Service", "Agreed"],
+  "privacy": [
+    "Privacy Policy",
+    "Read and acknowledged (not marketing consent)"
+  ],
+  "submitted": "Submitted (Asia/Dhaka)"
+}

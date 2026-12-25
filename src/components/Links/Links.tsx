@@ -6,6 +6,7 @@ export function Action({
   to = "contact",
   label = copy.contactUs,
   plain = false,
+  outline = false,
   query = "",
 }) {
   return (
@@ -15,7 +16,9 @@ export function Action({
           ? "textLink"
           : label === copy.contactUs
             ? "button contactButton"
-            : "button"
+            : outline
+              ? "button buttonOutline"
+              : "button"
       }
       href={href(to) + query}
     >

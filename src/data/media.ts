@@ -9,9 +9,6 @@ import deck_wide from "@/assets/media/deck-wide.webp";
 import fasihur from "@/assets/media/fasihur.webp";
 import fasihur_480 from "@/assets/media/fasihur-480.webp";
 import fasihur_72 from "@/assets/media/fasihur-72.webp";
-import hold from "@/assets/media/hold.webp";
-import hull from "@/assets/media/hull.webp";
-import lift from "@/assets/media/lift.webp";
 import zillur from "@/assets/media/zillur.webp";
 import zillur_480 from "@/assets/media/zillur-480.webp";
 import zillur_72 from "@/assets/media/zillur-72.webp";
@@ -25,9 +22,6 @@ export const media: Record<string, string> = {
   fasihur: fasihur.src,
   "fasihur-480": fasihur_480.src,
   "fasihur-72": fasihur_72.src,
-  hold: hold.src,
-  hull: hull.src,
-  lift: lift.src,
   zillur: zillur.src,
   "zillur-480": zillur_480.src,
   "zillur-72": zillur_72.src,

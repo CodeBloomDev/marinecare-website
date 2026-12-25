@@ -2,6 +2,9 @@
 * {
   box-sizing: border-box;
 }
+[hidden] {
+  display: none !important;
+}
 html {
   /* Always light: stops browsers and form controls following the device's dark mode. */
   color-scheme: only light;
@@ -67,6 +70,17 @@ svg {
 }
 img {
   max-width: 100%;
+}
+/* No dragging, right-click saving, long-pressing or copying. Clicks reach the link or button around it. */
+img,
+video {
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+/* A dragged link would carry the photo inside it. */
+a:has(img) {
+  -webkit-user-drag: none;
 }
 .skip {
   position: fixed;

@@ -29,6 +29,8 @@ test("sends escaped HTML, reply-to, fields and local time", async () => {
   assert.equal(messages[0].subject, "[General enquiry] Test");
   assert.match(messages[0].html, /&lt;Firm&gt;/);
   assert.match(messages[0].text, /Asia\/Dhaka/);
+  assert.match(messages[0].text, /^Terms of Service: Agreed$/m);
+  assert.match(messages[0].text, /Privacy Policy: .*not marketing consent/);
   assert.equal(messages[0].replyTo, "test@example.test");
 });
 test("native success and optional acknowledgement", async () => {
@@ -85,7 +87,7 @@ test("survey request validates IMO and submits vessel details", async () => {
   d.set("imo", "1234567");
   const r = await post(d, async (m) => {
     assert.equal(m.subject, "[Survey request] Example");
-    assert.equal(m.attachments.length, 0);
+    assert.equal(m.attachments.length, 1); // The logo.
     return success();
   });
   assert.equal(r.status, 200);
